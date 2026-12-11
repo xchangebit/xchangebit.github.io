@@ -44,6 +44,21 @@ test('future review timestamps are rejected', () => {
   }), /future/);
 });
 
+test('future human approval dates are rejected independently of review dates', () => {
+  const setVerified = (s, date) => {
+    const l = lawOf(s, 'US-AZ');
+    l.evidence.state = 'verified';
+    l.evidence.last_substantive_review = '2026-01-01';
+    l.evidence.human_approval = { approver: 'Test reviewer', date };
+    for (const c of l.claims) {
+      c.evidence_state = 'verified';
+      if (!c.source_ids.length) c.source_ids = ['S001'];
+    }
+  };
+  assert.equal(run((s) => setVerified(s, '2026-12-11')), '');
+  assert.match(run((s) => setVerified(s, '2099-01-01')), /human_approval date is in the future/);
+});
+
 test('disputed claims force disputed evidence', () => {
   assert.match(run((s) => { lawOf(s, 'US-AZ').claims[0].evidence_state = 'disputed'; }), /must be disputed/);
 });

@@ -152,6 +152,7 @@ export function validateAll(src, opts = {}) {
       if (anyDisputed && law.evidence.state !== 'disputed') errors.push(`${where}: has disputed claims so evidence.state must be disputed`);
       if (law.evidence.last_substantive_review && law.evidence.last_substantive_review > today) errors.push(`${where}: last_substantive_review is in the future`);
       if (law.evidence.human_approval && !law.evidence.last_substantive_review) errors.push(`${where}: human_approval requires last_substantive_review`);
+      if (law.evidence.human_approval?.date > today) errors.push(`${where}: human_approval date is in the future`);
 
       // Penalties: unknown != none
       if (law.penalties_status === 'listed' && law.penalties.length === 0) errors.push(`${where}: penalties_status listed but no penalties`);
