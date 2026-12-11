@@ -5,6 +5,12 @@ import {
   REMEDY_LABELS, ACTOR_LABELS, label, lawCategory, formatPenaltyAmount, penaltySummary, claimMap, todayIso
 } from './model.js';
 
+export const ORIGIN_LABELS = {
+  legacy_site: 'from legacy page',
+  issue_candidate: 'issue #1 candidate',
+  independent_research: 'agent research draft (not retrieved)'
+};
+
 const LITIGATION_SCOPE = {
   unknown: 'Scope of order unknown – do not assume the whole law is affected',
   specific_provisions: 'Specific provisions only',
@@ -143,7 +149,7 @@ function evidenceSection(law, sources) {
     ]),
     el('ol', { class: 'claim-register' }, law.claims.map((c) => el('li', {},
       el('code', {}, c.id), ' ', c.text, sourceLinks(c.source_ids, sources),
-      el('span', { class: 'claim-meta' }, ` — ${c.origin === 'legacy_site' ? 'from legacy page' : 'issue #1 candidate'}; ${EVIDENCE_LABELS[c.evidence_state]}${c.locator ? `; locator: ${c.locator}` : ''}`)))));
+      el('span', { class: 'claim-meta' }, ` — ${ORIGIN_LABELS[c.origin] ?? c.origin}; ${EVIDENCE_LABELS[c.evidence_state]}${c.locator ? `; locator: ${c.locator}` : ''}`)))));
 }
 
 export function renderLaw(law, sources, { open = false, today = todayIso() } = {}) {

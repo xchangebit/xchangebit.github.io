@@ -131,7 +131,7 @@
     },
     {
       "path": "data/regulations/US-NC.json",
-      "sha256": "8fd9663be1a22544dfd8fbcecab3e8fbe394cb9ab5bb553132fd510cd8e217f0"
+      "sha256": "6644272bc1a34e3f4f1e8a058b0e68981f0cc02c0ca5a3448b28c000b603efe7"
     },
     {
       "path": "data/regulations/US-ND.json",
@@ -190,9 +190,9 @@
     "jurisdictions": 254,
     "jurisdictions_with_records": 43,
     "laws": 55,
-    "claims": 183,
+    "claims": 192,
     "claims_by_evidence_state": {
-      "pending": 172,
+      "pending": 181,
       "disputed": 11
     },
     "laws_by_enforcement_status": {

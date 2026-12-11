@@ -158,6 +158,12 @@ test('North Carolina PAVE Act is retained with its codification (N.C. Gen. Stat.
   assert.equal(law.dates.effective, '2024-01-01');
   assert.deepEqual(law.sectors, ['adult_content']);
   assert.notEqual(law.evidence.state, 'verified');
+  assert.equal(law.minimum_age.value, 18);
+  assert.match(law.claims.find((c) => law.scope_claim_ids.includes(c.id)).text, /publishes or distributes material harmful to minors/);
+  assert.match(law.claims.find((c) => law.threshold_claim_ids.includes(c.id)).text, /33\.3%/);
+  assert.ok(law.methods.prohibited.some((m) => /identifying information/.test(m)));
+  assert.ok(law.penalties.every((p) => p.actor === 'private_plaintiff'));
+  assert.ok(law.claims.every((c) => c.evidence_state === 'pending'));
   const nc = byId.get('US-NC');
   assert.ok(nc.regulation_file);
   assert.notEqual(jurisdictionSummary(nc, recs, 'adult_content').category, 'not_assessed');

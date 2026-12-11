@@ -8,7 +8,7 @@
       "jurisdiction_id": "US-NC",
       "id": "US-NC-PAVE",
       "name": "North Carolina Pornography Age Verification Enforcement Act (PAVE Act)",
-      "reference": "N.C. Gen. Stat. §§ 66-500 to 66-501 (Chapter 66, Article 51)",
+      "reference": "N.C. Gen. Stat. §§ 66-500 to 66-501 (Chapter 66, Article 51); enacted by House Bill 8, Session Law 2023-74",
       "instrument_type": "statute",
       "sectors": [
         "adult_content"
@@ -17,17 +17,42 @@
         "U03"
       ],
       "summary_claim_ids": [
-        "US-NC-PAVE.c3"
+        "US-NC-PAVE.c3",
+        "US-NC-PAVE.c4",
+        "US-NC-PAVE.c12"
       ],
-      "scope_claim_ids": [],
-      "threshold_claim_ids": [],
-      "requirement_claim_ids": [],
-      "exemption_claim_ids": [],
-      "minimum_age": null,
+      "scope_claim_ids": [
+        "US-NC-PAVE.c5"
+      ],
+      "threshold_claim_ids": [
+        "US-NC-PAVE.c6"
+      ],
+      "requirement_claim_ids": [
+        "US-NC-PAVE.c8",
+        "US-NC-PAVE.c9"
+      ],
+      "exemption_claim_ids": [
+        "US-NC-PAVE.c10"
+      ],
+      "minimum_age": {
+        "value": 18,
+        "claim_ids": [
+          "US-NC-PAVE.c7"
+        ]
+      },
       "methods": {
-        "accepted": [],
-        "prohibited": [],
-        "claim_ids": []
+        "accepted": [
+          "Commercially available age/identity verification database",
+          "Commercially reasonable method using public or private transactional data",
+          "Government-issued identification"
+        ],
+        "prohibited": [
+          "Retaining identifying information after access is granted"
+        ],
+        "claim_ids": [
+          "US-NC-PAVE.c8",
+          "US-NC-PAVE.c9"
+        ]
       },
       "regulators": [],
       "status": {
@@ -61,10 +86,11 @@
           "turnover_basis": null,
           "unit": null,
           "cap": null,
-          "trigger": null,
-          "conditions": null,
+          "trigger": "Failure to perform reasonable age verification, or retention of identifying information",
+          "conditions": "Plaintiff: parent/guardian of a minor who accessed the material, or an individual whose identifying information was retained.",
           "claim_ids": [
-            "US-NC-PAVE.c2"
+            "US-NC-PAVE.c2",
+            "US-NC-PAVE.c11"
           ]
         },
         {
@@ -79,10 +105,11 @@
           "turnover_basis": null,
           "unit": null,
           "cap": null,
-          "trigger": null,
-          "conditions": "Compensatory and punitive damages.",
+          "trigger": "Failure to perform reasonable age verification, or retention of identifying information",
+          "conditions": "Compensatory and punitive damages; amounts are not fixed by statute (no statutory per-day or per-violation figure).",
           "claim_ids": [
-            "US-NC-PAVE.c2"
+            "US-NC-PAVE.c2",
+            "US-NC-PAVE.c11"
           ]
         },
         {
@@ -97,10 +124,11 @@
           "turnover_basis": null,
           "unit": null,
           "cap": null,
-          "trigger": null,
-          "conditions": null,
+          "trigger": "Failure to perform reasonable age verification, or retention of identifying information",
+          "conditions": "Costs and reasonable attorney fees.",
           "claim_ids": [
-            "US-NC-PAVE.c2"
+            "US-NC-PAVE.c2",
+            "US-NC-PAVE.c11"
           ]
         }
       ],
@@ -142,13 +170,112 @@
           "locator": "N.C. Gen. Stat. Chapter 66, Article 51 (§§ 66-500 to 66-501)",
           "register_ref": "U03",
           "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c4",
+          "text": "Enacted as Part of House Bill 8 (Session Law 2023-74), which added Article 51, the \"Pornography Age Verification Enforcement Act\" (PAVE Act), to Chapter 66 of the General Statutes.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. Chapter 66, Article 51 (session-law history note)",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c5",
+          "text": "Applies to a commercial entity that knowingly and intentionally publishes or distributes material harmful to minors on the internet from a website that contains a substantial portion of such material, i.e. making pornographic content available online.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. § 66-501",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c6",
+          "text": "\"Substantial portion\" means more than 33.3% of the total material on the website. \"Material harmful to minors\" takes its meaning by reference to N.C. Gen. Stat. § 14-190.13.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. § 66-500 (definitions)",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c7",
+          "text": "\"Minor\" means an individual under 18 years of age; the entity must verify that a person attempting to access the material is 18 or older.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. §§ 66-500, 66-501",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c8",
+          "text": "The entity must use reasonable age verification methods: a commercially available database regularly used by businesses or government entities for age and identity verification, or another commercially reasonable method relying on public or private transactional data or a government-issued identification.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. §§ 66-500, 66-501",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c9",
+          "text": "The entity (or a third party performing verification) must not retain any identifying information of the individual after access has been granted.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. § 66-501",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c10",
+          "text": "Does not apply to bona fide news or public-interest broadcasts, websites or other news-gathering organisations, or to internet service providers, search engines or cloud service providers that do not create the content and only provide access, transmission or storage.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. § 66-501",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c11",
+          "text": "Enforcement is by private civil action only (no state agency or attorney-general enforcement is provided). A parent or guardian of a minor who accessed the material, or an individual whose identifying information was retained, may seek an injunction, compensatory and punitive damages, and costs and reasonable attorney fees.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. § 66-501",
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c12",
+          "text": "Distinct from Article 52 of Chapter 66 (N.C. Gen. Stat. § 66-510 et seq., also added by Session Law 2023-74), which concerns verifying the age and consent of individuals depicted in pornographic images on websites, not age verification of viewers. Article 52 is not part of this record.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": "N.C. Gen. Stat. Chapter 66, Article 52",
+          "register_ref": "U03",
+          "evidence_state": "pending"
         }
       ],
       "evidence": {
         "state": "pending",
         "human_approval": null,
         "last_substantive_review": null,
-        "notes": "Codification (N.C. Gen. Stat. §§ 66-500 to 66-501, Chapter 66 Article 51) and the 2024-01-01 effective date were confirmed by the repository owner in PR #2 review. That owner statement is recorded here but is not a substantive legal review; no independent retrieval was possible from the remediation sandbox (no internet access)."
+        "notes": "Codification (N.C. Gen. Stat. §§ 66-500 to 66-501, Chapter 66 Article 51), its subject matter (age verification by commercial entities making material harmful to minors available online) and the 2024-01-01 effective date were directed by the repository owner in PR #2 review. Claims c4–c12 were drafted from the agent's background knowledge of S.L. 2023-74 (origin independent_research) because ncleg.gov could not be reached from the sandbox; section-level locators and the plaintiff classes must be checked against S041 before any claim is marked verified."
       },
       "last_reviewed": null
     }

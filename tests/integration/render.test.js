@@ -143,3 +143,16 @@ test('loadAll reports failures per resource instead of throwing', async () => {
   const bad = await loadAll(async () => ({ ok: true, status: 200, json: async () => { throw new SyntaxError('bad'); } }));
   assert.match(bad.errors.aggregate, /Invalid JSON/);
 });
+
+test('North Carolina PAVE Act renders scope, threshold, age, methods, remedies and research-draft provenance', () => {
+  const c = document.createElement('div');
+  renderJurisdiction(c, { aggregate: agg, jurisdiction: jur('US-NC'), today: '2026-12-11' });
+  const text = c.textContent;
+  assert.match(text, /Pornography Age Verification Enforcement Act \(PAVE Act\)/);
+  assert.match(text, /66-500 to 66-501/);
+  assert.match(text, /publishes or distributes material harmful to minors/);
+  assert.match(text, /33\.3%/);
+  assert.match(text, /Retaining identifying information/);
+  assert.match(text, /agent research draft \(not retrieved\)/);
+  assert.ok(!/Verified/.test(c.querySelector('summary').textContent));
+});

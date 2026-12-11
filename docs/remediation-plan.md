@@ -6,7 +6,7 @@ Status as of 2026-12-11. Branch `copilot/complete-age-regulations-map-remediatio
 
 | Item | State |
 |---|---|
-| Legal claims independently verified | **0 of 183**. 172 are `pending` and 11 are `disputed`. |
+| Legal claims independently verified | **0 of 192**. 181 are `pending` and 11 are `disputed`. |
 | Human legal approval | **None**. No regulatory owner is assigned (blocker). |
 | Source links retrieved and checked | **None from the authoring environment.** The sandbox had no internet access to legal sources. `scripts/check-sources.js` and CI perform the first real checks. |
 | Product classifications | All `pending`. No commercial owner approval. |
@@ -60,7 +60,14 @@ Every legal statement on the site is shown as an *unverified research candidate*
   - Sector: adult content.
   - Candidate remedies: a private action for an injunction, compensatory and punitive damages, and attorney fees.
 - The owner's statement of the codification and effective date is recorded in the record's evidence notes. Evidence remains `pending` until a substantive review of S041 (the NCLeg Article 51 page) is done.
-- A unit test pins the codification, the effective date and the record's presence. The legacy site had no North Carolina entry.
+- The record covers age verification by commercial entities that knowingly and intentionally make material harmful to minors (pornographic content) available online. It applies where that material is more than 33.3% of a website's content.
+  - Minimum age 18. Requires reasonable age verification (commercial database, transactional data or government ID) and prohibits retaining identifying information.
+  - Exempts news organisations, internet service providers, search engines and cloud providers.
+  - Enforced by private civil action only.
+  - Enacted by House Bill 8 (Session Law 2023-74).
+  - It is kept separate from Article 52 (§ 66-510 et seq.), which covers age and consent of people *depicted* in pornographic images.
+- Claims c4–c12 are `independent_research` drafts from the agent's background knowledge, because ncleg.gov was unreachable. The site labels them "agent research draft (not retrieved)". Section locators and plaintiff classes must be checked against S041.
+- Unit and integration tests pin the codification, effective date, scope, threshold and remedies. The legacy site had no North Carolina entry.
 
 ## Correction register (C01–C22)
 
@@ -119,7 +126,7 @@ All entries are research candidates. A **pending** entry has sources cited but n
 
 ## Decisions and deviations
 
-- **No outside knowledge was added.** Dates, amounts and authorities come only from issue #1. Unknown values are `null` and shown as "Unknown" or "Not recorded", never as "none".
+- **No outside knowledge was added, except for North Carolina at the owner's direction.** Elsewhere, dates, amounts and authorities come only from issue #1. Unknown values are `null` and shown as "Unknown" or "Not recorded", never as "none".
 - **S076** (the issue itself, authority `internal_research_note`) is cited where the issue states a fact without a seed URL. It is not a legal source.
 - **Assessment states.** Jurisdictions without records are `not_assessed`. `no_law_found` is shown only when every tracked sector is `assessed`, and no jurisdiction has that state yet.
 - **Malta (MT)** is absent from the 110m world map. It is in the data and the selector list but cannot be clicked on the map.
