@@ -32,6 +32,7 @@
             }
           },
           "last_substantive_reviewed": { "type": ["string", "null"], "format": "date" },
+          "replaced_by": { "type": ["string", "null"], "pattern": "^S\\d{3}$", "description": "Authoritative replacement source documented after a persistent link failure." },
           "notes": { "type": ["string", "null"] }
         }
       }
