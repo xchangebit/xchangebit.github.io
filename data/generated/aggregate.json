@@ -5166,11 +5166,11 @@
       "legacy_names": [
         "North Carolina"
       ],
-      "regulation_file": null,
+      "regulation_file": "data/regulations/US-NC.json",
       "assessment": {
-        "status": "not_assessed",
+        "status": "in_review",
         "sectors": {
-          "adult_content": "not_assessed",
+          "adult_content": "in_review",
           "social_media": "not_assessed",
           "app_store": "not_assessed"
         },
@@ -11463,6 +11463,161 @@
         }
       ]
     },
+    "US-NC": {
+      "jurisdiction_id": "US-NC",
+      "last_reviewed": null,
+      "notes": [],
+      "laws": [
+        {
+          "jurisdiction_id": "US-NC",
+          "id": "US-NC-PAVE",
+          "name": "North Carolina Pornography Age Verification Enforcement Act (PAVE Act)",
+          "reference": "N.C. Gen. Stat. §§ 66-500 to 66-501 (Chapter 66, Article 51)",
+          "instrument_type": "statute",
+          "sectors": [
+            "adult_content"
+          ],
+          "register_refs": [
+            "U03"
+          ],
+          "summary_claim_ids": [
+            "US-NC-PAVE.c3"
+          ],
+          "scope_claim_ids": [],
+          "threshold_claim_ids": [],
+          "requirement_claim_ids": [],
+          "exemption_claim_ids": [],
+          "minimum_age": null,
+          "methods": {
+            "accepted": [],
+            "prohibited": [],
+            "claim_ids": []
+          },
+          "regulators": [],
+          "status": {
+            "legislative": "enacted",
+            "enforcement": "in_force",
+            "claim_ids": [
+              "US-NC-PAVE.c1"
+            ],
+            "note": null
+          },
+          "dates": {
+            "enacted": null,
+            "effective": "2024-01-01",
+            "claim_ids": [
+              "US-NC-PAVE.c1",
+              "US-NC-PAVE.c3"
+            ],
+            "provisions": []
+          },
+          "penalties_status": "listed",
+          "penalties": [
+            {
+              "id": "US-NC-PAVE.p1",
+              "remedy": "injunction",
+              "actor": "private_plaintiff",
+              "currency": null,
+              "amount": null,
+              "amount_min": null,
+              "amount_max": null,
+              "percentage": null,
+              "turnover_basis": null,
+              "unit": null,
+              "cap": null,
+              "trigger": null,
+              "conditions": null,
+              "claim_ids": [
+                "US-NC-PAVE.c2"
+              ]
+            },
+            {
+              "id": "US-NC-PAVE.p2",
+              "remedy": "damages",
+              "actor": "private_plaintiff",
+              "currency": null,
+              "amount": null,
+              "amount_min": null,
+              "amount_max": null,
+              "percentage": null,
+              "turnover_basis": null,
+              "unit": null,
+              "cap": null,
+              "trigger": null,
+              "conditions": "Compensatory and punitive damages.",
+              "claim_ids": [
+                "US-NC-PAVE.c2"
+              ]
+            },
+            {
+              "id": "US-NC-PAVE.p3",
+              "remedy": "attorney_fees",
+              "actor": "private_plaintiff",
+              "currency": null,
+              "amount": null,
+              "amount_min": null,
+              "amount_max": null,
+              "percentage": null,
+              "turnover_basis": null,
+              "unit": null,
+              "cap": null,
+              "trigger": null,
+              "conditions": null,
+              "claim_ids": [
+                "US-NC-PAVE.c2"
+              ]
+            }
+          ],
+          "litigation": [],
+          "enforcement_actions": [],
+          "conflicts": [],
+          "removed_claims": [],
+          "claims": [
+            {
+              "id": "US-NC-PAVE.c3",
+              "text": "The PAVE Act (Pornography Age Verification Enforcement Act) is codified at N.C. Gen. Stat. §§ 66-500 to 66-501, Article 51 of Chapter 66, and took effect on 2024-01-01.",
+              "origin": "issue_candidate",
+              "source_ids": [
+                "S041"
+              ],
+              "locator": "N.C. Gen. Stat. Chapter 66, Article 51 (§§ 66-500 to 66-501)",
+              "register_ref": "U03",
+              "evidence_state": "pending"
+            },
+            {
+              "id": "US-NC-PAVE.c1",
+              "text": "Effective date: 2024-01-01.",
+              "origin": "issue_candidate",
+              "source_ids": [
+                "S041",
+                "S050"
+              ],
+              "locator": "N.C. Gen. Stat. Chapter 66, Article 51 (§§ 66-500 to 66-501)",
+              "register_ref": "U03",
+              "evidence_state": "pending"
+            },
+            {
+              "id": "US-NC-PAVE.c2",
+              "text": "Private action for injunctive relief, compensatory and punitive damages, and attorney fees.",
+              "origin": "issue_candidate",
+              "source_ids": [
+                "S041"
+              ],
+              "locator": "N.C. Gen. Stat. Chapter 66, Article 51 (§§ 66-500 to 66-501)",
+              "register_ref": "U03",
+              "evidence_state": "pending"
+            }
+          ],
+          "evidence": {
+            "state": "pending",
+            "human_approval": null,
+            "last_substantive_review": null,
+            "notes": "Codification (N.C. Gen. Stat. §§ 66-500 to 66-501, Chapter 66 Article 51) and the 2024-01-01 effective date were confirmed by the repository owner in PR #2 review. That owner statement is recorded here but is not a substantive legal review; no independent retrieval was possible from the remediation sandbox (no internet access)."
+          },
+          "last_reviewed": null
+        }
+      ]
+    },
     "US-ND": {
       "jurisdiction_id": "US-ND",
       "last_reviewed": null,
@@ -14486,7 +14641,7 @@
     "S041": {
       "id": "S041",
       "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_66/Article_51.html",
-      "label": "North Carolina General Statutes Chapter 66, Article 51",
+      "label": "N.C. Gen. Stat. Chapter 66, Article 51 (§§ 66-500 to 66-501) – Pornography Age Verification Enforcement (PAVE) Act",
       "source_type": "codified_statute",
       "authority": "primary",
       "related_register_ids": [
@@ -14501,7 +14656,7 @@
         "final_url": null
       },
       "last_substantive_reviewed": null,
-      "notes": "Retained as an issue #1 seed link only. The North Carolina PAVE Act record (U03) was removed from the published dataset at the request of the repository owner (PR #2); this source is not cited by any published claim."
+      "notes": null
     },
     "S042": {
       "id": "S042",

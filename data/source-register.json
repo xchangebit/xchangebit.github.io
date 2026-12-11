@@ -805,7 +805,7 @@
     {
       "id": "S041",
       "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_66/Article_51.html",
-      "label": "North Carolina General Statutes Chapter 66, Article 51",
+      "label": "N.C. Gen. Stat. Chapter 66, Article 51 (§§ 66-500 to 66-501) – Pornography Age Verification Enforcement (PAVE) Act",
       "source_type": "codified_statute",
       "authority": "primary",
       "related_register_ids": [
@@ -820,7 +820,7 @@
         "final_url": null
       },
       "last_substantive_reviewed": null,
-      "notes": "Retained as an issue #1 seed link only. The North Carolina PAVE Act record (U03) was removed from the published dataset at the request of the repository owner (PR #2); this source is not cited by any published claim."
+      "notes": null
     },
     {
       "id": "S042",

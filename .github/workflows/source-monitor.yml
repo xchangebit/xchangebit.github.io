@@ -1,0 +1,41 @@
+name: Source monitor
+
+# Weekly full link-health scan of data/source-register.json.
+# Link health only: HTTP 200 does not verify legal content, failures do not imply repeal,
+# and nothing is deleted or published automatically. Persistent failures are summarised in the
+# job summary and report artifact for manual follow-up on issue #1 (no child issues are created).
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Full source scan
+        id: scan
+        run: node scripts/check-sources.js --fail-on-persistent
+      - name: Summarise
+        if: always()
+        run: |
+          if [ -f source-health-report.json ]; then
+            node -e "const r=require('./source-health-report.json');console.log('## Source health '+r.generated_at+'\n\n'+r.note+'\n\nSummary: '+JSON.stringify(r.summary)+'\n\n### Persistent failures (need replacement)\n'+(r.persistent_failures.map(f=>'- '+f.id+' '+f.result+' '+f.url).join('\n')||'None')+'\n\n### Manual review\n'+(r.manual_review.map(f=>'- '+f.id+' '+f.result+' '+(f.http_status??'')+' '+f.url).join('\n')||'None'))" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-health-full
+          path: source-health-report.json
+          if-no-files-found: ignore

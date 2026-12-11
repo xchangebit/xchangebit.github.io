@@ -147,11 +147,19 @@ test('label falls back without implying a value', () => {
   assert.equal(label(ENFORCEMENT_LABELS, 'weird'), 'weird');
 });
 
-test('North Carolina PAVE Act record has been removed at owner request; NC is shown as not assessed', () => {
-  assert.equal(agg.regulations['US-NC'], undefined);
-  assert.ok(!lawRows(agg).some((r) => r.jurisdictionId === 'US-NC' || /PAVE/.test(r.law.name)));
+test('North Carolina PAVE Act is retained with its codification (N.C. Gen. Stat. §§ 66-500 to 66-501) and 2024-01-01 effective date', () => {
+  const recs = agg.regulations['US-NC'];
+  assert.ok(recs);
+  const law = recs.laws.find((l) => l.id === 'US-NC-PAVE');
+  assert.ok(law);
+  assert.match(law.name, /Pornography Age Verification Enforcement Act \(PAVE Act\)/);
+  assert.match(law.reference, /66-500 to 66-501/);
+  assert.match(law.reference, /Chapter 66, Article 51/);
+  assert.equal(law.dates.effective, '2024-01-01');
+  assert.deepEqual(law.sectors, ['adult_content']);
+  assert.notEqual(law.evidence.state, 'verified');
   const nc = byId.get('US-NC');
-  assert.equal(nc.regulation_file, null);
-  assert.equal(jurisdictionSummary(nc, null, 'adult_content').category, 'not_assessed');
+  assert.ok(nc.regulation_file);
+  assert.notEqual(jurisdictionSummary(nc, recs, 'adult_content').category, 'not_assessed');
   assert.equal(resolveUrlState('?select=North Carolina', J).jurisdictionId, 'US-NC');
 });
