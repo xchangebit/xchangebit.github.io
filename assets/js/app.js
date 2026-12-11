@@ -116,7 +116,12 @@ export async function start() {
     btn.addEventListener('click', () => {
       const key = btn.dataset.zoom;
       map?.applyPreset(key);
-      updateUrl((p) => (key === 'WORLD' ? p.delete('zoom') : p.set('zoom', key)));
+      updateUrl((p) => {
+        p.delete('jurisdiction');
+        p.delete('select');
+        if (key === 'WORLD') p.delete('zoom');
+        else p.set('zoom', key);
+      });
     });
   }
 

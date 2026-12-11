@@ -71,6 +71,29 @@ test.describe('entry points and deep links', () => {
 });
 
 test.describe('interaction', () => {
+  for (const [zoom, selection] of [['EU', 'jurisdiction=US-AZ'], ['NA', 'select=Arizona'], ['WORLD', 'jurisdiction=US-AZ&select=Arizona']]) {
+    test(`${zoom} preset clears selections and survives reload`, async ({ page }) => {
+      await page.goto(`/?${zoom === 'WORLD' ? '' : `zoom=${zoom}`}`);
+      await ready(page);
+      const transform = () => page.evaluate(() => globalThis.d3.zoomTransform(document.querySelector('#map')).toString());
+      const expectedTransform = await transform();
+
+      await page.goto(`/?${selection}&sector=adult_content#map-container`);
+      await ready(page);
+      await page.locator(`[data-zoom="${zoom}"]`).click();
+      const url = new URL(page.url());
+      expect(url.searchParams.has('jurisdiction')).toBe(false);
+      expect(url.searchParams.has('select')).toBe(false);
+      expect(url.searchParams.get('zoom')).toBe(zoom === 'WORLD' ? null : zoom);
+      expect(url.searchParams.get('sector')).toBe('adult_content');
+      expect(url.hash).toBe('#map-container');
+      await expect.poll(transform).toBe(expectedTransform);
+      await page.reload();
+      await ready(page);
+      expect(await transform()).toBe(expectedTransform);
+    });
+  }
+
   test('selecting a jurisdiction updates the URL with ?jurisdiction=', async ({ page }) => {
     await page.goto('/');
     await ready(page);
