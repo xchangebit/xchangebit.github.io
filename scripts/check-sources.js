@@ -21,6 +21,7 @@ import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ROOT, DATA, loadSources } from './lib/build.js';
+import { resolveReplacement } from './lib/source-replacements.js';
 
 export const MAX_REDIRECTS = 5;
 export const MAX_ATTEMPTS = 3;
@@ -120,7 +121,7 @@ export function changedSourceIds(ref, src = loadSources()) {
   const base = baseRegister ? new Map(JSON.parse(baseRegister).sources.map((s) => [s.id, s])) : new Map();
   for (const s of src.sourceRegister.sources) {
     const b = base.get(s.id);
-    if (!b || b.url !== s.url) ids.add(s.id);
+    if (!b || b.url !== s.url || (b.replaced_by || null) !== (s.replaced_by || null)) ids.add(s.id);
   }
   for (const { file, doc } of src.regulationFiles) {
     const baseDoc = gitShow(ref, file);
@@ -131,11 +132,41 @@ export function changedSourceIds(ref, src = loadSources()) {
   return ids;
 }
 
+/** Check the terminal replacement even when it was not among the selected targets. */
+export async function checkReplacements(persistent, sources, results, check = checkUrl) {
+  const sourcesById = new Map(sources.map((s) => [s.id, s]));
+  const checked = new Map(results.map((r) => [r.id, r]));
+  const blocking = [];
+  for (const failure of persistent) {
+    const original = sourcesById.get(failure.id);
+    const { source, error } = original ? resolveReplacement(original, sourcesById) : { error: 'source not registered' };
+    if (error || !source || source.authority === 'internal_research_note') {
+      blocking.push({ ...failure, replacement_error: error || 'no external replacement' });
+      continue;
+    }
+    let result = checked.get(source.id);
+    if (!result) {
+      result = { id: source.id, url: source.url, authority: source.authority, ...await check(source.url), replaced_by: source.replaced_by || null };
+      checked.set(source.id, result);
+      results.push(result);
+    }
+    if (!['ok', 'redirected'].includes(result.result)) {
+      blocking.push({ ...failure, replacement_error: `${source.id} is ${result.result}` });
+    }
+  }
+  return blocking;
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const opt = (name) => args.find((a) => a === `--${name}` || a.startsWith(`--${name}=`));
   const val = (name) => opt(name)?.split('=')[1];
   const src = loadSources();
+  const sourcesById = new Map(src.sourceRegister.sources.map((s) => [s.id, s]));
+  const invalidReplacements = src.sourceRegister.sources.flatMap((s) => {
+    const { error } = resolveReplacement(s, sourcesById);
+    return error ? [`${s.id}: ${error}`] : [];
+  });
   let targets = src.sourceRegister.sources;
   let mode = 'full';
   if (opt('ids')) {
@@ -163,8 +194,8 @@ async function main() {
     }
   });
   await Promise.all(workers);
+  const blocking = await checkReplacements(results.filter((r) => BLOCKING_RESULTS.has(r.result)), src.sourceRegister.sources, results);
   results.sort((a, b) => a.id.localeCompare(b.id));
-
   const persistent = results.filter((r) => BLOCKING_RESULTS.has(r.result));
   const review = results.filter((r) => r.result === 'manual_review' || r.result === 'network_error');
   const report = {
@@ -174,6 +205,8 @@ async function main() {
     summary: results.reduce((acc, r) => ({ ...acc, [r.result]: (acc[r.result] || 0) + 1 }), {}),
     note: 'Link health only. HTTP 200 does not verify legal accuracy; failures do not imply repeal. No source is removed automatically.',
     persistent_failures: persistent.map(({ id, url, result, http_status, final_url }) => ({ id, url, result, http_status, final_url })),
+    unresolved_replacements: blocking.map(({ id, replacement_error }) => ({ id, reason: replacement_error })),
+    invalid_replacements: invalidReplacements,
     manual_review: review.map(({ id, url, result, http_status, error }) => ({ id, url, result, http_status, error })),
     results
   };
@@ -194,9 +227,8 @@ async function main() {
   }
 
   // New unresolved failures block publication in --changed mode unless an authoritative replacement is documented.
-  const blocking = persistent.filter((r) => !r.replaced_by);
-  if ((mode.startsWith('changed') || opt('fail-on-persistent')) && blocking.length) {
-    console.error(`Blocking: ${blocking.map((r) => `${r.id} (${r.result})`).join(', ')} – add an authoritative replacement (replaced_by) or fix the URL.`);
+  if (invalidReplacements.length || ((mode.startsWith('changed') || opt('fail-on-persistent')) && blocking.length)) {
+    console.error(`Blocking: ${[...invalidReplacements, ...blocking.map((r) => `${r.id} (${r.result}; ${r.replacement_error})`)].join(', ')} – add a working authoritative replacement (replaced_by) or fix the URL.`);
     process.exit(1);
   }
 }

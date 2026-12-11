@@ -45,7 +45,7 @@ Candidate rechecks, each to be verified before it is scheduled:
 ## Source health
 
 - Run `node scripts/check-sources.js` with `--ids=`, `--changed[=REF]`, `--update-register` or `--fail-on-persistent`.
-- 404 and 410 responses need a replacement, recorded via `replaced_by`.
+- 404, 410 and soft 404 responses need a registered replacement, recorded via `replaced_by`. Replacement chains must be acyclic and end at a working external source; the checker checks that source even if it was not otherwise selected.
 - 403, 429, 5xx responses and timeouts are retried a bounded number of times, then sent to manual review.
 - Soft 404s are flagged.
 - A 200 response alone does not establish the content.

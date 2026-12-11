@@ -123,3 +123,13 @@ test('products: non-pending classification requires evidence and owner approval;
 test('link check results need real timestamps', () => {
   assert.match(run((s) => { s.sourceRegister.sources[0].link_check.result = 'ok'; }), /without last_checked/);
 });
+
+test('source replacements must be registered and acyclic', () => {
+  assert.match(run((s) => { s.sourceRegister.sources[0].replaced_by = 'S999'; }), /unknown replacement S999/);
+  assert.match(run((s) => { const a = s.sourceRegister.sources[0]; a.replaced_by = a.id; }), /replacement cycle/);
+  assert.match(run((s) => {
+    const [a, b] = s.sourceRegister.sources;
+    a.replaced_by = b.id;
+    b.replaced_by = a.id;
+  }), /replacement cycle/);
+});

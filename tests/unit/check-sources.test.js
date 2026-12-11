@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkUrl, classify, looksLikeSoft404, isRetryableStatus, MAX_ATTEMPTS } from '../../scripts/check-sources.js';
+import { checkUrl, checkReplacements, classify, looksLikeSoft404, isRetryableStatus, MAX_ATTEMPTS } from '../../scripts/check-sources.js';
+import { resolveReplacement } from '../../scripts/lib/source-replacements.js';
 
 const response = (status, { headers = {}, body = '' } = {}) => ({
   status,
@@ -79,4 +80,49 @@ test('redirect loops are bounded', async () => {
   const r = await checkUrl('https://loop.example/', { fetchImpl: f, backoffMs: 0, attempts: 1 });
   assert.equal(r.result, 'manual_review');
   assert.match(r.error, /redirects/);
+});
+
+test('replacement chains reject missing sources, self-links and cycles', () => {
+  const sources = [
+    { id: 'S001', replaced_by: 'S002' },
+    { id: 'S002', replaced_by: 'S003' },
+    { id: 'S003' }
+  ];
+  const byId = new Map(sources.map((s) => [s.id, s]));
+  assert.equal(resolveReplacement(sources[0], byId).source.id, 'S003');
+  sources[2].replaced_by = 'S999';
+  assert.match(resolveReplacement(sources[0], byId).error, /unknown replacement S999/);
+  sources[2].replaced_by = 'S002';
+  assert.match(resolveReplacement(sources[0], byId).error, /cycle/);
+  sources[0].replaced_by = 'S001';
+  assert.match(resolveReplacement(sources[0], byId).error, /cycle/);
+});
+
+test('dead sources are exempt only when their terminal replacement is checked and reachable', async () => {
+  const sources = [
+    { id: 'S001', url: 'https://a.example/', replaced_by: 'S002' },
+    { id: 'S002', url: 'https://b.example/', replaced_by: 'S003' },
+    { id: 'S003', url: 'https://c.example/' }
+  ];
+  const failure = { id: 'S001', result: 'needs_replacement' };
+  for (const [result, blocks] of [['ok', false], ['redirected', false], ['needs_replacement', true], ['soft_404', true], ['manual_review', true], ['network_error', true]]) {
+    const results = [failure];
+    const calls = [];
+    const blocking = await checkReplacements([failure], sources, results, async (url) => {
+      calls.push(url);
+      return { result };
+    });
+    assert.deepEqual(calls, ['https://c.example/']);
+    assert.equal(blocking.length > 0, blocks, result);
+    assert.equal(results[1].id, 'S003');
+  }
+  const results = [failure, { id: 'S003', result: 'ok' }];
+  assert.deepEqual(await checkReplacements([failure], sources, results, () => { throw new Error('already checked'); }), []);
+  sources[2].replaced_by = 'S001';
+  assert.match((await checkReplacements([failure], sources, [failure]))[0].replacement_error, /cycle/);
+  sources[2].replaced_by = 'S999';
+  assert.match((await checkReplacements([failure], sources, [failure]))[0].replacement_error, /unknown replacement/);
+  sources[2].replaced_by = null;
+  sources[2].authority = 'internal_research_note';
+  assert.match((await checkReplacements([failure], sources, [failure]))[0].replacement_error, /no external replacement/);
 });

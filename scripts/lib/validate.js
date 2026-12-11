@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { ROOT, DATA, buildAggregate, buildManifest, stringify } from './build.js';
+import { resolveReplacement } from './source-replacements.js';
 
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 
@@ -84,6 +85,11 @@ export function validateAll(src, opts = {}) {
     if (s.link_check.last_checked && !s.link_check.result) errors.push(`source-register: ${s.id} link_check.last_checked set without result`);
     if (!s.link_check.last_checked && (s.link_check.result || s.link_check.http_status)) errors.push(`source-register: ${s.id} link_check result recorded without last_checked timestamp`);
     if (s.last_substantive_reviewed && s.last_substantive_reviewed > today) errors.push(`source-register: ${s.id} last_substantive_reviewed is in the future`);
+  }
+  const sourcesById = new Map(src.sourceRegister.sources.map((s) => [s.id, s]));
+  for (const s of src.sourceRegister.sources) {
+    const { error } = resolveReplacement(s, sourcesById);
+    if (error) errors.push(`source-register: ${s.id} ${error}`);
   }
 
   // Jurisdictions
