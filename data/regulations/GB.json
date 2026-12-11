@@ -1,0 +1,251 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "GB",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "GB",
+      "id": "GB-OSA",
+      "name": "Online Safety Act 2023 – highly effective age assurance",
+      "reference": "Online Safety Act 2023; Ofcom guidance",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content",
+        "social_media",
+        "general_online_safety"
+      ],
+      "register_refs": [
+        "I03"
+      ],
+      "summary_claim_ids": [
+        "GB-OSA.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "Ofcom",
+          "role": "enforcement",
+          "claim_ids": [
+            "GB-OSA.c1"
+          ]
+        },
+        {
+          "name": "ICO",
+          "role": "data_protection",
+          "claim_ids": [
+            "GB-OSA.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "GB-OSA.c5"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "GB-OSA.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "GBP",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 18000000,
+          "percentage": 10,
+          "turnover_basis": "qualifying worldwide revenue",
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Whichever is higher (legacy, unsourced).",
+          "claim_ids": [
+            "GB-OSA.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [
+        {
+          "id": "GB-OSA.a1",
+          "date": null,
+          "actor": "Ofcom",
+          "target": null,
+          "description": "15 OSA penalties reported; dated enforcement register to be obtained.",
+          "claim_ids": [
+            "GB-OSA.c3"
+          ]
+        },
+        {
+          "id": "GB-OSA.a2",
+          "date": "2026-12-10",
+          "actor": "Ofcom",
+          "target": null,
+          "description": "Draft guidance published (consultation; not final).",
+          "claim_ids": [
+            "GB-OSA.c4"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within the UK.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "GB-OSA.c1",
+          "text": "Legacy summary: Ofcom provided guidance on requirements for highly effective age assurance; the ICO separately regulates data protection and privacy.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "GB-OSA.c2",
+          "text": "Legacy page stated fines of up to £18 million or 10% of qualifying worldwide revenue (whichever is higher).",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "GB-OSA.c3",
+          "text": "Ofcom has reportedly issued 15 Online Safety Act penalties.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S054"
+          ],
+          "locator": null,
+          "register_ref": "I03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "GB-OSA.c4",
+          "text": "Ofcom published draft guidance on 2026-12-10.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S054"
+          ],
+          "locator": null,
+          "register_ref": "I03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "GB-OSA.c5",
+          "text": "Legacy page listed the UK requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "GB",
+      "id": "GB-U16-SOCIAL",
+      "name": "UK under-16 social media restriction",
+      "reference": "Statute/regulations to be obtained",
+      "instrument_type": "statute",
+      "sectors": [
+        "social_media"
+      ],
+      "register_refs": [
+        "I03"
+      ],
+      "summary_claim_ids": [
+        "GB-U16-SOCIAL.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": {
+        "value": 16,
+        "claim_ids": [
+          "GB-U16-SOCIAL.c1"
+        ]
+      },
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": null,
+        "enforcement": "not_commenced",
+        "claim_ids": [
+          "GB-U16-SOCIAL.c1"
+        ],
+        "note": "Legislative basis not obtained."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2027-05-26",
+        "claim_ids": [
+          "GB-U16-SOCIAL.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "GB-U16-SOCIAL.c1",
+          "text": "Candidate commencement of under-16 social media restriction on 2027-05-26.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S054"
+          ],
+          "locator": null,
+          "register_ref": "I03",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

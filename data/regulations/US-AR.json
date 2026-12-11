@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-AR",
+  "last_reviewed": null,
+  "notes": [
+    "Legacy entry carried over without a citation. Statute reference, commencement date, remedies and enforcing actor have not been recorded or verified."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-AR",
+      "id": "US-AR-AV",
+      "name": "Arkansas adult-content age-verification law (citation not yet recorded)",
+      "reference": null,
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "AUDIT"
+      ],
+      "summary_claim_ids": [
+        "US-AR-AV.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Reasonable age verification (legacy summary; specific accepted methods unverified)"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-AR-AV.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-AR-AV.c2"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Arkansas.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-AR-AV.c1",
+          "text": "Legacy summary: requires 'reasonable age verification', which can include a digitized ID card, government-issued identification, or any commercially reasonable method.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AR-AV.c2",
+          "text": "Legacy page listed this Arkansas requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

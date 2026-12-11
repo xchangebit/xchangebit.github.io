@@ -1,0 +1,140 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-GA",
+  "last_reviewed": null,
+  "notes": [
+    "Not to be confused with the country Georgia (GE)."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-GA",
+      "id": "US-GA-39-5-5",
+      "name": "Georgia (US) O.C.G.A. § 39-5-5 – age verification for material harmful to minors",
+      "reference": "O.C.G.A. § 39-5-5 (official codification to be confirmed)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C10"
+      ],
+      "summary_claim_ids": [
+        "US-GA-39-5-5.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digitized ID card",
+          "Third-party commercially available database",
+          "Public or private transactional data"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-GA-39-5-5.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-GA-39-5-5.c3"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-GA-39-5-5.p1",
+          "remedy": "civil_penalty",
+          "actor": "unknown",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 10000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": "Enforcing actor not yet verified; source is an unofficial code mirror.",
+          "claim_ids": [
+            "US-GA-39-5-5.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "IAL2",
+          "description": "Register says add IAL2 only if the operative statute supports it; not added.",
+          "claim_ids": [],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Georgia.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-GA-39-5-5.c1",
+          "text": "Legacy summary: requires 'reasonable age verification methods', which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-GA-39-5-5.c2",
+          "text": "Civil penalty of up to $10,000 per violation.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S016"
+          ],
+          "locator": "§ 39-5-5 (unofficial mirror)",
+          "register_ref": "C10",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-GA-39-5-5.c3",
+          "text": "Legacy page listed Georgia's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

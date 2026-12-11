@@ -1,0 +1,192 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "IT",
+  "last_reviewed": null,
+  "notes": [
+    "EU-level obligations are recorded under the European Union (EU)."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "IT",
+      "id": "IT-AGCOM-AV",
+      "name": "Italy AGCOM age-verification resolution for adult content",
+      "reference": "AGCOM resolution (number to be obtained)",
+      "instrument_type": "regulation",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "I04"
+      ],
+      "summary_claim_ids": [
+        "IT-AGCOM-AV.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "AGCOM",
+          "role": "enforcement",
+          "claim_ids": [
+            "IT-AGCOM-AV.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "IT-AGCOM-AV.c4"
+        ],
+        "note": "Effect of TAR Lazio ruling disputed; territorial scope to be verified."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": [
+          {
+            "provision": "Domestic and non-EU providers",
+            "commencement": "2025-11-12",
+            "enforcement": "unknown",
+            "claim_ids": [
+              "IT-AGCOM-AV.c2"
+            ],
+            "note": null
+          },
+          {
+            "provision": "Providers established in other EU member states",
+            "commencement": "2026-02-01",
+            "enforcement": "unknown",
+            "claim_ids": [
+              "IT-AGCOM-AV.c2"
+            ],
+            "note": null
+          },
+          {
+            "provision": "Blocking measures",
+            "commencement": "2026-03-18",
+            "enforcement": "unknown",
+            "claim_ids": [
+              "IT-AGCOM-AV.c3"
+            ],
+            "note": null
+          }
+        ]
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "IT-AGCOM-AV.p1",
+          "remedy": "blocking_order",
+          "actor": "regulator",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "IT-AGCOM-AV.c3"
+          ]
+        }
+      ],
+      "litigation": [
+        {
+          "id": "IT-AGCOM-AV.l1",
+          "case": "TAR Lazio ruling on AGCOM resolution",
+          "court": "TAR Lazio",
+          "date": "2026-04-07",
+          "scope": "unknown",
+          "provisions_affected": [],
+          "effect": "Disputed: 'limits automatic application' vs 'annuls the resolution'.",
+          "claim_ids": [
+            "IT-AGCOM-AV.c4"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to €250,000 (approximately $270,000 USD)…",
+          "reason": "Unsourced; identical to the French figure (likely copy error).",
+          "register_ref": "AUDIT",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Italy.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "IT-AGCOM-AV.c1",
+          "text": "Legacy summary: AGCOM has detailed requirements focusing on user control over data, data minimisation and a 'double-anonymity' principle.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S055"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IT-AGCOM-AV.c2",
+          "text": "Applies from 2025-11-12 to domestic and non-EU providers and from 2026-02-01 to providers established in other EU member states.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S055",
+            "S056"
+          ],
+          "locator": null,
+          "register_ref": "I04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IT-AGCOM-AV.c3",
+          "text": "Blocking measures from 2026-03-18.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S056"
+          ],
+          "locator": null,
+          "register_ref": "I04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IT-AGCOM-AV.c4",
+          "text": "TAR Lazio ruling on 2026-04-07 limits automatic application (one source reports annulment of the resolution).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S057"
+          ],
+          "locator": null,
+          "register_ref": "I04",
+          "evidence_state": "disputed"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

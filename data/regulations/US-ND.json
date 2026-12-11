@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-ND",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-ND",
+      "id": "US-ND-HB1561",
+      "name": "North Dakota HB 1561 / SB 2380 (2025) – age verification",
+      "reference": "HB 1561; SB 2380 (final laws not yet obtained)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U04"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-ND-HB1561.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-08-01",
+        "claim_ids": [
+          "US-ND-HB1561.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-ND-HB1561.p1",
+          "remedy": "injunction",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-ND-HB1561.c2"
+          ]
+        },
+        {
+          "id": "US-ND-HB1561.p2",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Compensatory and exemplary damages.",
+          "claim_ids": [
+            "US-ND-HB1561.c2"
+          ]
+        },
+        {
+          "id": "US-ND-HB1561.p3",
+          "remedy": "attorney_fees",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-ND-HB1561.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-ND-HB1561.c1",
+          "text": "Effective date: 2025-08-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S042",
+            "S043"
+          ],
+          "locator": null,
+          "register_ref": "U04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-ND-HB1561.c2",
+          "text": "Private action for injunctive relief, compensatory and exemplary damages, and attorney fees.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S042"
+          ],
+          "locator": "Bill draft 25-0968-03000 – version not confirmed final",
+          "register_ref": "U04",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

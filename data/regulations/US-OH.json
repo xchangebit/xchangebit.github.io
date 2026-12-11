@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-OH",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-OH",
+      "id": "US-OH-1349-10",
+      "name": "Ohio ORC 1349.10 / 1349.101 – age verification",
+      "reference": "Ohio Rev. Code §§ 1349.10, 1349.101",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U05"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "Ohio Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-OH-1349-10.c2"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-OH-1349-10.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-09-30",
+        "claim_ids": [
+          "US-OH-1349-10.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-OH-1349-10.p1",
+          "remedy": "injunction",
+          "actor": "attorney_general",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Notice and 45-day cure period first; no private action.",
+          "claim_ids": [
+            "US-OH-1349-10.c2",
+            "US-OH-1349-10.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-OH-1349-10.c1",
+          "text": "Effective date: 2025-09-30.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S044",
+            "S045"
+          ],
+          "locator": null,
+          "register_ref": "U05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-OH-1349-10.c2",
+          "text": "Attorney General enforcement after notice and a 45-day cure period; injunctive relief.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S044",
+            "S045"
+          ],
+          "locator": null,
+          "register_ref": "U05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-OH-1349-10.c3",
+          "text": "No private right of action.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S044",
+            "S045"
+          ],
+          "locator": null,
+          "register_ref": "U05",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

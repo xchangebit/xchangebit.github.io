@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "jurisdictions.schema.json",
+  "title": "Jurisdictions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["description", "tracked_sectors", "jurisdictions"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "description": { "type": "string" },
+    "tracked_sectors": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "jurisdictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "type", "parent", "iso_3166", "topology", "legacy_names", "regulation_file", "assessment"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(EU|[A-Z]{2}(-[A-Z0-9]{1,3})?|X-[A-Z-]+)$" },
+          "name": { "type": "string", "minLength": 1 },
+          "type": { "enum": ["country", "territory", "subdivision", "supranational", "disputed_territory"] },
+          "parent": { "type": ["string", "null"] },
+          "iso_3166": { "type": ["string", "null"] },
+          "topology": {
+            "oneOf": [
+              { "type": "null" },
+              { "type": "object", "additionalProperties": false, "required": ["object", "id"], "properties": { "object": { "enum": ["countries", "states"] }, "id": { "type": "string" } } },
+              { "type": "object", "additionalProperties": false, "required": ["object", "name"], "properties": { "object": { "enum": ["countries", "states"] }, "name": { "type": "string" } } }
+            ]
+          },
+          "legacy_names": { "type": "array", "items": { "type": "string" } },
+          "members": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } },
+          "regulation_file": { "type": ["string", "null"], "pattern": "^data/regulations/[A-Z0-9-]+\\.json$" },
+          "assessment": {
+            "type": "object", "additionalProperties": false, "required": ["status", "sectors", "last_reviewed"],
+            "properties": {
+              "status": { "enum": ["not_assessed", "in_review", "assessed", "stale"] },
+              "sectors": { "type": "object", "additionalProperties": { "enum": ["not_assessed", "in_review", "assessed", "stale"] } },
+              "last_reviewed": { "oneOf": [{ "type": "null" }, { "type": "string", "format": "date" }] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

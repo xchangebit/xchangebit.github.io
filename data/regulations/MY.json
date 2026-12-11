@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "MY",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "MY",
+      "id": "MY-U16-SOCIAL",
+      "name": "Malaysia under-16 social media account restriction",
+      "reference": "MCMC code (official code to be obtained)",
+      "instrument_type": "code",
+      "sectors": [
+        "social_media"
+      ],
+      "register_refs": [
+        "I02"
+      ],
+      "summary_claim_ids": [
+        "MY-U16-SOCIAL.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [
+        "MY-U16-SOCIAL.c2"
+      ],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": {
+        "value": 16,
+        "claim_ids": [
+          "MY-U16-SOCIAL.c1"
+        ]
+      },
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "MCMC (Malaysian Communications and Multimedia Commission)",
+          "role": "enforcement",
+          "claim_ids": [
+            "MY-U16-SOCIAL.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "MY-U16-SOCIAL.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2026-06-01",
+        "claim_ids": [
+          "MY-U16-SOCIAL.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "MY-U16-SOCIAL.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "MYR",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 10000000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "MY-U16-SOCIAL.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "MY-U16-SOCIAL.c1",
+          "text": "Under-16 account restriction effective 2026-06-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S053"
+          ],
+          "locator": null,
+          "register_ref": "I02",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "MY-U16-SOCIAL.c2",
+          "text": "Applies to platforms with at least 8 million Malaysian users.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S053"
+          ],
+          "locator": null,
+          "register_ref": "I02",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "MY-U16-SOCIAL.c3",
+          "text": "Penalty up to RM10 million.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S053"
+          ],
+          "locator": null,
+          "register_ref": "I02",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

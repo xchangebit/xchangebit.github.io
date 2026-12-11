@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-WY",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-WY",
+      "id": "US-WY-HB43",
+      "name": "Wyoming HB 43 (2025) – age verification",
+      "reference": "HB 0043 (2025) enrolled act",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U08"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [
+        "US-WY-HB43.c4"
+      ],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-WY-HB43.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-07-01",
+        "claim_ids": [
+          "US-WY-HB43.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-WY-HB43.p1",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": 5000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_failed_verification",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-WY-HB43.c2",
+            "US-WY-HB43.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-WY-HB43.c1",
+          "text": "Effective date: 2025-07-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S049"
+          ],
+          "locator": null,
+          "register_ref": "U08",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-WY-HB43.c2",
+          "text": "Private action for $5,000 per failed verification.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S049"
+          ],
+          "locator": null,
+          "register_ref": "U08",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-WY-HB43.c3",
+          "text": "State enforcement is excluded (private enforcement only).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S049"
+          ],
+          "locator": null,
+          "register_ref": "U08",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-WY-HB43.c4",
+          "text": "Applicability threshold (share of harmful content) to be verified.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S049"
+          ],
+          "locator": null,
+          "register_ref": "U08",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

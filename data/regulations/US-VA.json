@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-VA",
+  "last_reviewed": null,
+  "notes": [
+    "Legacy entry carried over without a citation. Statute reference, commencement date, remedies and enforcing actor have not been recorded or verified."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-VA",
+      "id": "US-VA-AV",
+      "name": "Virginia adult-content age-verification law (citation not yet recorded)",
+      "reference": null,
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "AUDIT"
+      ],
+      "summary_claim_ids": [
+        "US-VA-AV.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Reasonable age verification (legacy summary; specific accepted methods unverified)"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-VA-AV.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-VA-AV.c2"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-VA-AV.p1",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 5000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": "Plus attorney fees (legacy, unsourced).",
+          "claim_ids": [
+            "US-VA-AV.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Virginia.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-VA-AV.c1",
+          "text": "Legacy summary: requires 'reasonable age verification methods', which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-VA-AV.c2",
+          "text": "Legacy page listed this Virginia requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-VA-AV.c3",
+          "text": "Legacy claim: civil liability allowing for damages of up to $5,000 per violation, plus attorney fees.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

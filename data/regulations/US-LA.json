@@ -1,0 +1,182 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-LA",
+  "last_reviewed": null,
+  "notes": [
+    "Louisiana social-media and app-store regimes are separate and tracked in docs/outstanding-research.md."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-LA",
+      "id": "US-LA-AV",
+      "name": "Louisiana age verification for material harmful to minors",
+      "reference": "Louisiana Revised Statutes (section per S014, to be recorded)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C08"
+      ],
+      "summary_claim_ids": [
+        "US-LA-AV.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digitized ID card (e.g. LA Wallet)",
+          "Third-party commercially available database",
+          "Public or private transactional data"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-LA-AV.c1"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "Louisiana Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-LA-AV.c2"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-LA-AV.c5"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-LA-AV.p1",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 5000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_day",
+          "cap": null,
+          "trigger": null,
+          "conditions": "30-day notice before action.",
+          "claim_ids": [
+            "US-LA-AV.c2",
+            "US-LA-AV.c3"
+          ]
+        },
+        {
+          "id": "US-LA-AV.p2",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": 10000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": "Knowing violation",
+          "conditions": null,
+          "claim_ids": [
+            "US-LA-AV.c4"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Louisiana.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Replaced by candidate structured penalty citing S014 (C08 – Louisiana is a possible legitimate exception to the boilerplate).",
+          "register_ref": "C08",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-LA-AV.c1",
+          "text": "Legacy summary: requires 'reasonable age verification methods', which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-LA-AV.c2",
+          "text": "Attorney General enforcement after 30 days' notice.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S014"
+          ],
+          "locator": null,
+          "register_ref": "C08",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-LA-AV.c3",
+          "text": "Civil penalty of up to $5,000 per day.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S014"
+          ],
+          "locator": null,
+          "register_ref": "C08",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-LA-AV.c4",
+          "text": "Additional $10,000 per knowing violation.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S014"
+          ],
+          "locator": null,
+          "register_ref": "C08",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-LA-AV.c5",
+          "text": "Legacy page listed Louisiana's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

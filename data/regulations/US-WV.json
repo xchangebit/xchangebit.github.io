@@ -1,0 +1,161 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-WV",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-WV",
+      "id": "US-WV-HB4412",
+      "name": "West Virginia HB 4412 – age verification",
+      "reference": "W. Va. Code ch. 49A, art. 1",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U07"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "West Virginia Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-WV-HB4412.c2"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-WV-HB4412.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2026-06-12",
+        "claim_ids": [
+          "US-WV-HB4412.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-WV-HB4412.p1",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": 10000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_day",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-WV-HB4412.c2"
+          ]
+        },
+        {
+          "id": "US-WV-HB4412.p2",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 250000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "total",
+          "cap": null,
+          "trigger": "Minor accessed the material",
+          "conditions": null,
+          "claim_ids": [
+            "US-WV-HB4412.c2"
+          ]
+        },
+        {
+          "id": "US-WV-HB4412.p3",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": 10000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_incident",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-WV-HB4412.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-WV-HB4412.c1",
+          "text": "Effective date: 2026-06-12.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S048",
+            "S050"
+          ],
+          "locator": null,
+          "register_ref": "U07",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-WV-HB4412.c2",
+          "text": "Attorney General civil penalty of $10,000 per day and up to $250,000 where a minor accessed the material.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S048"
+          ],
+          "locator": null,
+          "register_ref": "U07",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-WV-HB4412.c3",
+          "text": "Private action for $10,000 per incident.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S048"
+          ],
+          "locator": null,
+          "register_ref": "U07",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

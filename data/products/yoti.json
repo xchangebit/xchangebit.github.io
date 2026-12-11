@@ -1,0 +1,2661 @@
+{
+  "$schema": "../schema/products.schema.json",
+  "owner": "Yoti",
+  "commercial_owner_approval": null,
+  "disclaimer": "Commercial product suggestions only. They are separate from the legally accepted methodologies recorded for each law, are not legal advice, do not imply regulator approval or certification, and do not promise compliance. All classifications are pending commercial-owner approval and evidence.",
+  "classification_values": {
+    "certified": "Certified/approved for this regime by the competent body (evidence required).",
+    "applicable": "Method type is accepted under the regime (evidence required).",
+    "conditional": "Acceptable only subject to conditions (evidence required).",
+    "pending": "Not yet assessed against the regime; carried over from the legacy page.",
+    "not_applicable": "Not suitable for this regime (evidence required)."
+  },
+  "provenance": "Product lists carried over from legacy index.html @ c16e37f. age-regulations.html contained a divergent older list (e.g. Age Tokens instead of Yoti Keys); index.html was treated as canonical. MIT ID renamed MitID (C22).",
+  "products": [
+    {
+      "id": "yoti-digital-id-wallet",
+      "name": "Yoti Digital ID Wallet",
+      "provider": "yoti"
+    },
+    {
+      "id": "digital-id-wallet",
+      "name": "Digital ID Wallet",
+      "provider": "yoti"
+    },
+    {
+      "id": "facial-age-estimation",
+      "name": "Facial Age Estimation",
+      "provider": "yoti"
+    },
+    {
+      "id": "age-from-id-document",
+      "name": "Age from ID Document",
+      "provider": "yoti"
+    },
+    {
+      "id": "yoti-keys",
+      "name": "Yoti Keys",
+      "provider": "yoti"
+    },
+    {
+      "id": "age-keys",
+      "name": "Age Keys",
+      "provider": "yoti"
+    },
+    {
+      "id": "age-tokens",
+      "name": "Age Tokens",
+      "provider": "yoti"
+    },
+    {
+      "id": "email-age-inference",
+      "name": "Email Age Inference",
+      "provider": "yoti"
+    },
+    {
+      "id": "mobile-age-check",
+      "name": "Mobile age check",
+      "provider": "yoti"
+    },
+    {
+      "id": "database-checks",
+      "name": "Database checks",
+      "provider": "yoti"
+    },
+    {
+      "id": "ssn-checks",
+      "name": "SSN checks",
+      "provider": "yoti"
+    },
+    {
+      "id": "credit-card-checks",
+      "name": "Credit Card checks",
+      "provider": "yoti"
+    },
+    {
+      "id": "credit-card-age-check",
+      "name": "Credit Card age check",
+      "provider": "yoti"
+    },
+    {
+      "id": "address-database-checks",
+      "name": "Address database checks",
+      "provider": "yoti"
+    },
+    {
+      "id": "la-wallet",
+      "name": "Louisiana's LA Wallet",
+      "provider": "third_party"
+    },
+    {
+      "id": "cpf-checks",
+      "name": "CPF checks",
+      "provider": "yoti"
+    },
+    {
+      "id": "ftn",
+      "name": "FTN",
+      "provider": "third_party"
+    },
+    {
+      "id": "bankid-se",
+      "name": "Swedish BankID",
+      "provider": "third_party"
+    },
+    {
+      "id": "post-office-easyid",
+      "name": "Post Office EasyID",
+      "provider": "third_party"
+    },
+    {
+      "id": "lloyds-smart-id",
+      "name": "Lloyds Bank Smart ID",
+      "provider": "third_party"
+    },
+    {
+      "id": "mitid",
+      "name": "MitID",
+      "provider": "third_party"
+    },
+    {
+      "id": "us-anonymous-partner",
+      "name": "Anonymous age verification via US-based partner",
+      "provider": "third_party"
+    }
+  ],
+  "defaults": {
+    "world": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-subdivision": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "address-database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ]
+  },
+  "no_suggestions": [
+    "KP",
+    "AQ",
+    "TF"
+  ],
+  "jurisdictions": {
+    "US-AL": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AL-HB164"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AL-HB164"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AL-HB164"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AL-HB164"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-AZ": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AZ-HB2112"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AZ-HB2112"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AZ-HB2112"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AZ-HB2112"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-AR": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AR-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AR-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-AR-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-FL": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": "For 'standard' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "us-anonymous-partner",
+        "classification": "pending",
+        "context": "For 'anonymous' age verification",
+        "law_ids": [
+          "US-FL-501-1737"
+        ],
+        "evidence": null,
+        "note": "Legacy page stated that Yoti has partnered with a US-based company to provide a compliant solution. The partnership and its compliance with the anonymity conditions have not been verified; pending commercial owner confirmation."
+      }
+    ],
+    "US-GA": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-GA-39-5-5"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-ID": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-ID-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-IN": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-IN-SB17"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-KS": [
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KS-SB394"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-KY": [
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-KY-HB278"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-LA": [
+      {
+        "product": "la-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-LA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-MS": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MS-SB2346"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-MT": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-MT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-NE": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NE-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-NY": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NY-SAFE"
+        ],
+        "evidence": null,
+        "note": "No certification of any Yoti method under the New York rule has been verified."
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NY-SAFE"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NY-SAFE"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-NY-SAFE"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-OK": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-tokens",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-OK-SB1959"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-SC": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-SC-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-VA": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-VA-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-TN": [
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TN-PMA"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TN-PMA"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-TX": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-TX-HB1181"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "US-UT": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "ssn-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "US-UT-AV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "AU": [
+      {
+        "product": "digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "BR": [
+      {
+        "product": "digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "BR-L15211"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "BR-L15211"
+        ],
+        "evidence": null,
+        "note": "Candidate evidence (BR-L15211.c7) indicates facial age estimation may be acceptable only subject to conditions."
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "BR-L15211"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "BR-L15211"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "cpf-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "BR-L15211"
+        ],
+        "evidence": null,
+        "note": "Candidate evidence (BR-L15211.c6) indicates a CPF number alone is insufficient; must not be presented as a standalone method."
+      }
+    ],
+    "DE": [
+      {
+        "product": "digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "DE-JMSTV"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "DE-JMSTV"
+        ],
+        "evidence": null,
+        "note": "No KJM approval of any Yoti method has been verified in this dataset."
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "DE-JMSTV"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "FI": [
+      {
+        "product": "ftn",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "FR": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "FR-SREN"
+        ],
+        "evidence": null,
+        "note": "Legacy page: 'The system is designed to provide double-anonymity by separating the age proof from the user's identity and the requesting platform.' Conformity with the ARCOM standard has not been verified."
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "FR-SREN"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "FR-SREN"
+        ],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "FR-SREN"
+        ],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "ID": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "IE": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "IT": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [
+          "IT-AGCOM-AV"
+        ],
+        "evidence": null,
+        "note": "Legacy page: 'The system is designed to provide double-anonymity by separating the age proof from the user's identity and the requesting platform.' Conformity with AGCOM requirements has not been verified."
+      }
+    ],
+    "PL": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "ES": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "SE": [
+      {
+        "product": "bankid-se",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "GB": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "post-office-easyid",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "lloyds-smart-id",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-tokens",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mobile-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "email-age-inference",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "credit-card-age-check",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "address-database-checks",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "DK": [
+      {
+        "product": "yoti-digital-id-wallet",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "age-from-id-document",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "mitid",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "AW": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "AX": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "BL": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "CC": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "CK": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "CW": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "CX": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "EH": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "FK": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "GP": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "GF": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "IO": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "MF": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "PF": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "RE": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "SH": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "SJ": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "PM": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "SX": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "TK": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ],
+    "WF": [
+      {
+        "product": "facial-age-estimation",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      },
+      {
+        "product": "yoti-keys",
+        "classification": "pending",
+        "context": null,
+        "law_ids": [],
+        "evidence": null,
+        "note": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-TN",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-TN",
+      "id": "US-TN-PMA",
+      "name": "Tennessee Protect Tennessee Minors Act (SB 1792, 2024)",
+      "reference": "SB 1792 (chaptered)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C04"
+      ],
+      "summary_claim_ids": [
+        "US-TN-PMA.c5"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [
+        "US-TN-PMA.c5",
+        "US-TN-PMA.c6",
+        "US-TN-PMA.c8"
+      ],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Government ID with liveness test (legacy summary)"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-TN-PMA.c5"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "Tennessee Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-TN-PMA.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-TN-PMA.c1",
+          "US-TN-PMA.c4"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-01-01",
+        "claim_ids": [
+          "US-TN-PMA.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-TN-PMA.p1",
+          "remedy": "criminal_offence",
+          "actor": "prosecutor",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": "Class C felony",
+          "conditions": null,
+          "claim_ids": [
+            "US-TN-PMA.c2"
+          ]
+        },
+        {
+          "id": "US-TN-PMA.p2",
+          "remedy": "civil_enforcement",
+          "actor": "attorney_general",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-TN-PMA.c3"
+          ]
+        },
+        {
+          "id": "US-TN-PMA.p3",
+          "remedy": "private_action",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-TN-PMA.c3"
+          ]
+        }
+      ],
+      "litigation": [
+        {
+          "id": "US-TN-PMA.l1",
+          "case": "Challenge to Protect Tennessee Minors Act (case name to be confirmed)",
+          "court": null,
+          "date": "2025-01-13",
+          "scope": "unknown",
+          "provisions_affected": [],
+          "effect": "Stay reported on 2025-01-13 permitting enforcement; current posture unverified.",
+          "claim_ids": [
+            "US-TN-PMA.c4"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Commencement date",
+          "description": "Legacy '01-07-2025' (ambiguous format) vs candidate 2025-01-01.",
+          "claim_ids": [
+            "US-TN-PMA.c1",
+            "US-TN-PMA.c7"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Tennessee.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-TN-PMA.c1",
+          "text": "Effective date: 2025-01-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S005"
+          ],
+          "locator": null,
+          "register_ref": "C04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TN-PMA.c2",
+          "text": "Violation is a Class C felony (criminal offence rather than a daily fine).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S005"
+          ],
+          "locator": null,
+          "register_ref": "C04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TN-PMA.c3",
+          "text": "Attorney General and private civil remedies are available.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S005"
+          ],
+          "locator": null,
+          "register_ref": "C04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TN-PMA.c4",
+          "text": "A court stay entered on 2025-01-13 allowed enforcement to proceed (court, scope and current posture to be confirmed).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S006"
+          ],
+          "locator": null,
+          "register_ref": "C04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TN-PMA.c5",
+          "text": "Legacy summary: requires 'government ID with a liveness test' and must use 'the device by which the attempt to view content' is being made.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TN-PMA.c6",
+          "text": "Legacy claim: Tennessee requires reverification every 60 minutes.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": "C04",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TN-PMA.c7",
+          "text": "Legacy page gave the enforcement date as '01-07-2025'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "disputed"
+        },
+        {
+          "id": "US-TN-PMA.c8",
+          "text": "Legacy-implied claim about ongoing retention limits requires verification.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": "C04",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

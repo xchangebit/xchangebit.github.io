@@ -1,0 +1,238 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "DE",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "DE",
+      "id": "DE-JMSTV",
+      "name": "Jugendmedienschutz-Staatsvertrag (JMStV) – closed user groups for adult content",
+      "reference": "JMStV (consolidated text per S028)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C17"
+      ],
+      "summary_claim_ids": [
+        "DE-JMSTV.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "KJM (Kommission für Jugendmedienschutz)",
+          "role": "approval_of_age_verification_systems",
+          "claim_ids": [
+            "DE-JMSTV.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "DE-JMSTV.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "DE-JMSTV.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "EUR",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 500000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "DE-JMSTV.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Maximum fine",
+          "description": "Legacy €50,000 vs candidate €500,000.",
+          "claim_ids": [
+            "DE-JMSTV.c2",
+            "DE-JMSTV.c3"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Germany.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "DE-JMSTV.c1",
+          "text": "Legacy summary: the KJM evaluates and approves age verification systems.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S028"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "DE-JMSTV.c2",
+          "text": "Administrative fines of up to €500,000.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S028"
+          ],
+          "locator": null,
+          "register_ref": "C17",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "DE-JMSTV.c3",
+          "text": "Legacy page stated fines of up to €50,000.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "disputed"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "DE",
+      "id": "DE-JMSTV-S12",
+      "name": "JMStV § 12 – youth protection mechanism for operating systems/apps",
+      "reference": "JMStV § 12 (amendment; Landtag Niedersachsen Drs. 19/7122)",
+      "instrument_type": "statute",
+      "sectors": [
+        "device_os",
+        "app_store"
+      ],
+      "register_refs": [
+        "C17"
+      ],
+      "summary_claim_ids": [
+        "DE-JMSTV-S12.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "DE-JMSTV-S12.c1"
+        ],
+        "note": "Commencement not recorded."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "DE-JMSTV-S12.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "EUR",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 2000000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "DE-JMSTV-S12.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "DE-JMSTV-S12.c1",
+          "text": "§ 12 requires a youth protection mechanism at operating-system level.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S075",
+            "S028"
+          ],
+          "locator": "§ 12",
+          "register_ref": "C17",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "DE-JMSTV-S12.c2",
+          "text": "Fines of up to €2 million for operating-system/app duties (separate offences to be verified).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S075"
+          ],
+          "locator": null,
+          "register_ref": "C17",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

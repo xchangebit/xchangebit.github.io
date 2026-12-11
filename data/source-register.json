@@ -1,0 +1,1530 @@
+{
+  "$schema": "./schema/source-register.schema.json",
+  "description": "Register of research sources. Seed sources S001-S075 come from issue #1 and are research leads, not publication authority. A successful HTTP response does not verify legal accuracy. A retrieval failure does not mean a law was repealed.",
+  "sources": [
+    {
+      "id": "S001",
+      "url": "https://www.azleg.gov/legtext/57leg/1r/laws/0193.htm",
+      "label": "Arizona Laws 2025 (57th Leg., 1st Reg. Sess.), chapter 193 – candidate HB 2112 chaptered text",
+      "source_type": "session_law",
+      "authority": "primary",
+      "related_register_ids": [
+        "C01"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S002",
+      "url": "https://legiscan.com/OK/bill/SB1959/2024",
+      "label": "LegiScan tracker: Oklahoma SB 1959 (2024)",
+      "source_type": "legislative_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C02"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S003",
+      "url": "https://action.freespeechcoalition.com/bill/oklahoma-sb-1959/",
+      "label": "Free Speech Coalition tracker: Oklahoma SB 1959",
+      "source_type": "advocacy_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C02"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S004",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2300-2399/SB2346IN.htm",
+      "label": "Mississippi SB 2346 (2023) – introduced version (not enacted text)",
+      "source_type": "bill_text_introduced",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "C03"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S005",
+      "url": "https://legiscan.com/TN/text/SB1792/id/3005836/Tennessee-2023-SB1792-Chaptered.pdf",
+      "label": "Tennessee SB 1792 chaptered text (LegiScan mirror)",
+      "source_type": "bill_text_chaptered",
+      "authority": "primary_mirror",
+      "related_register_ids": [
+        "C04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S006",
+      "url": "https://www.tn.gov/attorneygeneral/news/2025/1/13/pr25-2.html",
+      "label": "Tennessee Attorney General press release, 2025-01-13",
+      "source_type": "government_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S007",
+      "url": "https://ag.ny.gov/safe-for-kids-act-final-rule",
+      "label": "New York Attorney General – SAFE for Kids Act final rule",
+      "source_type": "regulator",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C05"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S008",
+      "url": "https://ag.ny.gov/resources/individuals/consumer-issues/technology/protecting-children-online",
+      "label": "New York Attorney General – Protecting children online",
+      "source_type": "regulator",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C05"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S009",
+      "url": "https://ballotpedia.org/Free_Speech_Coalition,_Inc._v._Paxton",
+      "label": "Ballotpedia: Free Speech Coalition, Inc. v. Paxton",
+      "source_type": "encyclopedia",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C06"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S010",
+      "url": "https://www.scotusblog.com/2025/06/court-allows-texas-law-on-age-verification-for-pornography-sites/",
+      "label": "SCOTUSblog: Court allows Texas law on age verification for pornography sites",
+      "source_type": "legal_news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C06"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S011",
+      "url": "https://www.cbsnews.com/news/supreme-court-texas-porn-age-verification-law",
+      "label": "CBS News: Supreme Court Texas age verification law",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C06"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S012",
+      "url": "https://reclaimthenet.org/bill/utah-sb-73",
+      "label": "Reclaim The Net tracker: Utah SB 73",
+      "source_type": "advocacy_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C07"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S013",
+      "url": "https://www.biometricupdate.com/202609/utahs-vpn-age-check-provision-blocked-over-strict-geolocation-standard",
+      "label": "Biometric Update: Utah VPN age-check provision blocked",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C07"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S014",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=1337821",
+      "label": "Louisiana Legislature – Revised Statutes section (document 1337821)",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "C08"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S015",
+      "url": "https://m.flsenate.gov/Statutes/501.1737",
+      "label": "Florida Statutes s. 501.1737",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "C09"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S016",
+      "url": "https://law.counselstack.com/statute/ga/39-5-5",
+      "label": "O.C.G.A. § 39-5-5 (unofficial CounselStack mirror)",
+      "source_type": "codified_statute_unofficial",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C10"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S017",
+      "url": "https://kssos.org/publications/sessionlaws/2024/Chapter-28-SB-394.html",
+      "label": "Kansas Session Laws 2024, Chapter 28 (SB 394)",
+      "source_type": "session_law",
+      "authority": "primary",
+      "related_register_ids": [
+        "C11"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S018",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hb278/bill.pdf",
+      "label": "Kentucky HB 278 (2024 RS) bill text – version not confirmed as enacted",
+      "source_type": "bill_text_unconfirmed_version",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "C12"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S019",
+      "url": "https://legiscan.com/AL/text/HB164/id/2979226/Alabama-2024-HB164-Enrolled.pdf",
+      "label": "Alabama HB 164 (2024) enrolled text (LegiScan mirror)",
+      "source_type": "bill_text_enrolled",
+      "authority": "primary_mirror",
+      "related_register_ids": [
+        "C13"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S020",
+      "url": "https://legiscan.com/IN/text/SB0017/id/2938133/Indiana-2024-SB0017-Comm_Sub.pdf",
+      "label": "Indiana SB 17 (2024) committee substitute (not enacted text)",
+      "source_type": "bill_text_committee",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "C14"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S021",
+      "url": "https://action.freespeechcoalition.com/bill/indiana-av-bill-2024/",
+      "label": "Free Speech Coalition tracker: Indiana AV bill 2024",
+      "source_type": "advocacy_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C14"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S022",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+      "label": "Brazil Lei nº 15.211/2025 (Planalto)",
+      "source_type": "statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "C15"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S023",
+      "url": "https://www.mattosfilho.com.br/unico/anpd-publica-guia-mecanismos/",
+      "label": "Mattos Filho: ANPD publishes guide on age mechanisms",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C15"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S024",
+      "url": "https://olhardigital.com.br/2026/12/09/internet-e-redes-sociais/anpd-define-regras-para-redes-sociais-verificarem-a-idade-de-seus-usuarios",
+      "label": "Olhar Digital: ANPD defines age verification rules (2026-12-09)",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C15"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S025",
+      "url": "https://questions.assemblee-nationale.fr/dyn/16/textes/l16t0286_texte-adopte-seance.pdf",
+      "label": "Assemblée nationale (16th legislature) texte adopté n° 286 – not final consolidated law",
+      "source_type": "bill_text_adopted_one_chamber",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "C16"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S026",
+      "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-06/cp260087en.pdf",
+      "label": "CJEU press release 87/26 (candidate: Case C-188/24)",
+      "source_type": "court_press_release",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C16"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S027",
+      "url": "https://thenextweb.com/news/france-social-media-ban-under-15s-constitutional-council",
+      "label": "The Next Web: France under-15 social media ban and Constitutional Council",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C16"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S028",
+      "url": "https://revosax.sachsen.de/vorschrift/2410-Jugendmedienschutz-Staatsvertrag",
+      "label": "Jugendmedienschutz-Staatsvertrag (JMStV) – REVOSax (Saxony official portal)",
+      "source_type": "statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "C17"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S029",
+      "url": "https://www.rajahtannasia.com/?p=198473",
+      "label": "Rajah & Tann Asia: Indonesia child protection regulation commentary",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C18"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S030",
+      "url": "https://www.usasean.org/article/indonesia-restricts-minors-access-high-risk-digital-platforms",
+      "label": "US-ASEAN Business Council: Indonesia restricts minors access to high-risk platforms",
+      "source_type": "industry_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C18"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S031",
+      "url": "https://newshub.medianet.com.au/2026/03/online-safety-codes-introduce-real-world-protections-for-children-online/142757/",
+      "label": "Medianet media release: online safety codes (2026-03)",
+      "source_type": "press_release",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C19"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S032",
+      "url": "https://www.pm.gov.au/media/stronger-powers-and-double-penalties-world-leading-social-media-law",
+      "label": "Prime Minister of Australia media release: stronger powers and double penalties",
+      "source_type": "government_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C19"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S033",
+      "url": "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed",
+      "label": "Australian Department of Infrastructure: Digital Duty of Care law passed",
+      "source_type": "government_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C19"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S034",
+      "url": "https://api.sejm.gov.pl/sejm/term10/prints/2697/2697.pdf",
+      "label": "Sejm (10th term) print no. 2697 – government bill",
+      "source_type": "bill_text_introduced",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "C20"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S035",
+      "url": "https://brpd.gov.pl/2026/12/02/ochrona-maloletnich-przed-dostepem-do-pornografii-w-internecie/",
+      "label": "Polish Ombudsman for Children (BRPD) statement, 2026-12-02",
+      "source_type": "government_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C20"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S036",
+      "url": "https://www.lagacetadesalamanca.es/nacional/leyes-sociales-gobierno-decaen-adelanto-electoral-violencia-20261005093010-nt.html",
+      "label": "La Gaceta de Salamanca: government social bills lapse on early election",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C21"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S037",
+      "url": "https://gacetamedica.com/politica/boe-oficializa-disolucion-cortes-comision-sanidad/",
+      "label": "Gaceta Médica: BOE formalises dissolution of the Cortes",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C21"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S038",
+      "url": "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1143.pdf",
+      "label": "Iowa Acts (91st GA, 2nd session) chapter 1143",
+      "source_type": "session_law",
+      "authority": "primary",
+      "related_register_ids": [
+        "U01"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S039",
+      "url": "https://action.freespeechcoalition.com/bill/iowa-hf-62/",
+      "label": "Free Speech Coalition tracker: Iowa HF 62",
+      "source_type": "advocacy_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "U01"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S040",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.3405",
+      "label": "Missouri Revised Statutes § 407.3405",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "U02"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S041",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_66/Article_51.html",
+      "label": "North Carolina General Statutes Chapter 66, Article 51",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "U03"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S042",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0968-03000.pdf",
+      "label": "North Dakota 69th Legislative Assembly bill draft 25-0968-03000 (version not confirmed final)",
+      "source_type": "bill_text_unconfirmed_version",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "U04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S043",
+      "url": "https://reclaimthenet.org/bill/north-dakota-hb-1561",
+      "label": "Reclaim The Net tracker: North Dakota HB 1561",
+      "source_type": "advocacy_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "U04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S044",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.10",
+      "label": "Ohio Revised Code § 1349.10",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "U05"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S045",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1349.101",
+      "label": "Ohio Revised Code § 1349.101",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "U05"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S046",
+      "url": "https://sdlegislature.gov/api/Statutes/22-24-69.html",
+      "label": "South Dakota Codified Laws § 22-24-69",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "U06"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S047",
+      "url": "https://action.freespeechcoalition.com/bill/south-dakota-hb-1053/",
+      "label": "Free Speech Coalition tracker: South Dakota HB 1053",
+      "source_type": "advocacy_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "U06"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S048",
+      "url": "https://code.wvlegislature.gov/pdf/49A-1/",
+      "label": "West Virginia Code chapter 49A, article 1",
+      "source_type": "codified_statute",
+      "authority": "primary",
+      "related_register_ids": [
+        "U07"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S049",
+      "url": "https://www.wyoleg.gov/2025/Enroll/HB0043.pdf",
+      "label": "Wyoming HB 0043 (2025) enrolled act",
+      "source_type": "bill_text_enrolled",
+      "authority": "primary",
+      "related_register_ids": [
+        "U08"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S050",
+      "url": "https://www.recordinglaw.com/us-laws/age-verification-laws/",
+      "label": "RecordingLaw: US age verification laws overview",
+      "source_type": "secondary_overview",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C01",
+        "U03",
+        "U06",
+        "U07"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S051",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-pornhub-stripchat-xnxx-and-xvideos-breach-digital-services-act",
+      "label": "European Commission: preliminary findings against Pornhub, Stripchat, XNXX and XVideos under the DSA",
+      "source_type": "regulator_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "I01"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S052",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026PC0681",
+      "label": "EUR-Lex COM(2026) 681 – Commission proposal (candidate: KIDS Act)",
+      "source_type": "legislative_proposal",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "I01"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S053",
+      "url": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "label": "Malay Mail: Malaysia under-16 social media rule starts (2026-06-01)",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I02"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S054",
+      "url": "https://uk.news.yahoo.com/ofcom-hits-back-risk-averse-123731296.html",
+      "label": "Yahoo News UK: Ofcom hits back at risk-averse claims",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I03"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S055",
+      "url": "https://www.agcom.it/comunicazione/comunicati-stampa/comunicato-stampa-76",
+      "label": "AGCOM press release no. 76",
+      "source_type": "regulator_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "I04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S056",
+      "url": "https://www.agcom.it/comunicazione/comunicati-stampa/comunicato-stampa-26",
+      "label": "AGCOM press release no. 26",
+      "source_type": "regulator_press",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "I04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S057",
+      "url": "https://www.federprivacy.org/informazione/societa/il-tar-del-lazio-annulla-la-delibera-agcom-sulla-verifica-dell-eta-per-i-siti-porno",
+      "label": "Federprivacy: TAR Lazio annuls AGCOM age-verification resolution",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I04"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S058",
+      "url": "https://www.lawsociety.ie/gazette/top-stories/2026/september/cnams-first-probe-under-online-safety-code/",
+      "label": "Law Society Gazette (Ireland): CnaM first probe under Online Safety Code",
+      "source_type": "legal_news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I05"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S059",
+      "url": "https://avpassociation.com/app-store-accountability-act/",
+      "label": "Age Verification Providers Association: App Store Accountability Act",
+      "source_type": "industry_association",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I06"
+      ],
+      "provenance": "Seed link from issue #1: reported retrieved by Claude from its five-page remediation PDF (some via cache). Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S060",
+      "url": "https://maxintel.org/age-verification-laws-privacy-2026.html",
+      "label": "MaxIntel: age verification laws and privacy 2026",
+      "source_type": "secondary_overview",
+      "authority": "secondary",
+      "related_register_ids": [],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S061",
+      "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/new-york-attorney-general-releases-final-rules-for-safe-for-kids-act",
+      "label": "Hunton: NY AG releases final rules for SAFE for Kids Act",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C05"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S062",
+      "url": "https://www.zwillgen.com/privacy/new-yorks-final-rules-for-kids-set-a-new-benchmark-for-age-assurance/",
+      "label": "ZwillGen: New York final rules set benchmark for age assurance",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C05"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S063",
+      "url": "https://captaincompliance.com/education/brazil-anpd-age-verification-guidance-eca-digital-deadline/",
+      "label": "Captain Compliance: Brazil ANPD age verification guidance",
+      "source_type": "secondary_overview",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C15"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S064",
+      "url": "https://ppc.land/brazils-anpd-lets-face-scans-count-as-age-verification-with-conditions/",
+      "label": "PPC Land: ANPD lets face scans count as age verification with conditions",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C15"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S065",
+      "url": "https://en.tempo.co/read/2095527/indonesias-komdigi-to-summon-meta-google-over-child-protection-rules",
+      "label": "Tempo: Komdigi to summon Meta, Google over child protection rules",
+      "source_type": "news",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C18"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S066",
+      "url": "https://www.esafety.gov.au/industry/regulatory-guidance",
+      "label": "eSafety Commissioner: regulatory guidance",
+      "source_type": "regulator",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C19"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S067",
+      "url": "https://www.allens.com.au/insights-news/insights/2026/12/australias-digital-duty-of-care-is-here-what-the-bill-means-for-online-services/",
+      "label": "Allens: Australia digital duty of care",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C19"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S068",
+      "url": "https://www.loc.gov/item/global-legal-monitor/2026-09-16/france-constitutional-council-rules-against-the-ban-on-social-media-for-children-under-15",
+      "label": "Library of Congress Global Legal Monitor: France Constitutional Council (2026-09-16)",
+      "source_type": "official_legal_monitor",
+      "authority": "official_secondary",
+      "related_register_ids": [
+        "C16"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S069",
+      "url": "https://kinki.agency/blog/verification-age-site-adulte/",
+      "label": "Kinki Agency blog: age verification on adult sites (France)",
+      "source_type": "commercial_blog",
+      "authority": "commercial",
+      "related_register_ids": [
+        "C16"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S070",
+      "url": "https://www.lexology.com/library/detail.aspx?g=046bbbaf-efbd-417e-bada-4fa3302a843b",
+      "label": "Lexology: Poland draft act on protection of minors",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C20"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S071",
+      "url": "https://leniwyposel.pl/procesy/2697/",
+      "label": "Leniwy Poseł: legislative process tracker for print 2697",
+      "source_type": "civic_tracker",
+      "authority": "secondary",
+      "related_register_ids": [
+        "C20"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S072",
+      "url": "https://www.wsgr.com/en/insights/european-commission-proposes-eu-kids-act-to-restrict-childrens-access-to-online-services.html",
+      "label": "WSGR: European Commission proposes EU KIDS Act",
+      "source_type": "law_firm_commentary",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I01"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S073",
+      "url": "https://pitch.law/academy/children-online-kids-act-and-age-verification",
+      "label": "Pitch.law: KIDS Act and age verification",
+      "source_type": "secondary_overview",
+      "authority": "secondary",
+      "related_register_ids": [
+        "I01"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S074",
+      "url": "https://xident.io/blog/denmark-under-15-social-media-limit-july-2027-age-check-method-open-2026/",
+      "label": "Xident blog: Denmark under-15 social media limit",
+      "source_type": "commercial_blog",
+      "authority": "commercial",
+      "related_register_ids": [
+        "C22"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S075",
+      "url": "https://www.landtag-niedersachsen.de/Drucksachen/Drucksachen_19_07500/07001-07500/19-07122.pdf",
+      "label": "Landtag Niedersachsen Drucksache 19/7122 (candidate: JMStV amendment)",
+      "source_type": "parliamentary_document",
+      "authority": "official_non_final",
+      "related_register_ids": [
+        "C17"
+      ],
+      "provenance": "Seed link from issue #1: additional source from the original Markdown regulatory gap review. Not independently retrieved or verified.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    {
+      "id": "S076",
+      "url": "https://github.com/xchangebit/xchangebit.github.io/issues/1",
+      "label": "Issue #1 regulatory correction register (research candidate text; not a legal authority)",
+      "source_type": "internal_research_note",
+      "authority": "internal_research_note",
+      "related_register_ids": [
+        "I01",
+        "C07",
+        "U02",
+        "AUDIT"
+      ],
+      "provenance": "Issue #1 itself. Used only where the issue states a candidate fact without a specific seed URL; it records provenance and is never publication authority.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    }
+  ]
+}

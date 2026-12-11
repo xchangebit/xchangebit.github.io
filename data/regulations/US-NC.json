@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-NC",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-NC",
+      "id": "US-NC-PAVE",
+      "name": "North Carolina Pornography Age Verification Enforcement (PAVE) Act",
+      "reference": "N.C. Gen. Stat. Chapter 66, Article 51",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U03"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-NC-PAVE.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2024-01-01",
+        "claim_ids": [
+          "US-NC-PAVE.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-NC-PAVE.p1",
+          "remedy": "injunction",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-NC-PAVE.c2"
+          ]
+        },
+        {
+          "id": "US-NC-PAVE.p2",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Compensatory and punitive damages.",
+          "claim_ids": [
+            "US-NC-PAVE.c2"
+          ]
+        },
+        {
+          "id": "US-NC-PAVE.p3",
+          "remedy": "attorney_fees",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-NC-PAVE.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-NC-PAVE.c1",
+          "text": "Effective date: 2024-01-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S041",
+            "S050"
+          ],
+          "locator": null,
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NC-PAVE.c2",
+          "text": "Private action for injunctive relief, compensatory and punitive damages, and attorney fees.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S041"
+          ],
+          "locator": null,
+          "register_ref": "U03",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

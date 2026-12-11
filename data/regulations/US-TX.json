@@ -1,0 +1,333 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-TX",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-TX",
+      "id": "US-TX-HB1181",
+      "name": "Texas HB 1181 (2023) – age verification for sexual material harmful to minors",
+      "reference": "HB 1181 (2023); Tex. Civ. Prac. & Rem. Code ch. 129B (to be confirmed)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C06"
+      ],
+      "summary_claim_ids": [
+        "US-TX-HB1181.c5"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digital identification",
+          "Third-party commercially available database",
+          "Public or private transactional data"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-TX-HB1181.c5"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "Texas Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-TX-HB1181.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "partly_enjoined",
+        "claim_ids": [
+          "US-TX-HB1181.c1",
+          "US-TX-HB1181.c2"
+        ],
+        "note": "Age-verification duty enforceable; health-warning provisions blocked."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": [
+          {
+            "provision": "Age-verification requirement",
+            "commencement": null,
+            "enforcement": "in_force",
+            "claim_ids": [
+              "US-TX-HB1181.c1"
+            ],
+            "note": null
+          },
+          {
+            "provision": "Health-warning requirement",
+            "commencement": null,
+            "enforcement": "enjoined",
+            "claim_ids": [
+              "US-TX-HB1181.c2"
+            ],
+            "note": null
+          }
+        ]
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-TX-HB1181.p1",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 10000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_day",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-TX-HB1181.c3"
+          ]
+        },
+        {
+          "id": "US-TX-HB1181.p2",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 250000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "total",
+          "cap": null,
+          "trigger": "Minor accessed the material",
+          "conditions": null,
+          "claim_ids": [
+            "US-TX-HB1181.c4"
+          ]
+        }
+      ],
+      "litigation": [
+        {
+          "id": "US-TX-HB1181.l1",
+          "case": "Free Speech Coalition, Inc. v. Paxton",
+          "court": "Supreme Court of the United States",
+          "date": "2025-06-27",
+          "scope": "specific_provisions",
+          "provisions_affected": [
+            "Age-verification requirement"
+          ],
+          "effect": "Age-verification requirement upheld (judgment text to be obtained). Health-warning provisions separately remain blocked.",
+          "claim_ids": [
+            "US-TX-HB1181.c1",
+            "US-TX-HB1181.c2"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $10,000 per day for non-compliance with age verification requirements.",
+          "reason": "Replaced by structured candidate penalties (C06).",
+          "register_ref": "C06",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Texas.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-TX-HB1181.c1",
+          "text": "The US Supreme Court entered judgment on 2025-06-27 (Free Speech Coalition v. Paxton) allowing the age-verification requirement to be enforced.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S009",
+            "S010",
+            "S011"
+          ],
+          "locator": null,
+          "register_ref": "C06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TX-HB1181.c2",
+          "text": "The health-warning provisions remain blocked.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S009"
+          ],
+          "locator": null,
+          "register_ref": "C06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TX-HB1181.c3",
+          "text": "Civil penalty of up to $10,000 per day.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S009"
+          ],
+          "locator": null,
+          "register_ref": "C06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TX-HB1181.c4",
+          "text": "Up to $250,000 additional penalty where a minor accessed the material.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S009"
+          ],
+          "locator": null,
+          "register_ref": "C06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TX-HB1181.c5",
+          "text": "Legacy summary: 'reasonable age verification methods' can include digital identification, a third-party service using a commercially available database, or public or private transactional data; legacy page cited a Fifth Circuit statement that companies could use techniques such as 'selfie matching' or age estimation.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "US-TX",
+      "id": "US-TX-SB2420",
+      "name": "Texas SB 2420 – App Store Accountability Act",
+      "reference": "SB 2420 (2025)",
+      "instrument_type": "statute",
+      "sectors": [
+        "app_store"
+      ],
+      "register_refs": [
+        "I06"
+      ],
+      "summary_claim_ids": [
+        "US-TX-SB2420.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "US-TX-SB2420.c1",
+          "US-TX-SB2420.c2",
+          "US-TX-SB2420.c3"
+        ],
+        "note": "Court orders not obtained; do not infer whole-law injunction."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [
+        {
+          "id": "US-TX-SB2420.l1",
+          "case": "Challenge to SB 2420 (case name and court to be confirmed)",
+          "court": null,
+          "date": null,
+          "scope": "unknown",
+          "provisions_affected": [],
+          "effect": "Conflicting reported stay dates (2026-05-28 / 2026-06-04); emergency relief reportedly declined 2026-07-06.",
+          "claim_ids": [
+            "US-TX-SB2420.c2",
+            "US-TX-SB2420.c3"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Stay date",
+          "description": "Sources report conflicting stay dates 2026-05-28 and 2026-06-04.",
+          "claim_ids": [
+            "US-TX-SB2420.c2"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-TX-SB2420.c1",
+          "text": "Enforceability is pending litigation.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S059"
+          ],
+          "locator": null,
+          "register_ref": "I06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-TX-SB2420.c2",
+          "text": "Conflicting reports of a stay on 2026-05-28 and 2026-06-04.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S059"
+          ],
+          "locator": null,
+          "register_ref": "I06",
+          "evidence_state": "disputed"
+        },
+        {
+          "id": "US-TX-SB2420.c3",
+          "text": "Emergency relief was reportedly declined on 2026-07-06.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S059"
+          ],
+          "locator": null,
+          "register_ref": "I06",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}
