@@ -106,7 +106,7 @@ export function lawCategory(law, today = todayIso()) {
   const leg = law.status?.legislative ?? null;
   const enf = law.status?.enforcement ?? 'unknown';
   if (leg === 'failed' || leg === 'vetoed' || leg === 'repealed') return 'inactive';
-  if (leg === 'proposed' || law.instrument_type === 'proposal' || law.instrument_type === 'recommendation') return 'proposed';
+  if (leg === 'proposed' || ['proposal', 'recommendation', 'guidance'].includes(law.instrument_type)) return 'proposed';
   if (enf === 'enjoined' || enf === 'partly_enjoined' || enf === 'suspended') return 'restricted';
   if (enf === 'not_commenced') return 'upcoming';
   if (enf === 'in_force') {
@@ -251,7 +251,7 @@ export function lawRows(aggregate, today = todayIso()) {
         category: lawCategory(law, today),
         effective: law.dates?.effective ?? null,
         minimumAge: law.minimum_age?.value ?? null,
-        methods: [...(law.methods?.accepted || [])]
+        methods: [...(law.methods?.accepted || []), ...(law.methods?.prohibited || [])]
       });
     }
   }

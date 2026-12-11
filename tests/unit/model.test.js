@@ -50,6 +50,8 @@ test('lawCategory: statuses, future dates and inactive bills', () => {
   assert.equal(lawCategory(makeLaw({ status: { legislative: 'enacted', enforcement: 'partly_enjoined', claim_ids: [], note: null } }), today), 'restricted');
   assert.equal(lawCategory(makeLaw({ status: { legislative: 'vetoed', enforcement: 'unknown', claim_ids: [], note: null } }), today), 'inactive');
   assert.equal(lawCategory(makeLaw({ instrument_type: 'proposal', status: { legislative: 'proposed', enforcement: 'not_commenced', claim_ids: [], note: null } }), today), 'proposed');
+  assert.equal(lawCategory(makeLaw({ instrument_type: 'guidance' }), today), 'proposed');
+  assert.equal(lawCategory(agg.regulations.EU.laws.find((l) => l.id === 'EU-DSA-ART28-GUIDELINES'), today), 'proposed');
   assert.equal(lawCategory(makeLaw({ status: { legislative: null, enforcement: 'unknown', claim_ids: [], note: null } }), today), 'unknown');
   assert.equal(lawCategory({}, today), 'unknown');
 });
@@ -132,6 +134,10 @@ test('lawRows / filterRows', () => {
   assert.ok(dated.every((r) => r.effective >= '2027-01-01'));
   assert.ok(filterRows(rows, { minAge: 16 }).every((r) => r.minimumAge === 16));
   assert.ok(filterRows(rows, { method: 'identification' }).every((r) => r.methods.some((m) => /identification/i.test(m))));
+  assert.ok(filterRows(rows, { method: 'CPF' }).some((r) => r.law.id === 'BR-L15211'));
+  for (const jid of ['BR', 'IE', 'PL']) {
+    assert.ok(filterRows(rows, { method: 'self-declaration' }).some((r) => r.jurisdictionId === jid));
+  }
   assert.equal(filterRows(rows, {}).length, rows.length);
 });
 
