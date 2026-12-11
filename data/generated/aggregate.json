@@ -15493,9 +15493,8 @@
   "products": {
     "owner": "Yoti",
     "commercial_owner_approval": null,
-    "disclaimer": "Commercial product suggestions only. They are separate from the legally accepted methodologies recorded for each law, are not legal advice, do not imply regulator approval or certification, and do not promise compliance. All classifications are pending commercial-owner approval and evidence.",
+    "disclaimer": "Commercial product suggestions only. They are separate from the legally accepted methodologies recorded for each law, are not legal advice, do not imply regulator approval, and do not promise compliance. All classifications are pending commercial-owner approval and evidence.",
     "classification_values": {
-      "certified": "Certified/approved for this regime by the competent body (evidence required).",
       "applicable": "Method type is accepted under the regime (evidence required).",
       "conditional": "Acceptable only subject to conditions (evidence required).",
       "pending": "Not yet assessed against the regime; carried over from the legacy page.",
@@ -16723,7 +16722,7 @@
             "US-NY-SAFE"
           ],
           "evidence": null,
-          "note": "No certification of any Yoti method under the New York rule has been verified."
+          "note": "No Yoti method has been verified under the New York rule."
         },
         {
           "product": "yoti-digital-id-wallet",

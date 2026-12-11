@@ -206,8 +206,12 @@ export function validateAll(src, opts = {}) {
       if (s.classification !== 'pending') {
         if (!s.evidence) errors.push(`products ${where}: ${s.product} classification ${s.classification} requires evidence`);
         if (!src.products.commercial_owner_approval) errors.push(`products ${where}: ${s.product} classification ${s.classification} requires commercial owner approval`);
+        if (s.evidence && (!s.evidence.approved_by.trim() || !s.evidence.source_ids.length)) errors.push(`products ${where}: ${s.product} evidence requires an approver and at least one source`);
+        for (const sid of s.evidence?.source_ids || []) if (!sourceIds.has(sid)) errors.push(`products ${where}: ${s.product} evidence references unknown source ${sid}`);
+        if (src.products.commercial_owner_approval && !src.products.commercial_owner_approval.approver.trim()) errors.push(`products ${where}: ${s.product} requires a named commercial owner approver`);
       }
-      if (s.note && /\b(compliant|approved by|certified by)\b/i.test(s.note) && !/not (been )?verified|unverified|has not been verified|pending/i.test(s.note)) {
+      if (s.note && /\bcertif(?:ied|ication)\b/i.test(s.note)) errors.push(`products ${where}: note for ${s.product} must not identify a product as certified`);
+      if (s.note && /\b(compliant|approved by)\b/i.test(s.note) && !/not (been )?verified|unverified|has not been verified|pending/i.test(s.note)) {
         errors.push(`products ${where}: note for ${s.product} makes an unqualified compliance/approval statement`);
       }
     }

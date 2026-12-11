@@ -87,10 +87,22 @@ test('both Georgias must exist', () => {
 });
 
 test('products: non-pending classification requires evidence and owner approval; no unqualified compliance claims', () => {
-  const out = run((s) => { s.products.defaults.world[0].classification = 'certified'; s.products.defaults.world[0].evidence = null; });
+  const out = run((s) => { s.products.defaults.world[0].classification = 'applicable'; s.products.defaults.world[0].evidence = null; });
   assert.match(out, /requires evidence/);
   assert.match(out, /commercial owner approval/);
   assert.match(run((s) => { s.products.defaults.world[0].note = 'Fully compliant with the law.'; }), /unqualified compliance/);
+  assert.match(run((s) => { s.products.defaults.world[0].classification = 'certified'; }), /schema/);
+  assert.match(run((s) => { s.products.defaults.world[0].note = 'Certified for this law (unverified).'; }), /must not identify/);
+  const classified = (s) => {
+    s.products.defaults.world[0].classification = 'applicable';
+    s.products.defaults.world[0].evidence = { source_ids: ['S001'], approved_by: 'Reviewer', date: '2026-01-01' };
+    s.products.commercial_owner_approval = { approver: 'Owner', date: '2026-01-01' };
+  };
+  assert.equal(run(classified), '');
+  assert.match(run((s) => { classified(s); s.products.defaults.world[0].evidence.source_ids = []; }), /at least one source/);
+  assert.match(run((s) => { classified(s); s.products.defaults.world[0].evidence.source_ids = ['S999']; }), /unknown source S999/);
+  assert.match(run((s) => { classified(s); s.products.defaults.world[0].evidence.approved_by = '  '; }), /requires an approver/);
+  assert.match(run((s) => { classified(s); s.products.commercial_owner_approval.approver = '  '; }), /named commercial owner approver/);
 });
 
 test('link check results need real timestamps', () => {

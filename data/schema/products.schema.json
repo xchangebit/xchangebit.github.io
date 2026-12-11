@@ -10,7 +10,7 @@
     "owner": { "type": "string" },
     "commercial_owner_approval": { "oneOf": [{ "type": "null" }, { "type": "object", "required": ["approver", "date"], "properties": { "approver": { "type": "string" }, "date": { "type": "string", "format": "date" } } }] },
     "disclaimer": { "type": "string", "minLength": 1 },
-    "classification_values": { "type": "object" },
+    "classification_values": { "type": "object", "propertyNames": { "enum": ["applicable", "conditional", "pending", "not_applicable"] } },
     "provenance": { "type": "string" },
     "products": {
       "type": "array",
@@ -30,7 +30,7 @@
         "type": "object", "additionalProperties": false, "required": ["product", "classification", "context", "law_ids", "evidence", "note"],
         "properties": {
           "product": { "type": "string" },
-          "classification": { "enum": ["certified", "applicable", "conditional", "pending", "not_applicable"] },
+          "classification": { "enum": ["applicable", "conditional", "pending", "not_applicable"] },
           "context": { "type": ["string", "null"] },
           "law_ids": { "type": "array", "items": { "type": "string" } },
           "evidence": { "oneOf": [{ "type": "null" }, { "type": "object", "required": ["source_ids", "approved_by", "date"], "properties": { "source_ids": { "type": "array", "items": { "type": "string" } }, "approved_by": { "type": "string" }, "date": { "type": "string", "format": "date" } } }] },

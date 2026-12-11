@@ -146,5 +146,5 @@ All entries are research candidates. A **pending** entry has sources cited but n
 ## Approval blockers
 
 - Regulatory owner: **unassigned**. Needed for every claim to move from pending to verified.
-- Commercial owner: **unassigned**. Needed for any product classification other than pending, and to check the New York certification, Brazil CPF/age-estimation and Florida partnership statements.
+- Commercial owner: **unassigned**. Needed for any product classification other than pending, and to check the New York product, Brazil CPF/age-estimation and Florida partnership statements.
 - Engineering owner and release owner: **unassigned**.

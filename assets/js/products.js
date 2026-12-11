@@ -3,7 +3,6 @@ import { el } from './dom.js';
 import { productSuggestions } from './model.js';
 
 const CLASSIFICATION_LABELS = {
-  certified: 'Certified (evidence on file)',
   applicable: 'Applicable (evidence on file)',
   conditional: 'Conditional (evidence on file)',
   pending: 'Pending review – not assessed against the law',
