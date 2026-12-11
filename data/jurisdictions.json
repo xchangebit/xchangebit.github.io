@@ -5167,11 +5167,11 @@
       "legacy_names": [
         "North Carolina"
       ],
-      "regulation_file": "data/regulations/US-NC.json",
+      "regulation_file": null,
       "assessment": {
-        "status": "in_review",
+        "status": "not_assessed",
         "sectors": {
-          "adult_content": "in_review",
+          "adult_content": "not_assessed",
           "social_media": "not_assessed",
           "app_store": "not_assessed"
         },

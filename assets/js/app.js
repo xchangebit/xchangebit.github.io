@@ -124,7 +124,15 @@ export async function start() {
   const rows = lawRows(aggregate, today);
   const form = $('filters');
   populateFilterOptions(form, rows);
-  const refresh = () => renderTable($('results-body'), $('results-status'), rows, readFilters(form), (jid, lawId) => select(jid, { from: 'table', lawId }));
+  // Only re-render when filters actually change: a blur-triggered 'change' must not replace the row a user is clicking.
+  let lastFilters = null;
+  const refresh = () => {
+    const filters = readFilters(form);
+    const key = JSON.stringify(filters);
+    if (key === lastFilters) return;
+    lastFilters = key;
+    renderTable($('results-body'), $('results-status'), rows, filters, (jid, lawId) => select(jid, { from: 'table', lawId }));
+  };
   form.addEventListener('input', refresh);
   form.addEventListener('change', refresh);
   form.addEventListener('reset', () => setTimeout(refresh, 0));

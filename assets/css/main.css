@@ -62,7 +62,8 @@ a:hover { color: var(--brand-hover); }
 }
 
 .toolbar { display: flex; flex-wrap: wrap; gap: .75rem; align-items: flex-end; margin-bottom: .75rem; font-size: .9rem; }
-.toolbar label { display: flex; flex-direction: column; gap: .25rem; font-weight: 500; }
+.toolbar label { display: flex; flex-direction: column; gap: .25rem; font-weight: 500; min-width: 0; max-width: 100%; }
+.toolbar select { max-width: 100%; }
 select, input, button { font: inherit; }
 select, input[type="search"], input[type="date"], input[type="number"] {
   padding: .5rem .75rem; border-radius: .5rem; border: 1px solid var(--border); background: #fff; color: var(--text); min-height: 2.5rem;

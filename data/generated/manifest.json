@@ -3,11 +3,11 @@
   "files": [
     {
       "path": "data/jurisdictions.json",
-      "sha256": "738fc7df1e5c90dea8b1878ed3e0e41492309c0936ca7a8b05313dac320e2953"
+      "sha256": "72aae8022cb373fb9350f8f415de540c0d7cdd4c3327b5e4d9097c10d0322bb7"
     },
     {
       "path": "data/source-register.json",
-      "sha256": "e98e074b32a0b167402d21c3f3b738c52018be73ae7e3df96fd5c18ba9f0a6b8"
+      "sha256": "51140de26198a144ac0d96f874015019a7dd328789ecf7e358865dcb74ee0662"
     },
     {
       "path": "data/products/yoti.json",
@@ -130,10 +130,6 @@
       "sha256": "9001184af1191601f1a4cb95f68c2973afbec41a8bfbc24b789695c9abd94c24"
     },
     {
-      "path": "data/regulations/US-NC.json",
-      "sha256": "2a6cdd57794cf75f591877ff55bc1e8d1a272550cd953a22dde67bd1b691e594"
-    },
-    {
       "path": "data/regulations/US-ND.json",
       "sha256": "cc0207059b4760788fd4f3cf8df94bd75c0719701a34f843f93ef881cb6d7fda"
     },
@@ -188,22 +184,22 @@
   ],
   "counts": {
     "jurisdictions": 254,
-    "jurisdictions_with_records": 43,
-    "laws": 55,
-    "claims": 182,
+    "jurisdictions_with_records": 42,
+    "laws": 54,
+    "claims": 180,
     "claims_by_evidence_state": {
-      "pending": 171,
+      "pending": 169,
       "disputed": 11
     },
     "laws_by_enforcement_status": {
-      "in_force": 38,
+      "in_force": 37,
       "not_commenced": 7,
       "unknown": 8,
       "partly_enjoined": 2
     },
     "sources": 76,
     "sources_independently_verified": 0,
-    "us_adult_content_enacted_candidates": 27,
+    "us_adult_content_enacted_candidates": 26,
     "us_adult_content_human_verified": 0
   },
   "us_adult_content_enacted_candidate_ids": [
@@ -221,7 +217,6 @@
     "US-MO",
     "US-MS",
     "US-MT",
-    "US-NC",
     "US-ND",
     "US-NE",
     "US-OH",

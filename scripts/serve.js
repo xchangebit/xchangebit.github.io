@@ -4,6 +4,7 @@
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { join, normalize, extname, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { ROOT } from './lib/build.js';
 
 const TYPES = {
@@ -12,7 +13,6 @@ const TYPES = {
   '.txt': 'text/plain; charset=utf-8', '.md': 'text/plain; charset=utf-8', '.webmanifest': 'application/manifest+json'
 };
 const BLOCKED = new Set(['node_modules', '.git', 'tests', 'scripts', 'test-results', 'playwright-report']);
-const port = Number(process.argv[2] || process.env.PORT || 4173);
 
 export function resolveRequestPath(urlPath) {
   let p;
@@ -25,7 +25,7 @@ export function resolveRequestPath(urlPath) {
   return full;
 }
 
-const server = createServer(async (req, res) => {
+export const createStaticServer = () => createServer(async (req, res) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405).end(); return; }
   let file = resolveRequestPath(req.url);
   if (!file) { res.writeHead(404).end('Not found'); return; }
@@ -38,4 +38,7 @@ const server = createServer(async (req, res) => {
     res.writeHead(404).end('Not found');
   }
 });
-server.listen(port, '127.0.0.1', () => console.log(`Serving ${ROOT} at http://127.0.0.1:${port}/`));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const port = Number(process.argv[2] || process.env.PORT || 4173);
+  createStaticServer().listen(port, '127.0.0.1', () => console.log(`Serving ${ROOT} at http://127.0.0.1:${port}/`));
+}
