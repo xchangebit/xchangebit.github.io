@@ -2,7 +2,8 @@
 
 ## Unreleased (PR #2, issue #1)
 
-- Migrated hardcoded `regulationData` to a modular JSON dataset (`data/`), with schemas, a validator, a generated aggregate and a source register (S001–S076). All claims are `pending` or `disputed`; none is verified.
+- Migrated hardcoded `regulationData` to a modular JSON dataset (`data/`), with schemas, a validator, a generated aggregate and a source register (S001–S077). All claims are `pending` or `disputed`; none is verified.
+- Added an unverified claim for national Digital Services Coordinators under the DSA (S077, Articles 49 and 56).
 - W0 containment:
   - Removed 41 unsupported boilerplate claims, including the 16 duplicated "$5,000 per day" strings and the blocking-order text.
   - Removed the IAL2 claims for AZ and AL.

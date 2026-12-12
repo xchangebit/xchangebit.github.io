@@ -250,6 +250,9 @@ export function lawRows(aggregate, today = todayIso()) {
         law,
         category: lawCategory(law, today),
         effective: law.dates?.effective ?? null,
+        commencements: (law.dates?.provisions || [])
+          .filter((provision) => provision.commencement)
+          .map(({ provision, commencement }) => ({ provision, commencement })),
         minimumAge: law.minimum_age?.value ?? null,
         methods: [...(law.methods?.accepted || []), ...(law.methods?.prohibited || [])]
       });
@@ -266,13 +269,16 @@ export function lawRows(aggregate, today = todayIso()) {
 export function filterRows(rows, filters = {}) {
   const text = (filters.text || '').trim().toLowerCase();
   const method = (filters.method || '').trim().toLowerCase();
+  const dateMatches = (row) => [row.effective, ...(row.commencements || []).map((p) => p.commencement)]
+    .filter(Boolean)
+    .some((date) => (!filters.effectiveFrom || date >= filters.effectiveFrom)
+      && (!filters.effectiveTo || date <= filters.effectiveTo));
   return rows.filter((r) => {
     if (text && !(`${r.jurisdictionName} ${r.jurisdictionId} ${r.law.name} ${r.law.reference || ''}`.toLowerCase().includes(text))) return false;
     if (filters.sector && filters.sector !== 'all' && !r.law.sectors.includes(filters.sector)) return false;
     if (filters.category && filters.category !== 'all' && r.category !== filters.category) return false;
     if (filters.minAge != null && filters.minAge !== '' && r.minimumAge !== Number(filters.minAge)) return false;
-    if (filters.effectiveFrom && !(r.effective && r.effective >= filters.effectiveFrom)) return false;
-    if (filters.effectiveTo && !(r.effective && r.effective <= filters.effectiveTo)) return false;
+    if ((filters.effectiveFrom || filters.effectiveTo) && !dateMatches(r)) return false;
     if (method && !r.methods.some((m) => m.toLowerCase().includes(method))) return false;
     return true;
   });

@@ -51,7 +51,7 @@ jobs:
     # blocks publication unless an authoritative replacement is documented (replaced_by).
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -62,7 +62,8 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Check changed sources
-        run: node scripts/check-sources.js --changed=origin/${{ github.base_ref }}
+        # Leave 15 minutes of the job budget for setup and uploading the report.
+        run: node scripts/check-sources.js --changed=origin/${{ github.base_ref }} --deadline-ms=600000
       - name: Upload source health report
         if: always()
         uses: actions/upload-artifact@v4

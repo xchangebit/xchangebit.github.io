@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { checkUrl, checkReplacements, classify, looksLikeSoft404, isRetryableStatus, MAX_ATTEMPTS } from '../../scripts/check-sources.js';
 import { resolveReplacement } from '../../scripts/lib/source-replacements.js';
 
@@ -82,6 +84,54 @@ test('redirect loops are bounded', async () => {
   assert.match(r.error, /redirects/);
 });
 
+test('overall deadline interrupts a retry backoff instead of recording a network error', async () => {
+  const controller = new AbortController();
+  const f = async () => {
+    setTimeout(() => controller.abort(), 10);
+    return response(503);
+  };
+  await assert.rejects(checkUrl('https://a.example/', {
+    fetchImpl: f, backoffMs: 10000, signal: controller.signal
+  }), { name: 'AbortError' });
+});
+
+test('deadline writes a partial report and fails rather than passing unchecked sources', () => {
+  const root = fileURLToPath(new URL('../../', import.meta.url));
+  const fakeFetch = `
+    import fs from 'node:fs';
+    import { syncBuiltinESMExports } from 'node:module';
+    const writeFileSync = fs.writeFileSync;
+    fs.writeFileSync = (path, data, ...args) => {
+      if (path === 'test-report') console.log('TEST_REPORT:' + JSON.stringify(data));
+      else writeFileSync(path, data, ...args);
+    };
+    syncBuiltinESMExports();
+    let calls = 0;
+    globalThis.fetch = async (url, { signal }) => {
+      if (++calls === 1) return new Response('', { status: 200 });
+      return new Promise((resolve, reject) => {
+        const timer = setInterval(() => {}, 1000);
+        const abort = () => { clearInterval(timer); reject(signal.reason); };
+        if (signal.aborted) abort(); else signal.addEventListener('abort', abort, { once: true });
+      });
+    };
+  `;
+  const preload = `data:text/javascript,${encodeURIComponent(fakeFetch)}`;
+  const child = spawnSync(process.execPath, [
+    `--import=${preload}`, `${root}scripts/check-sources.js`,
+    '--ids=S001,S002,S003,S004,S005,S006', '--deadline-ms=100', '--report=test-report'
+  ], { cwd: root, encoding: 'utf8', timeout: 5000 });
+  assert.equal(child.status, 1, child.stderr);
+  const reportLine = child.stdout.split('\n').find((line) => line.startsWith('TEST_REPORT:'));
+  assert.ok(reportLine, child.stdout);
+  const report = JSON.parse(JSON.parse(reportLine.slice('TEST_REPORT:'.length)));
+  assert.equal(report.incomplete, true);
+  assert.equal(report.checked, 1);
+  assert.deepEqual(report.unchecked_source_ids, ['S002', 'S003', 'S004', 'S005', 'S006']);
+  assert.equal(report.unresolved_replacements, null);
+  assert.equal(report.results[0].result, 'ok');
+});
+
 test('replacement chains reject missing sources, self-links and cycles', () => {
   const sources = [
     { id: 'S001', replaced_by: 'S002' },
@@ -125,4 +175,23 @@ test('dead sources are exempt only when their terminal replacement is checked an
   sources[2].replaced_by = null;
   sources[2].authority = 'internal_research_note';
   assert.match((await checkReplacements([failure], sources, [failure]))[0].replacement_error, /no external replacement/);
+});
+
+test('deadline also interrupts replacement checks without recording an unfinished check', async () => {
+  const controller = new AbortController();
+  const failure = { id: 'S001', result: 'needs_replacement' };
+  const sources = [
+    { id: 'S001', replaced_by: 'S002' },
+    { id: 'S002', url: 'https://replacement.example/' }
+  ];
+  const results = [failure];
+  const check = (url) => checkUrl(url, {
+    signal: controller.signal,
+    fetchImpl: async (target, { signal }) => new Promise((resolve, reject) => {
+      signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+      controller.abort();
+    })
+  });
+  await assert.rejects(checkReplacements([failure], sources, results, check), { name: 'AbortError' });
+  assert.deepEqual(results, [failure]);
 });

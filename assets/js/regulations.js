@@ -36,7 +36,40 @@ function sourceLinks(sourceIds, sources) {
   sourceIds.forEach((sid, i) => {
     const s = sources[sid];
     if (i) span.append(', ');
-    span.append(s ? externalLink(s.url, sid, `${s.label} (${s.authority.replace(/_/g, ' ')}; not independently verified)`) : sid);
+    if (!s) {
+      span.append(sid);
+      return;
+    }
+    const seen = new Set([sid]);
+    let replacement = s;
+    let replacementError = null;
+    while (replacement.replaced_by) {
+      const replacementId = replacement.replaced_by;
+      if (seen.has(replacementId)) {
+        replacementError = 'replacement cycle';
+        break;
+      }
+      const next = sources[replacementId];
+      if (!next) {
+        replacementError = `unknown replacement ${replacementId}`;
+        break;
+      }
+      seen.add(replacementId);
+      replacement = next;
+    }
+    if (replacementError) {
+      span.append(sid, ` (replacement unavailable: ${replacementError})`);
+      return;
+    }
+    if (replacement !== s) {
+      span.append(externalLink(
+        replacement.url,
+        sid,
+        `${s.label} (${s.authority.replace(/_/g, ' ')}; replaced by ${replacement.id})`
+      ), ` (replaced by ${replacement.id})`);
+    } else {
+      span.append(externalLink(s.url, sid, `${s.label} (${s.authority.replace(/_/g, ' ')}; not independently verified)`));
+    }
   });
   span.append(']');
   return span;
@@ -176,7 +209,7 @@ export function renderLaw(law, sources, { open = false, today = todayIso() } = {
     details.append(el('div', { class: 'law-section' },
       el('h4', {}, 'Methods named in the legal text (not product suggestions)'),
       law.methods.accepted.length ? el('p', {}, 'Accepted: ', law.methods.accepted.join('; '), citationsFor(law.methods.claim_ids, law, sources)) : null,
-      law.methods.prohibited.length ? el('p', {}, 'Prohibited / insufficient: ', law.methods.prohibited.join('; ')) : null));
+      law.methods.prohibited.length ? el('p', {}, 'Prohibited / insufficient: ', law.methods.prohibited.join('; '), citationsFor(law.methods.claim_ids, law, sources)) : null));
   }
 
   details.append(el('div', { class: 'law-section' }, el('h4', {}, 'Regulators / enforcing bodies'),

@@ -42,7 +42,9 @@
         {
           "name": "National Digital Services Coordinators",
           "role": "enforcement",
-          "claim_ids": []
+          "claim_ids": [
+            "EU-DSA-ART28.c3"
+          ]
         }
       ],
       "status": {
@@ -114,6 +116,17 @@
           "source_ids": [],
           "locator": null,
           "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "EU-DSA-ART28.c3",
+          "text": "National Digital Services Coordinators have a role in enforcing the Digital Services Act.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S077"
+          ],
+          "locator": "Articles 49 and 56",
+          "register_ref": "I01",
           "evidence_state": "pending"
         }
       ],

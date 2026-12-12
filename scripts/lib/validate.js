@@ -144,6 +144,15 @@ export function validateAll(src, opts = {}) {
       }
       for (const re of TYPO_PATTERNS) if (re.test(law.name)) errors.push(`${where}: name contains known typo ${re}`);
       for (const id of referencedClaimIds(law)) if (!claimIds.has(id)) errors.push(`${where}: references missing claim ${id}`);
+      const requireClaims = (field, ids) => {
+        if (!ids.length) errors.push(`${where}: ${field} requires claim references`);
+      };
+      if (law.minimum_age) requireClaims('minimum_age', law.minimum_age.claim_ids);
+      if (law.methods.accepted.length || law.methods.prohibited.length) requireClaims('methods', law.methods.claim_ids);
+      for (const regulator of law.regulators) requireClaims(`regulator ${regulator.name}`, regulator.claim_ids);
+      if (law.status.legislative !== null || law.status.enforcement !== 'unknown' || law.status.note) requireClaims('status', law.status.claim_ids);
+      if (law.dates.enacted || law.dates.effective) requireClaims('dates', law.dates.claim_ids);
+      for (const provision of law.dates.provisions) requireClaims(`provision ${provision.provision}`, provision.claim_ids);
       const referenced = new Set(referencedClaimIds(law));
       for (const c of law.claims) if (!referenced.has(c.id)) warnings.push(`${where}: claim ${c.id} is not referenced by any field`);
 
@@ -216,6 +225,8 @@ export function validateAll(src, opts = {}) {
         if (s.evidence && (!s.evidence.approved_by.trim() || !s.evidence.source_ids.length)) errors.push(`products ${where}: ${s.product} evidence requires an approver and at least one source`);
         for (const sid of s.evidence?.source_ids || []) if (!sourceIds.has(sid)) errors.push(`products ${where}: ${s.product} evidence references unknown source ${sid}`);
         if (src.products.commercial_owner_approval && !src.products.commercial_owner_approval.approver.trim()) errors.push(`products ${where}: ${s.product} requires a named commercial owner approver`);
+        if (s.evidence?.date > today) errors.push(`products ${where}: ${s.product} evidence date is in the future`);
+        if (src.products.commercial_owner_approval?.date > today) errors.push(`products ${where}: commercial owner approval date is in the future`);
       }
       if (s.note && /\bcertif(?:ied|ication)\b/i.test(s.note)) errors.push(`products ${where}: note for ${s.product} must not identify a product as certified`);
       if (s.note && /\b(compliant|approved by)\b/i.test(s.note) && !/not (been )?verified|unverified|has not been verified|pending/i.test(s.note)) {

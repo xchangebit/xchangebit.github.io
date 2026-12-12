@@ -78,6 +78,39 @@ test('null handling: unknown penalties/regulators/dates are explicit, not blank 
   assert.ok(!/No penalties/.test(node.textContent));
 });
 
+test('table displays provision commencement dates without treating them as the law effective date', () => {
+  document.body.innerHTML = '<table><tbody id="b"></tbody></table><p id="s"></p>';
+  const rows = lawRows(agg, '2026-12-11');
+  renderTable(document.getElementById('b'), document.getElementById('s'), rows, {}, () => {});
+  const row = document.querySelector('tr[data-law-id="AU-ARM-CODES"]');
+  assert.ok(row);
+  const dates = row.cells[4].textContent;
+  assert.match(dates, /Law: Unknown/);
+  assert.match(dates, /First tranche of codes: 2025-12-27/);
+  assert.match(dates, /Second tranche of codes: 2026-03-09/);
+});
+
+test('prohibited methods cite their claims and chained source replacements retain the original citation', () => {
+  const law = makeLaw({
+    methods: { accepted: [], prohibited: ['Test prohibited method'], claim_ids: ['ZZ-TEST.c1'] }
+  });
+  const sources = clone(agg.sources);
+  sources.S001 = { id: 'S001', url: 'https://sources.example/original', label: 'Original source', authority: 'court', replaced_by: 'S002' };
+  sources.S002 = { id: 'S002', url: 'https://sources.example/intermediate', label: 'Intermediate source', authority: 'court', replaced_by: 'S003' };
+  sources.S003 = { id: 'S003', url: 'https://sources.example/replacement', label: 'Replacement source', authority: 'court' };
+  const node = renderLaw(law, sources, { open: true });
+  assert.match(node.textContent, /Prohibited \/ insufficient: Test prohibited method/);
+  assert.match(node.textContent, /S001 \(replaced by S003\)/);
+  assert.equal(node.querySelector('a[href="https://sources.example/replacement"]').textContent, 'S001');
+  assert.ok(!node.querySelector('a[href="https://sources.example/original"]'));
+
+  sources.S003.replaced_by = 'S001';
+  const cyclic = renderLaw(law, sources, { open: true });
+  assert.match(cyclic.textContent, /replacement unavailable: replacement cycle/);
+  assert.doesNotMatch(cyclic.textContent, /replaced by S003/);
+  assert.ok(!cyclic.querySelector('a[href="https://sources.example/original"]'));
+});
+
 test('untrusted text is rendered as text, never HTML; non-http links are dropped', () => {
   const payload = '<img src=x onerror="window.__pwned=1"><script>window.__pwned=1</script>';
   const law = makeLaw({ name: payload });

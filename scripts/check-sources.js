@@ -14,12 +14,14 @@
 //   node scripts/check-sources.js --changed[=REF] only sources added/changed vs git REF (default origin/main),
 //                                                 or cited by changed claims; fails on new unresolved failures
 //   node scripts/check-sources.js --ids=S001,S002
+//   node scripts/check-sources.js --deadline-ms=600000  stop early and report incomplete results
 //   node scripts/check-sources.js --update-register   also write link_check fields back to the register
 //   node scripts/check-sources.js --fail-on-persistent  exit 1 if any source needs replacement / soft 404
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { ROOT, DATA, loadSources } from './lib/build.js';
 import { resolveReplacement } from './lib/source-replacements.js';
 
@@ -56,15 +58,13 @@ export function classify({ status, error, soft404, redirected }) {
 
 export const BLOCKING_RESULTS = new Set(['needs_replacement', 'soft_404']);
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-async function requestOnce(url, fetchImpl) {
+async function requestOnce(url, fetchImpl, signal) {
   let current = url;
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
     const res = await fetchImpl(current, {
       redirect: 'manual',
       headers: { 'User-Agent': USER_AGENT, Accept: 'text/html,application/pdf,application/xhtml+xml,*/*;q=0.8' },
-      signal: AbortSignal.timeout(TIMEOUT_MS)
+      signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(TIMEOUT_MS)]) : AbortSignal.timeout(TIMEOUT_MS)
     });
     if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
       current = new URL(res.headers.get('location'), current).href;
@@ -80,16 +80,18 @@ async function requestOnce(url, fetchImpl) {
 }
 
 /** Checks one URL with bounded retries. Returns a link_check-like record plus diagnostics. */
-export async function checkUrl(url, { fetchImpl = globalThis.fetch, attempts = MAX_ATTEMPTS, backoffMs = 2000 } = {}) {
+export async function checkUrl(url, { fetchImpl = globalThis.fetch, attempts = MAX_ATTEMPTS, backoffMs = 2000, signal } = {}) {
   let last;
   for (let i = 1; i <= attempts; i++) {
+    signal?.throwIfAborted();
     try {
-      last = await requestOnce(url, fetchImpl);
+      last = await requestOnce(url, fetchImpl, signal);
       if (last.error || !isRetryableStatus(last.status)) break;
     } catch (e) {
+      signal?.throwIfAborted();
       last = { status: null, finalUrl: null, contentType: '', body: '', error: e.name === 'TimeoutError' ? 'timeout' : e.message };
     }
-    if (i < attempts) await sleep(backoffMs * i);
+    if (i < attempts) await sleep(backoffMs * i, undefined, { signal });
   }
   const soft404 = last.status >= 200 && last.status < 300 && looksLikeSoft404(last.body, last.contentType);
   const redirected = !!last.finalUrl && last.finalUrl !== url;
@@ -104,6 +106,26 @@ export async function checkUrl(url, { fetchImpl = globalThis.fetch, attempts = M
     final_url: last.finalUrl,
     error: last.error || null
   };
+}
+
+/** Check selected sources concurrently, preserving completed results if the deadline expires. */
+export async function checkTargets(targets, results, { signal, check = checkUrl } = {}) {
+  const queue = [...targets];
+  const workers = Array.from({ length: 4 }, async () => {
+    while (queue.length && !signal?.aborted) {
+      const s = queue.shift();
+      let r;
+      try {
+        r = await check(s.url, { signal });
+      } catch (error) {
+        if (signal?.aborted) return;
+        throw error;
+      }
+      results.push({ id: s.id, url: s.url, authority: s.authority, ...r, replaced_by: s.replaced_by || null });
+      console.log(`${s.id} ${r.result} ${r.http_status ?? '-'} ${r.final_url && r.final_url !== s.url ? `-> ${r.final_url}` : ''}${r.error ? ` (${r.error})` : ''}`);
+    }
+  });
+  await Promise.all(workers);
 }
 
 function gitShow(ref, path) {
@@ -161,6 +183,11 @@ async function main() {
   const args = process.argv.slice(2);
   const opt = (name) => args.find((a) => a === `--${name}` || a.startsWith(`--${name}=`));
   const val = (name) => opt(name)?.split('=')[1];
+  const deadlineMs = val('deadline-ms');
+  if (opt('deadline-ms') && (!/^\d+$/.test(deadlineMs || '') || Number(deadlineMs) < 1 || Number(deadlineMs) > 2147483647)) {
+    throw new Error('--deadline-ms must be an integer between 1 and 2147483647');
+  }
+  const signal = deadlineMs ? AbortSignal.timeout(Number(deadlineMs)) : undefined;
   const src = loadSources();
   const sourcesById = new Map(src.sourceRegister.sources.map((s) => [s.id, s]));
   const invalidReplacements = src.sourceRegister.sources.flatMap((s) => {
@@ -184,17 +211,17 @@ async function main() {
 
   console.log(`Checking ${targets.length} source(s) [${mode}]. HTTP success does not verify legal content.`);
   const results = [];
-  const queue = [...targets];
-  const workers = Array.from({ length: 4 }, async () => {
-    while (queue.length) {
-      const s = queue.shift();
-      const r = await checkUrl(s.url);
-      results.push({ id: s.id, url: s.url, authority: s.authority, ...r, replaced_by: s.replaced_by || null });
-      console.log(`${s.id} ${r.result} ${r.http_status ?? '-'} ${r.final_url && r.final_url !== s.url ? `-> ${r.final_url}` : ''}${r.error ? ` (${r.error})` : ''}`);
+  await checkTargets(targets, results, { signal });
+  let blocking = [];
+  if (!signal?.aborted) {
+    try {
+      blocking = await checkReplacements(results.filter((r) => BLOCKING_RESULTS.has(r.result)), src.sourceRegister.sources, results, (url) => checkUrl(url, { signal }));
+    } catch (error) {
+      if (!signal?.aborted) throw error;
     }
-  });
-  await Promise.all(workers);
-  const blocking = await checkReplacements(results.filter((r) => BLOCKING_RESULTS.has(r.result)), src.sourceRegister.sources, results);
+  }
+  const incomplete = !!signal?.aborted;
+  const checkedIds = new Set(results.map((r) => r.id));
   results.sort((a, b) => a.id.localeCompare(b.id));
   const persistent = results.filter((r) => BLOCKING_RESULTS.has(r.result));
   const review = results.filter((r) => r.result === 'manual_review' || r.result === 'network_error');
@@ -202,10 +229,12 @@ async function main() {
     generated_at: new Date().toISOString(),
     mode,
     checked: results.length,
+    incomplete,
+    unchecked_source_ids: targets.filter((s) => !checkedIds.has(s.id)).map((s) => s.id),
     summary: results.reduce((acc, r) => ({ ...acc, [r.result]: (acc[r.result] || 0) + 1 }), {}),
     note: 'Link health only. HTTP 200 does not verify legal accuracy; failures do not imply repeal. No source is removed automatically.',
     persistent_failures: persistent.map(({ id, url, result, http_status, final_url }) => ({ id, url, result, http_status, final_url })),
-    unresolved_replacements: blocking.map(({ id, replacement_error }) => ({ id, reason: replacement_error })),
+    unresolved_replacements: incomplete ? null : blocking.map(({ id, replacement_error }) => ({ id, reason: replacement_error })),
     invalid_replacements: invalidReplacements,
     manual_review: review.map(({ id, url, result, http_status, error }) => ({ id, url, result, http_status, error })),
     results
@@ -227,7 +256,10 @@ async function main() {
   }
 
   // New unresolved failures block publication in --changed mode unless an authoritative replacement is documented.
-  if (invalidReplacements.length || ((mode.startsWith('changed') || opt('fail-on-persistent')) && blocking.length)) {
+  if (incomplete) {
+    console.error('Blocking: source scan deadline expired; report contains only completed checks.');
+    process.exitCode = 1;
+  } else if (invalidReplacements.length || ((mode.startsWith('changed') || opt('fail-on-persistent')) && blocking.length)) {
     console.error(`Blocking: ${[...invalidReplacements, ...blocking.map((r) => `${r.id} (${r.result}; ${r.replacement_error})`)].join(', ')} – add a working authoritative replacement (replaced_by) or fix the URL.`);
     process.exit(1);
   }

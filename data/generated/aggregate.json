@@ -7208,7 +7208,9 @@
             {
               "name": "National Digital Services Coordinators",
               "role": "enforcement",
-              "claim_ids": []
+              "claim_ids": [
+                "EU-DSA-ART28.c3"
+              ]
             }
           ],
           "status": {
@@ -7280,6 +7282,17 @@
               "source_ids": [],
               "locator": null,
               "register_ref": null,
+              "evidence_state": "pending"
+            },
+            {
+              "id": "EU-DSA-ART28.c3",
+              "text": "National Digital Services Coordinators have a role in enforcing the Digital Services Act.",
+              "origin": "independent_research",
+              "source_ids": [
+                "S077"
+              ],
+              "locator": "Articles 49 and 56",
+              "register_ref": "I01",
               "evidence_state": "pending"
             }
           ],
@@ -15479,6 +15492,26 @@
         "AUDIT"
       ],
       "provenance": "Issue #1 itself. Used only where the issue states a candidate fact without a specific seed URL; it records provenance and is never publication authority.",
+      "independently_verified": false,
+      "link_check": {
+        "last_checked": null,
+        "result": null,
+        "http_status": null,
+        "final_url": null
+      },
+      "last_substantive_reviewed": null,
+      "notes": null
+    },
+    "S077": {
+      "id": "S077",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+      "label": "Regulation (EU) 2022/2065 (Digital Services Act)",
+      "source_type": "regulation",
+      "authority": "primary",
+      "related_register_ids": [
+        "I01"
+      ],
+      "provenance": "Candidate operative text for the Digital Services Act; not independently retrieved or reviewed.",
       "independently_verified": false,
       "link_check": {
         "last_checked": null,

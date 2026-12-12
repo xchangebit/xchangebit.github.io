@@ -32,7 +32,8 @@ export function renderTable(tbody, status, rows, filters, onSelect) {
     el('td', {}, r.law.name),
     el('td', {}, r.law.sectors.map((s) => SECTOR_LABELS[s] || s).join(', ')),
     el('td', {}, el('span', { class: `badge badge-cat-${r.category}` }, CATEGORIES[r.category].label)),
-    el('td', {}, r.effective || 'Unknown'),
+    el('td', {}, `Law: ${r.effective || 'Unknown'}`,
+      ...(r.commencements || []).map((p) => el('div', {}, `${p.provision}: ${p.commencement}`))),
     el('td', {}, r.minimumAge != null ? String(r.minimumAge) : 'Not recorded'),
     el('td', {}, EVIDENCE_LABELS[r.law.evidence.state]))));
   status.textContent = `${result.length} of ${rows.length} law records shown.`;

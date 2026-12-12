@@ -6,7 +6,7 @@ Status as of 2026-12-11. Branch `copilot/complete-age-regulations-map-remediatio
 
 | Item | State |
 |---|---|
-| Legal claims independently verified | **0 of 192**. 181 are `pending` and 11 are `disputed`. |
+| Legal claims independently verified | **0 of 193**. 182 are `pending` and 11 are `disputed`. |
 | Human legal approval | **None**. No regulatory owner is assigned (blocker). |
 | Source links retrieved and checked | **None from the authoring environment.** The sandbox had no internet access to legal sources. `scripts/check-sources.js` and CI perform the first real checks. |
 | Product classifications | All `pending`. No commercial owner approval. |
@@ -21,11 +21,11 @@ Every legal statement on the site is shown as an *unverified research candidate*
   - IAL2 was removed for Arizona and Alabama.
   - Status corrections: Arizona was "vetoed" and Oklahoma was "failed"; both are now enacted candidates.
   - The typos "Tennesse", "Antartica" and "MIT ID" were fixed. Legacy `?select=Antartica` still resolves.
-  - The validator rejects any of these strings in the future.
+  - The validator checks selected boilerplate patterns and typos, not all 41 removed statements. Review `removed_claims` manually to prevent reintroduction.
 - **W1 data.**
   - `data/jurisdictions.json` has 254 jurisdictions with ISO 3166 IDs, an explicit `EU` namespace and explicit topology IDs.
   - `data/regulations/<ID>.json` holds one or more law records per jurisdiction.
-  - `data/source-register.json` (S001–S076) and `data/products/yoti.json` hold sources and products.
+  - `data/source-register.json` (S001–S077) and `data/products/yoti.json` hold sources and products.
   - JSON schemas are in `data/schema/`.
   - The generated aggregate and manifest are in `data/generated/`. Run `npm run build:data` after any data change.
   - `npm run validate` checks schemas and semantic rules.

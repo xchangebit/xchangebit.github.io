@@ -131,7 +131,8 @@ test('lawRows / filterRows', () => {
   assert.ok(filterRows(rows, { sector: 'app_store' }).every((r) => r.law.sectors.includes('app_store')));
   assert.ok(filterRows(rows, { category: 'upcoming' }).every((r) => r.category === 'upcoming'));
   const dated = filterRows(rows, { effectiveFrom: '2027-01-01' });
-  assert.ok(dated.every((r) => r.effective >= '2027-01-01'));
+  assert.ok(dated.every((r) => [r.effective, ...r.commencements.map((p) => p.commencement)]
+    .some((date) => date && date >= '2027-01-01')));
   assert.ok(filterRows(rows, { minAge: 16 }).every((r) => r.minimumAge === 16));
   assert.ok(filterRows(rows, { method: 'identification' }).every((r) => r.methods.some((m) => /identification/i.test(m))));
   assert.ok(filterRows(rows, { method: 'CPF' }).some((r) => r.law.id === 'BR-L15211'));
@@ -139,6 +140,24 @@ test('lawRows / filterRows', () => {
     assert.ok(filterRows(rows, { method: 'self-declaration' }).some((r) => r.jurisdictionId === jid));
   }
   assert.equal(filterRows(rows, {}).length, rows.length);
+});
+
+test('provision commencements remain distinct from the law effective date and are filterable', () => {
+  const rows = lawRows(agg, '2026-12-11');
+  const row = rows.find((r) => r.law.id === 'AU-ARM-CODES');
+  assert.ok(row);
+  assert.equal(row.effective, null);
+  assert.deepEqual(row.commencements, [
+    { provision: 'First tranche of codes', commencement: '2025-12-27' },
+    { provision: 'Second tranche of codes', commencement: '2026-03-09' }
+  ]);
+  const filtered = filterRows(rows, { effectiveFrom: '2026-03-01', effectiveTo: '2026-12-31' });
+  assert.ok(filtered.includes(row));
+  assert.ok(filtered.every((r) => [r.effective, ...r.commencements.map((p) => p.commencement)]
+    .some((date) => date && date >= '2026-03-01' && date <= '2026-12-31')));
+  assert.ok(!filterRows(rows, { effectiveFrom: '2026-04-01' }).includes(row));
+  assert.ok(filterRows(rows, { effectiveFrom: '2025-11-01', effectiveTo: '2025-11-30' })
+    .some((r) => r.law.id === 'IT-AGCOM-AV'));
 });
 
 test('safeUrl allows only http(s)', () => {

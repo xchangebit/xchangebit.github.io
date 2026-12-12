@@ -59,6 +59,33 @@ test('future human approval dates are rejected independently of review dates', (
   assert.match(run((s) => setVerified(s, '2099-01-01')), /human_approval date is in the future/);
 });
 
+test('law approval references must not be blank', () => {
+  assert.match(run((s) => {
+    const l = lawOf(s, 'US-AZ');
+    l.evidence.human_approval = { approver: ' \t ', date: '2026-01-01' };
+    l.evidence.last_substantive_review = '2026-01-01';
+  }), /schema/);
+});
+
+test('populated material fields require claim references, but unknown values do not', () => {
+  const missing = (change) => run((s) => change(lawOf(s, 'US-AZ')));
+  assert.match(missing((l) => { l.minimum_age = { value: 18, claim_ids: [] }; }), /minimum_age requires claim/);
+  assert.match(missing((l) => { l.methods.claim_ids = []; }), /methods requires claim/);
+  assert.match(missing((l) => { l.regulators.push({ name: 'Regulator', role: 'enforcement', claim_ids: [] }); }), /regulator .* requires claim/);
+  assert.match(missing((l) => { l.status.claim_ids = []; }), /status requires claim/);
+  assert.match(missing((l) => { l.dates.claim_ids = []; }), /dates requires claim/);
+  assert.match(missing((l) => { l.dates.provisions.push({ provision: 'Part A', commencement: null, enforcement: null, claim_ids: [], note: null }); }), /provision Part A requires claim/);
+  assert.equal(missing((l) => {
+    l.minimum_age = null;
+    l.methods = { accepted: [], prohibited: [], claim_ids: [] };
+    l.regulators = [];
+    l.status = { legislative: null, enforcement: 'unknown', claim_ids: [], note: null };
+    l.dates = { enacted: null, effective: null, claim_ids: [], provisions: [] };
+  }), '');
+  const eu = sources().regulationFiles.find((r) => r.doc.jurisdiction_id === 'EU').doc.laws[0];
+  assert.ok(eu.regulators.find((r) => r.name === 'National Digital Services Coordinators').claim_ids.length);
+});
+
 test('disputed claims force disputed evidence', () => {
   assert.match(run((s) => { lawOf(s, 'US-AZ').claims[0].evidence_state = 'disputed'; }), /must be disputed/);
 });
@@ -118,6 +145,9 @@ test('products: non-pending classification requires evidence and owner approval;
   assert.match(run((s) => { classified(s); s.products.defaults.world[0].evidence.source_ids = ['S999']; }), /unknown source S999/);
   assert.match(run((s) => { classified(s); s.products.defaults.world[0].evidence.approved_by = '  '; }), /requires an approver/);
   assert.match(run((s) => { classified(s); s.products.commercial_owner_approval.approver = '  '; }), /named commercial owner approver/);
+  assert.match(run((s) => { classified(s); s.products.defaults.world[0].evidence.date = '2099-01-01'; }), /evidence date is in the future/);
+  assert.match(run((s) => { classified(s); s.products.commercial_owner_approval.date = '2099-01-01'; }), /commercial owner approval date is in the future/);
+  assert.equal(run((s) => { classified(s); s.products.defaults.world[0].evidence.date = '2026-12-11'; s.products.commercial_owner_approval.date = '2026-12-11'; }), '');
 });
 
 test('link check results need real timestamps', () => {

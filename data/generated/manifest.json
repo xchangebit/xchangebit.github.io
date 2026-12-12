@@ -7,7 +7,7 @@
     },
     {
       "path": "data/source-register.json",
-      "sha256": "c13c42c8b4631b5edaf5e369f47e2949044a30c5d27ee55227058bb293760d63"
+      "sha256": "a86f31843508ce936449adedeaf9dcc2282987dd6e6776750ebe47c485ad04ac"
     },
     {
       "path": "data/products/yoti.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "data/regulations/EU.json",
-      "sha256": "20dc4a52041c059717953b90be8fa4ee3fc195f46b60bfcd5452baa1f27b1a6d"
+      "sha256": "804451dbec384af3c315f5afef747f2c00d9ac0ae5deea4b2fa82f83dfdb5f35"
     },
     {
       "path": "data/regulations/FI.json",
@@ -190,9 +190,9 @@
     "jurisdictions": 254,
     "jurisdictions_with_records": 43,
     "laws": 55,
-    "claims": 192,
+    "claims": 193,
     "claims_by_evidence_state": {
-      "pending": 181,
+      "pending": 182,
       "disputed": 11
     },
     "laws_by_enforcement_status": {
@@ -201,7 +201,7 @@
       "unknown": 8,
       "partly_enjoined": 2
     },
-    "sources": 76,
+    "sources": 77,
     "sources_independently_verified": 0,
     "us_adult_content_enacted_candidates": 27,
     "us_adult_content_human_verified": 0
