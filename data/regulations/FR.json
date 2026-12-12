@@ -1,0 +1,342 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "FR",
+  "last_reviewed": null,
+  "notes": [
+    "EU-level obligations are recorded under the European Union (EU)."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "FR",
+      "id": "FR-SREN",
+      "name": "France SREN law – age verification for pornographic services (ARCOM standard)",
+      "reference": "Loi SREN (consolidated text to be obtained); ARCOM référentiel",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C16"
+      ],
+      "summary_claim_ids": [
+        "FR-SREN.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Systems meeting the ARCOM standard (double anonymity)"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "FR-SREN.c1"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "ARCOM",
+          "role": "standard_setting_and_enforcement",
+          "claim_ids": [
+            "FR-SREN.c1",
+            "FR-SREN.c5"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "FR-SREN.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "FR-SREN.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "EUR",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 250000,
+          "percentage": 4,
+          "turnover_basis": "worldwide turnover",
+          "unit": null,
+          "cap": null,
+          "trigger": "Failure to prevent minor access",
+          "conditions": "Repeat-violation tiers unverified.",
+          "claim_ids": [
+            "FR-SREN.c2",
+            "FR-SREN.c4"
+          ]
+        },
+        {
+          "id": "FR-SREN.p2",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "EUR",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 150000,
+          "percentage": 2,
+          "turnover_basis": "worldwide turnover",
+          "unit": null,
+          "cap": null,
+          "trigger": "System below ARCOM standard",
+          "conditions": "Repeat-violation tiers unverified.",
+          "claim_ids": [
+            "FR-SREN.c3",
+            "FR-SREN.c4"
+          ]
+        },
+        {
+          "id": "FR-SREN.p3",
+          "remedy": "blocking_order",
+          "actor": "regulator",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "FR-SREN.c5"
+          ]
+        },
+        {
+          "id": "FR-SREN.p4",
+          "remedy": "delisting_order",
+          "actor": "regulator",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "FR-SREN.c5"
+          ]
+        }
+      ],
+      "litigation": [
+        {
+          "id": "FR-SREN.l1",
+          "case": "CJEU Case C-188/24",
+          "court": "Court of Justice of the European Union",
+          "date": null,
+          "scope": "unknown",
+          "provisions_affected": [],
+          "effect": "Effect on French regime unverified (S026 press release).",
+          "claim_ids": [
+            "FR-SREN.c6"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Penalty scope",
+          "description": "Legacy single €250,000 figure reconciled into two separate candidate tiers.",
+          "claim_ids": [
+            "FR-SREN.c2",
+            "FR-SREN.c3",
+            "FR-SREN.c7"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "FR-SREN.c1",
+          "text": "Legacy summary: ARCOM has detailed requirements focusing on reliability (liveness detection), user control over data, data minimisation and a 'double-anonymity' principle.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S069"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "FR-SREN.c2",
+          "text": "Failure to prevent minor access: up to €250,000 or 4% of worldwide turnover.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S025",
+            "S069"
+          ],
+          "locator": null,
+          "register_ref": "C16",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "FR-SREN.c3",
+          "text": "Systems below the ARCOM standard: up to €150,000 or 2% of worldwide turnover.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S025",
+            "S069"
+          ],
+          "locator": null,
+          "register_ref": "C16",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "FR-SREN.c4",
+          "text": "Higher tiers apply on repeat violation (to be verified).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S025"
+          ],
+          "locator": null,
+          "register_ref": "C16",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "FR-SREN.c5",
+          "text": "ARCOM may order blocking and delisting of non-compliant services.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S025",
+            "S069"
+          ],
+          "locator": null,
+          "register_ref": "C16",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "FR-SREN.c6",
+          "text": "CJEU judgment in Case C-188/24 (press release June 2026) concerns the application of such rules; effect on the French regime is unverified.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S026"
+          ],
+          "locator": null,
+          "register_ref": "C16",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "FR-SREN.c7",
+          "text": "Legacy page stated fines of up to €250,000.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "S025 is a one-chamber adopted text, not the consolidated law."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "FR",
+      "id": "FR-U15-SOCIAL",
+      "name": "France under-15 social media measure",
+      "reference": "Law/measure reference to be obtained",
+      "instrument_type": "statute",
+      "sectors": [
+        "social_media"
+      ],
+      "register_refs": [
+        "C16"
+      ],
+      "summary_claim_ids": [
+        "FR-U15-SOCIAL.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": {
+        "value": 15,
+        "claim_ids": [
+          "FR-U15-SOCIAL.c1"
+        ]
+      },
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": null,
+        "enforcement": "unknown",
+        "claim_ids": [
+          "FR-U15-SOCIAL.c1"
+        ],
+        "note": "Decision number and scope to be obtained."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [
+        {
+          "id": "FR-U15-SOCIAL.l1",
+          "case": "Conseil constitutionnel decision (number to be obtained)",
+          "court": "Conseil constitutionnel",
+          "date": "2026-09-16",
+          "scope": "unknown",
+          "provisions_affected": [],
+          "effect": "Reportedly ruled against the ban.",
+          "claim_ids": [
+            "FR-U15-SOCIAL.c1"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "FR-U15-SOCIAL.c1",
+          "text": "The Conseil constitutionnel ruled against the under-15 social media ban (reported 2026-09-16).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S068",
+            "S027"
+          ],
+          "locator": null,
+          "register_ref": "C16",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

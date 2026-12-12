@@ -1,0 +1,183 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-OK",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-OK",
+      "id": "US-OK-SB1959",
+      "name": "Oklahoma SB 1959 (2024) – age verification for material harmful to minors",
+      "reference": "SB 1959 (2024)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C02"
+      ],
+      "summary_claim_ids": [
+        "US-OK-SB1959.c1",
+        "US-OK-SB1959.c4"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digitized ID card",
+          "Third-party commercially available database",
+          "Public or private transactional data"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-OK-SB1959.c4"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "Oklahoma Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-OK-SB1959.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-OK-SB1959.c1",
+          "US-OK-SB1959.c2"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2024-11-01",
+        "claim_ids": [
+          "US-OK-SB1959.c2"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-OK-SB1959.p1",
+          "remedy": "private_action",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-OK-SB1959.c3"
+          ]
+        },
+        {
+          "id": "US-OK-SB1959.p2",
+          "remedy": "civil_enforcement",
+          "actor": "attorney_general",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-OK-SB1959.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Status: 'Failed'",
+          "reason": "Contradicted by candidate sources S002/S003 (C02).",
+          "register_ref": "C02",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Oklahoma.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-OK-SB1959.c1",
+          "text": "SB 1959 was enacted; the legacy page incorrectly showed it as failed.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S002",
+            "S003"
+          ],
+          "locator": null,
+          "register_ref": "C02",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-OK-SB1959.c2",
+          "text": "Effective date: 2024-11-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S002",
+            "S003"
+          ],
+          "locator": null,
+          "register_ref": "C02",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-OK-SB1959.c3",
+          "text": "Enforcement by private action and by the Attorney General.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S002",
+            "S003"
+          ],
+          "locator": null,
+          "register_ref": "C02",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-OK-SB1959.c4",
+          "text": "Legacy summary: 'reasonable age verification methods' include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

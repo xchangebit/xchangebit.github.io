@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "ES",
+  "last_reviewed": null,
+  "notes": [
+    "Absence of this bill does not imply absence of other national or EU duties (see EU)."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "ES",
+      "id": "ES-LO-MINORS-BILL",
+      "name": "Spain Organic Law bill for the Protection of Minors in Digital Environments",
+      "reference": "Proyecto de Ley Orgánica (lapsed)",
+      "instrument_type": "proposal",
+      "sectors": [
+        "adult_content",
+        "social_media"
+      ],
+      "register_refs": [
+        "C21"
+      ],
+      "summary_claim_ids": [
+        "ES-LO-MINORS-BILL.c1",
+        "ES-LO-MINORS-BILL.c2"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "failed",
+        "enforcement": "not_commenced",
+        "claim_ids": [
+          "ES-LO-MINORS-BILL.c1"
+        ],
+        "note": "Lapsed on dissolution (recorded as failed)."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to €600,000 (approximately $650,000 USD) for non-compliance with age verification requirements.",
+          "reason": "Unsupported; bill reportedly lapsed (C21).",
+          "register_ref": "C21",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Spain.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Status: 'active'",
+          "reason": "Bill was never in force.",
+          "register_ref": "C21",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "ES-LO-MINORS-BILL.c1",
+          "text": "The bill reportedly lapsed on 2026-10-06 following dissolution of the Cortes Generales.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S036",
+            "S037"
+          ],
+          "locator": null,
+          "register_ref": "C21",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "ES-LO-MINORS-BILL.c2",
+          "text": "Legacy summary: the bill would criminalise making pornographic material indiscriminately available to minors and mandate effective age verification on adult platforms.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "IE",
+  "last_reviewed": null,
+  "notes": [
+    "EU-level obligations are recorded under the European Union (EU)."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "IE",
+      "id": "IE-OSC",
+      "name": "Online Safety Code (Coimisiún na Meán)",
+      "reference": "Online Safety Code; Online Safety and Media Regulation Act 2022",
+      "instrument_type": "code",
+      "sectors": [
+        "adult_content",
+        "social_media"
+      ],
+      "register_refs": [
+        "I05"
+      ],
+      "summary_claim_ids": [
+        "IE-OSC.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [
+          "Self-declaration"
+        ],
+        "claim_ids": [
+          "IE-OSC.c2"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "Coimisiún na Meán",
+          "role": "enforcement",
+          "claim_ids": [
+            "IE-OSC.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "IE-OSC.c5"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "IE-OSC.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "EUR",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 20000000,
+          "percentage": 10,
+          "turnover_basis": "relevant turnover",
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Whichever is higher.",
+          "claim_ids": [
+            "IE-OSC.c4"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [
+        {
+          "id": "IE-OSC.a1",
+          "date": "2026-09-08",
+          "actor": "Coimisiún na Meán",
+          "target": "X",
+          "description": "Investigation opened under the Online Safety Code.",
+          "claim_ids": [
+            "IE-OSC.c3"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Ireland.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "IE-OSC.c1",
+          "text": "Legacy summary: Coimisiún na Meán is responsible for the Online Safety Code.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S058"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IE-OSC.c2",
+          "text": "Self-declaration is not sufficient age assurance under the Code.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S058"
+          ],
+          "locator": null,
+          "register_ref": "I05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IE-OSC.c3",
+          "text": "Coimisiún na Meán opened an investigation into X on 2026-09-08.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S058"
+          ],
+          "locator": null,
+          "register_ref": "I05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IE-OSC.c4",
+          "text": "Fines of up to €20 million or 10% of relevant turnover, whichever is higher (penalty basis to be obtained).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S058"
+          ],
+          "locator": null,
+          "register_ref": "I05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "IE-OSC.c5",
+          "text": "Legacy page listed Ireland's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

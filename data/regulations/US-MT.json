@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-MT",
+  "last_reviewed": null,
+  "notes": [
+    "Legacy entry carried over without a citation. Statute reference, commencement date, remedies and enforcing actor have not been recorded or verified."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-MT",
+      "id": "US-MT-AV",
+      "name": "Montana adult-content age-verification law (citation not yet recorded)",
+      "reference": null,
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "AUDIT"
+      ],
+      "summary_claim_ids": [
+        "US-MT-AV.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Reasonable age verification (legacy summary; specific accepted methods unverified)"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-MT-AV.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-MT-AV.c2"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-MT-AV.c1",
+          "text": "Legacy summary: requires 'reasonable age verification methods', which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data for the purpose of satisfying a request or event.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-MT-AV.c2",
+          "text": "Legacy page listed this Montana requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

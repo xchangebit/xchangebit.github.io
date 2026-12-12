@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "PL",
+  "last_reviewed": null,
+  "notes": [
+    "EU-level obligations are recorded under the European Union (EU)."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "PL",
+      "id": "PL-DRUK-2697",
+      "name": "Poland draft Act on protection of minors from access to harmful content (Sejm print 2697)",
+      "reference": "Sejm print no. 2697 (10th term)",
+      "instrument_type": "proposal",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C20"
+      ],
+      "summary_claim_ids": [
+        "PL-DRUK-2697.c1",
+        "PL-DRUK-2697.c4"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [
+          "Self-declaration (proposed)"
+        ],
+        "claim_ids": [
+          "PL-DRUK-2697.c4"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "President of UKE (proposed)",
+          "role": "enforcement",
+          "claim_ids": [
+            "PL-DRUK-2697.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "proposed",
+        "enforcement": "not_commenced",
+        "claim_ids": [
+          "PL-DRUK-2697.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "PL-DRUK-2697.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "PLN",
+          "amount": null,
+          "amount_min": 10000,
+          "amount_max": 1000000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Proposed – not law.",
+          "claim_ids": [
+            "PL-DRUK-2697.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Status: 'active'",
+          "reason": "Bill not in force (C20).",
+          "register_ref": "C20",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Poland.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "PL-DRUK-2697.c1",
+          "text": "Draft bill (Sejm print 2697), not in force; current legislative stage to be confirmed.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S034",
+            "S071"
+          ],
+          "locator": null,
+          "register_ref": "C20",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "PL-DRUK-2697.c2",
+          "text": "Proposed fines of PLN 10,000 to PLN 1,000,000.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S034",
+            "S070"
+          ],
+          "locator": null,
+          "register_ref": "C20",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "PL-DRUK-2697.c3",
+          "text": "Proposed regulator: President of UKE (Office of Electronic Communications).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S034"
+          ],
+          "locator": null,
+          "register_ref": "C20",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "PL-DRUK-2697.c4",
+          "text": "Legacy summary: the proposed legislation would oblige services offering pornographic content to implement strict age verification beyond self-declaration.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S034"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-MS",
+  "last_reviewed": null,
+  "notes": [
+    "Mississippi HB 1126 (social media) and its litigation are separate and tracked in docs/outstanding-research.md."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-MS",
+      "id": "US-MS-SB2346",
+      "name": "Mississippi SB 2346 (2023) – age verification for material harmful to minors",
+      "reference": "SB 2346 (2023); enacted text not yet obtained",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C03"
+      ],
+      "summary_claim_ids": [
+        "US-MS-SB2346.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digitized ID card",
+          "Third-party commercially available database",
+          "Public or private transactional data"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-MS-SB2346.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "US-MS-SB2346.c2",
+          "US-MS-SB2346.c4"
+        ],
+        "note": "Legacy 'Enjoined' label may relate to HB 1126 social-media litigation; current orders not obtained."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2023-07-01",
+        "claim_ids": [
+          "US-MS-SB2346.c2"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-MS-SB2346.p1",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-MS-SB2346.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Enforcement status",
+          "description": "Legacy 'Enjoined' vs candidate in-force SB 2346; possible confusion with HB 1126 litigation.",
+          "claim_ids": [
+            "US-MS-SB2346.c2",
+            "US-MS-SB2346.c4"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Mississippi.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-MS-SB2346.c1",
+          "text": "Legacy summary: requires 'reasonable age verification methods', which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-MS-SB2346.c2",
+          "text": "Effective date: 2023-07-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S004"
+          ],
+          "locator": "Introduced version only",
+          "register_ref": "C03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-MS-SB2346.c3",
+          "text": "Private right of action for damages.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S004"
+          ],
+          "locator": null,
+          "register_ref": "C03",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-MS-SB2346.c4",
+          "text": "Legacy page listed Mississippi's requirement as 'Enjoined'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "disputed"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

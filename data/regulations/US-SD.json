@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-SD",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-SD",
+      "id": "US-SD-HB1053",
+      "name": "South Dakota HB 1053 (2025) – age verification",
+      "reference": "SDCL § 22-24-69 (official bill text not yet obtained)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U06"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "South Dakota Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-SD-HB1053.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-SD-HB1053.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-07-01",
+        "claim_ids": [
+          "US-SD-HB1053.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-SD-HB1053.p1",
+          "remedy": "criminal_offence",
+          "actor": "prosecutor",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": "Class 1 misdemeanor; Class 6 felony for repeat violation",
+          "conditions": null,
+          "claim_ids": [
+            "US-SD-HB1053.c2"
+          ]
+        },
+        {
+          "id": "US-SD-HB1053.p2",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": 5000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_instance",
+          "cap": null,
+          "trigger": null,
+          "conditions": "90-day cure period.",
+          "claim_ids": [
+            "US-SD-HB1053.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-SD-HB1053.c1",
+          "text": "Effective date: 2025-07-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S046",
+            "S047",
+            "S050"
+          ],
+          "locator": null,
+          "register_ref": "U06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-SD-HB1053.c2",
+          "text": "Violation is a Class 1 misdemeanor; a repeat violation is a Class 6 felony.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S046"
+          ],
+          "locator": null,
+          "register_ref": "U06",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-SD-HB1053.c3",
+          "text": "Attorney General civil penalty of $5,000 per instance after a 90-day cure period.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S046",
+            "S047"
+          ],
+          "locator": null,
+          "register_ref": "U06",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

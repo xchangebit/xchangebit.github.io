@@ -1,0 +1,277 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-UT",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-UT",
+      "id": "US-UT-AV",
+      "name": "Utah age verification for material harmful to minors (adult sites)",
+      "reference": "Utah adult-site age-verification statute (citation to be recorded)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C07"
+      ],
+      "summary_claim_ids": [
+        "US-UT-AV.c1",
+        "US-UT-AV.c2"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [
+        "US-UT-AV.c1"
+      ],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-UT-AV.c4"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-UT-AV.p1",
+          "remedy": "damages",
+          "actor": "unknown",
+          "currency": "USD",
+          "amount": 2500,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": "Remedy type and actor unverified.",
+          "claim_ids": [
+            "US-UT-AV.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Similar to Oklahoma, …",
+          "reason": "Register requires an independent Utah summary (C07).",
+          "register_ref": "C07",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Utah.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-UT-AV.c1",
+          "text": "Legacy summary: strict rules against retaining identifying information after verification.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-UT-AV.c2",
+          "text": "Legacy claim: the Attorney General's office has shown support for privacy-preserving methods like age estimation.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-UT-AV.c3",
+          "text": "Penalty of $2,500 per violation (to be verified).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S012"
+          ],
+          "locator": null,
+          "register_ref": "C07",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-UT-AV.c4",
+          "text": "Legacy page listed Utah's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "US-UT",
+      "id": "US-UT-SB73",
+      "name": "Utah SB 73 (2026) – VPN/location provisions and excise tax",
+      "reference": "SB 73 (2026)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C07"
+      ],
+      "summary_claim_ids": [
+        "US-UT-SB73.c1",
+        "US-UT-SB73.c2"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "partly_enjoined",
+        "claim_ids": [
+          "US-UT-SB73.c1",
+          "US-UT-SB73.c2"
+        ],
+        "note": "Only the VPN/location provision is reported enjoined."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": [
+          {
+            "provision": "VPN/location age-check provision",
+            "commencement": null,
+            "enforcement": "enjoined",
+            "claim_ids": [
+              "US-UT-SB73.c1"
+            ],
+            "note": null
+          },
+          {
+            "provision": "2% excise tax",
+            "commencement": "2026-10-01",
+            "enforcement": "in_force",
+            "claim_ids": [
+              "US-UT-SB73.c2"
+            ],
+            "note": null
+          }
+        ]
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-UT-SB73.p1",
+          "remedy": "tax",
+          "actor": "government",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": 2,
+          "turnover_basis": "taxable base not yet verified",
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Excise tax, not a penalty; base not yet verified.",
+          "claim_ids": [
+            "US-UT-SB73.c2"
+          ]
+        }
+      ],
+      "litigation": [
+        {
+          "id": "US-UT-SB73.l1",
+          "case": "Challenge to SB 73 VPN/location provision (case name to be confirmed)",
+          "court": null,
+          "date": "2026-09-24",
+          "scope": "specific_provisions",
+          "provisions_affected": [
+            "VPN/location age-check provision"
+          ],
+          "effect": "Provision enjoined; excise tax not reported as affected. Candidate recheck 2027-03-19.",
+          "claim_ids": [
+            "US-UT-SB73.c1"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-UT-SB73.c1",
+          "text": "SB 73 VPN/location (geolocation) rule was enjoined on 2026-09-24.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S013",
+            "S012"
+          ],
+          "locator": null,
+          "register_ref": "C07",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-UT-SB73.c2",
+          "text": "A separate 2% excise tax provision commences 2026-10-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S012"
+          ],
+          "locator": null,
+          "register_ref": "C07",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

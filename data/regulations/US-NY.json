@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-NY",
+  "last_reviewed": null,
+  "notes": [
+    "New York has no adult-site age-verification record in this dataset; the SAFE for Kids Act is a social-media law and is excluded from adult-site counts."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-NY",
+      "id": "US-NY-SAFE",
+      "name": "New York SAFE for Kids Act and Attorney General final rules",
+      "reference": "Stop Addictive Feeds Exploitation (SAFE) for Kids Act; NY AG final rule",
+      "instrument_type": "statute",
+      "sectors": [
+        "social_media"
+      ],
+      "register_refs": [
+        "C05"
+      ],
+      "summary_claim_ids": [
+        "US-NY-SAFE.c1"
+      ],
+      "scope_claim_ids": [
+        "US-NY-SAFE.c1"
+      ],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [
+        "US-NY-SAFE.c3",
+        "US-NY-SAFE.c4"
+      ],
+      "exemption_claim_ids": [],
+      "minimum_age": {
+        "value": 18,
+        "claim_ids": [
+          "US-NY-SAFE.c1"
+        ]
+      },
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "New York Attorney General",
+          "role": "enforcement_and_rulemaking",
+          "claim_ids": [
+            "US-NY-SAFE.c2"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "not_commenced",
+        "claim_ids": [
+          "US-NY-SAFE.c2"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2027-01-25",
+        "claim_ids": [
+          "US-NY-SAFE.c2"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Commencement date",
+          "description": "Legacy '01-01-2027' vs candidate 2027-01-25.",
+          "claim_ids": [
+            "US-NY-SAFE.c2",
+            "US-NY-SAFE.c5"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-NY-SAFE.c1",
+          "text": "The SAFE for Kids Act is not an adult-site law; it restricts addictive feeds and overnight notifications for users under 18 without verifiable parental consent.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S007",
+            "S008"
+          ],
+          "locator": null,
+          "register_ref": "C05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NY-SAFE.c2",
+          "text": "Obligations commence on 2027-01-25 under the Attorney General final rules.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S007",
+            "S061"
+          ],
+          "locator": null,
+          "register_ref": "C05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NY-SAFE.c3",
+          "text": "Age assurance methods require annual certification by an accredited body.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S061",
+            "S062"
+          ],
+          "locator": null,
+          "register_ref": "C05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NY-SAFE.c4",
+          "text": "Records must be retained for 10 years.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S061",
+            "S062"
+          ],
+          "locator": null,
+          "register_ref": "C05",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-NY-SAFE.c5",
+          "text": "Legacy summary: 'Requires effective age verification methods that is audited yearly'; legacy date '01-01-2027'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "disputed"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

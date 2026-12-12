@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-IA",
+  "last_reviewed": null,
+  "notes": [
+    "Wisconsin veto and Pennsylvania proposal are tracked in docs/outstanding-research.md."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-IA",
+      "id": "US-IA-HF864",
+      "name": "Iowa HF 864 – age verification for websites with material harmful to minors",
+      "reference": "HF 864; candidate Iowa Acts (91st GA) ch. 1143",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "U01"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [
+        "US-IA-HF864.c2"
+      ],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "Iowa Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-IA-HF864.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-IA-HF864.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2026-07-01",
+        "claim_ids": [
+          "US-IA-HF864.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-IA-HF864.p1",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": 1000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": "USD 10,000 per day",
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-IA-HF864.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Bill number",
+          "description": "HF 864 (session law) vs HF 62 (tracker).",
+          "claim_ids": [
+            "US-IA-HF864.c4"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "US-IA-HF864.c1",
+          "text": "Effective date: 2026-07-01.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S038"
+          ],
+          "locator": null,
+          "register_ref": "U01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IA-HF864.c2",
+          "text": "Applies where at least 33% (one-third) of content is material harmful to minors.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S038"
+          ],
+          "locator": null,
+          "register_ref": "U01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IA-HF864.c3",
+          "text": "Attorney General civil penalty of $1,000 per violation, capped at $10,000 per day.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S038"
+          ],
+          "locator": null,
+          "register_ref": "U01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IA-HF864.c4",
+          "text": "A tracker refers to the Iowa bill as HF 62; bill number to be reconciled.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S039"
+          ],
+          "locator": null,
+          "register_ref": "U01",
+          "evidence_state": "disputed"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

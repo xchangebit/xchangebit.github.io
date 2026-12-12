@@ -1,0 +1,171 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "SE",
+  "last_reviewed": null,
+  "notes": [
+    "EU DSA obligations are recorded under EU and not conflated with national mandates."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "SE",
+      "id": "SE-GDPR-IMY",
+      "name": "Sweden – data protection supervision of age assurance (GDPR)",
+      "reference": "Regulation (EU) 2016/679 as supervised by IMY",
+      "instrument_type": "regulation",
+      "sectors": [
+        "data_protection"
+      ],
+      "register_refs": [
+        "AUDIT"
+      ],
+      "summary_claim_ids": [
+        "SE-GDPR-IMY.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "IMY (Integritetsskyddsmyndigheten)",
+          "role": "data_protection",
+          "claim_ids": [
+            "SE-GDPR-IMY.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "SE-GDPR-IMY.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to 6% of global turnover under the Digital Services Act (DSA)…",
+          "reason": "Conflates DSA with national regime; moved to EU record.",
+          "register_ref": "AUDIT",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Sweden.",
+          "reason": "Duplicated blocking boilerplate with no source; regulatory blocking powers must be evidenced separately from civil injunctions.",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "SE-GDPR-IMY.c1",
+          "text": "Legacy summary: regulation is primarily focused on data protection and privacy, with the Swedish Authority for Privacy Protection (IMY) overseeing compliance.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "SE",
+      "id": "SE-DSA-DSC",
+      "name": "Sweden – national Digital Services Coordinator (DSA)",
+      "reference": "National DSA implementing arrangements (to be obtained)",
+      "instrument_type": "regulation",
+      "sectors": [
+        "general_online_safety"
+      ],
+      "register_refs": [
+        "AUDIT"
+      ],
+      "summary_claim_ids": [
+        "SE-DSA-DSC.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "PTS (Post- och telestyrelsen) – candidate",
+          "role": "digital_services_coordinator",
+          "claim_ids": [
+            "SE-DSA-DSC.c1"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "SE-DSA-DSC.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "SE-DSA-DSC.c1",
+          "text": "PTS (Swedish Post and Telecom Authority) is the candidate Digital Services Coordinator.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S076"
+          ],
+          "locator": "Issue #1 §2 audit paragraph ('PTS candidate for Sweden'); no seed URL provided",
+          "register_ref": "AUDIT",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

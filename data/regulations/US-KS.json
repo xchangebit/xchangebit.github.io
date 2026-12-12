@@ -1,0 +1,177 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-KS",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-KS",
+      "id": "US-KS-SB394",
+      "name": "Kansas SB 394 (2024) – age verification for material harmful to minors",
+      "reference": "Kansas Session Laws 2024, ch. 28 (SB 394)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C11"
+      ],
+      "summary_claim_ids": [
+        "US-KS-SB394.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Commercially available database",
+          "Other commercially reasonable age and identity verification method"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-KS-SB394.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-KS-SB394.c4"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-KS-SB394.p1",
+          "remedy": "civil_penalty",
+          "actor": "unknown",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": 500,
+          "amount_max": 10000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": "Enforcing actor not yet verified.",
+          "claim_ids": [
+            "US-KS-SB394.c2"
+          ]
+        },
+        {
+          "id": "US-KS-SB394.p2",
+          "remedy": "statutory_damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": 50000,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_claim",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-KS-SB394.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "AG method approval",
+          "description": "Legacy claim that the AG approves methods is retained only as an unverified statement; it is not shown as a requirement (C11).",
+          "claim_ids": [
+            "US-KS-SB394.c5"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Kansas.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-KS-SB394.c1",
+          "text": "Legacy summary: methods include using a 'commercially available database' or 'any other commercially reasonable method of age and identity verification'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KS-SB394.c2",
+          "text": "Civil penalty of $500 to $10,000 per violation.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S017"
+          ],
+          "locator": null,
+          "register_ref": "C11",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KS-SB394.c3",
+          "text": "Statutory damages of at least $50,000.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S017"
+          ],
+          "locator": null,
+          "register_ref": "C11",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KS-SB394.c4",
+          "text": "Legacy page listed Kansas's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KS-SB394.c5",
+          "text": "Legacy page claimed that methods require approval by the state's Attorney General.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": "C11",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

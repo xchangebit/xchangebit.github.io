@@ -1,0 +1,201 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "regulation.schema.json",
+  "title": "Jurisdiction regulation file",
+  "description": "One file per jurisdiction containing independent law/obligation records. Every legal assertion is a claim with sources and an evidence state. 'unknown' never means 'none'.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["jurisdiction_id", "last_reviewed", "notes", "laws"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "jurisdiction_id": { "$ref": "#/definitions/jurisdictionId" },
+    "last_reviewed": { "$ref": "#/definitions/nullableDate" },
+    "notes": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "laws": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/law" } }
+  },
+  "definitions": {
+    "jurisdictionId": { "type": "string", "pattern": "^(EU|[A-Z]{2}(-[A-Z0-9]{1,3})?|X-[A-Z-]+)$" },
+    "isoDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "format": "date" },
+    "nullableDate": { "oneOf": [{ "type": "null" }, { "$ref": "#/definitions/isoDate" }] },
+    "nullableString": { "type": ["string", "null"] },
+    "claimId": { "type": "string", "pattern": "^[A-Z0-9-]+\\.c\\d+$" },
+    "claimIds": { "type": "array", "items": { "$ref": "#/definitions/claimId" }, "uniqueItems": true },
+    "sourceId": { "type": "string", "pattern": "^S\\d{3}$" },
+    "sector": { "enum": ["adult_content", "social_media", "app_store", "device_os", "general_online_safety", "data_protection", "audiovisual"] },
+    "evidenceState": { "enum": ["pending", "verified", "disputed", "stale"] },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "origin", "source_ids", "locator", "register_ref", "evidence_state"],
+      "properties": {
+        "id": { "$ref": "#/definitions/claimId" },
+        "text": { "type": "string", "minLength": 1 },
+        "origin": { "enum": ["legacy_site", "issue_candidate", "independent_research"] },
+        "source_ids": { "type": "array", "items": { "$ref": "#/definitions/sourceId" }, "uniqueItems": true },
+        "locator": { "$ref": "#/definitions/nullableString" },
+        "register_ref": { "$ref": "#/definitions/nullableString" },
+        "evidence_state": { "$ref": "#/definitions/evidenceState" }
+      }
+    },
+    "penalty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "remedy", "actor", "currency", "amount", "amount_min", "amount_max", "percentage", "turnover_basis", "unit", "cap", "trigger", "conditions", "claim_ids"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z0-9-]+\\.p\\d+$" },
+        "remedy": { "enum": ["civil_penalty", "administrative_fine", "private_action", "damages", "statutory_damages", "criminal_offence", "civil_enforcement", "injunction", "attorney_fees", "tax", "blocking_order", "delisting_order", "service_suspension"] },
+        "actor": { "enum": ["attorney_general", "private_plaintiff", "prosecutor", "regulator", "government", "unknown"] },
+        "currency": { "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^[A-Z]{3}$" }] },
+        "amount": { "type": ["number", "null"], "minimum": 0 },
+        "amount_min": { "type": ["number", "null"], "minimum": 0 },
+        "amount_max": { "type": ["number", "null"], "minimum": 0 },
+        "percentage": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+        "turnover_basis": { "$ref": "#/definitions/nullableString" },
+        "unit": { "enum": [null, "per_violation", "per_day", "per_retention_instance", "total", "per_claim", "per_instance", "per_incident", "per_failed_verification", "per_user", "per_infraction"] },
+        "cap": { "$ref": "#/definitions/nullableString" },
+        "trigger": { "$ref": "#/definitions/nullableString" },
+        "conditions": { "$ref": "#/definitions/nullableString" },
+        "claim_ids": { "allOf": [{ "$ref": "#/definitions/claimIds" }, { "minItems": 1 }] }
+      }
+    },
+    "litigation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "case", "court", "date", "scope", "provisions_affected", "effect", "claim_ids"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z0-9-]+\\.l\\d+$" },
+        "case": { "type": "string", "minLength": 1 },
+        "court": { "$ref": "#/definitions/nullableString" },
+        "date": { "$ref": "#/definitions/nullableDate" },
+        "scope": { "enum": ["unknown", "specific_provisions", "whole_law"] },
+        "provisions_affected": { "type": "array", "items": { "type": "string" } },
+        "effect": { "type": "string", "minLength": 1 },
+        "claim_ids": { "allOf": [{ "$ref": "#/definitions/claimIds" }, { "minItems": 1 }] }
+      }
+    },
+    "law": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["jurisdiction_id", "id", "name", "reference", "instrument_type", "sectors", "register_refs", "summary_claim_ids", "scope_claim_ids", "threshold_claim_ids", "requirement_claim_ids", "exemption_claim_ids", "minimum_age", "methods", "regulators", "status", "dates", "penalties_status", "penalties", "litigation", "enforcement_actions", "conflicts", "removed_claims", "claims", "evidence", "last_reviewed"],
+      "properties": {
+        "jurisdiction_id": { "$ref": "#/definitions/jurisdictionId" },
+        "id": { "type": "string", "pattern": "^[A-Z0-9-]+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "reference": { "$ref": "#/definitions/nullableString" },
+        "instrument_type": { "enum": ["statute", "regulation", "code", "guidance", "recommendation", "proposal", "court_order"] },
+        "sectors": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/definitions/sector" } },
+        "register_refs": { "type": "array", "items": { "type": "string", "pattern": "^(C\\d{2}|U\\d{2}|I\\d{2}|AUDIT|BOILERPLATE)$" } },
+        "summary_claim_ids": { "$ref": "#/definitions/claimIds" },
+        "scope_claim_ids": { "$ref": "#/definitions/claimIds" },
+        "threshold_claim_ids": { "$ref": "#/definitions/claimIds" },
+        "requirement_claim_ids": { "$ref": "#/definitions/claimIds" },
+        "exemption_claim_ids": { "$ref": "#/definitions/claimIds" },
+        "minimum_age": {
+          "oneOf": [
+            { "type": "null" },
+            { "type": "object", "additionalProperties": false, "required": ["value", "claim_ids"], "properties": { "value": { "type": "integer", "minimum": 0, "maximum": 25 }, "claim_ids": { "$ref": "#/definitions/claimIds" } } }
+          ]
+        },
+        "methods": {
+          "type": "object", "additionalProperties": false, "required": ["accepted", "prohibited", "claim_ids"],
+          "properties": {
+            "accepted": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+            "prohibited": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+            "claim_ids": { "$ref": "#/definitions/claimIds" }
+          }
+        },
+        "regulators": {
+          "type": "array",
+          "items": { "type": "object", "additionalProperties": false, "required": ["name", "role", "claim_ids"], "properties": { "name": { "type": "string", "minLength": 1 }, "role": { "type": "string", "minLength": 1 }, "claim_ids": { "$ref": "#/definitions/claimIds" } } }
+        },
+        "status": {
+          "type": "object", "additionalProperties": false, "required": ["legislative", "enforcement", "claim_ids", "note"],
+          "properties": {
+            "legislative": { "enum": [null, "proposed", "enacted", "failed", "vetoed", "repealed"] },
+            "enforcement": { "enum": ["not_commenced", "in_force", "partly_enjoined", "enjoined", "suspended", "unknown"] },
+            "claim_ids": { "$ref": "#/definitions/claimIds" },
+            "note": { "$ref": "#/definitions/nullableString" }
+          }
+        },
+        "dates": {
+          "type": "object", "additionalProperties": false, "required": ["enacted", "effective", "claim_ids", "provisions"],
+          "properties": {
+            "enacted": { "$ref": "#/definitions/nullableDate" },
+            "effective": { "$ref": "#/definitions/nullableDate" },
+            "claim_ids": { "$ref": "#/definitions/claimIds" },
+            "provisions": {
+              "type": "array",
+              "items": {
+                "type": "object", "additionalProperties": false, "required": ["provision", "commencement", "enforcement", "claim_ids", "note"],
+                "properties": {
+                  "provision": { "type": "string", "minLength": 1 },
+                  "commencement": { "$ref": "#/definitions/nullableDate" },
+                  "enforcement": { "enum": [null, "not_commenced", "in_force", "partly_enjoined", "enjoined", "suspended", "unknown"] },
+                  "claim_ids": { "$ref": "#/definitions/claimIds" },
+                  "note": { "$ref": "#/definitions/nullableString" }
+                }
+              }
+            }
+          }
+        },
+        "penalties_status": { "enum": ["listed", "unknown", "none"] },
+        "penalties": { "type": "array", "items": { "$ref": "#/definitions/penalty" } },
+        "litigation": { "type": "array", "items": { "$ref": "#/definitions/litigation" } },
+        "enforcement_actions": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "date", "actor", "target", "description", "claim_ids"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[A-Z0-9-]+\\.a\\d+$" },
+              "date": { "$ref": "#/definitions/nullableDate" },
+              "actor": { "type": "string", "minLength": 1 },
+              "target": { "$ref": "#/definitions/nullableString" },
+              "description": { "type": "string", "minLength": 1 },
+              "claim_ids": { "allOf": [{ "$ref": "#/definitions/claimIds" }, { "minItems": 1 }] }
+            }
+          }
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["topic", "description", "claim_ids", "resolution"],
+            "properties": {
+              "topic": { "type": "string", "minLength": 1 },
+              "description": { "type": "string", "minLength": 1 },
+              "claim_ids": { "$ref": "#/definitions/claimIds" },
+              "resolution": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "removed_claims": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["text", "reason", "register_ref", "removed_in"],
+            "properties": {
+              "text": { "type": "string", "minLength": 1 },
+              "reason": { "type": "string", "minLength": 1 },
+              "register_ref": { "$ref": "#/definitions/nullableString" },
+              "removed_in": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "claims": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/claim" } },
+        "evidence": {
+          "type": "object", "additionalProperties": false, "required": ["state", "human_approval", "last_substantive_review", "notes"],
+          "properties": {
+            "state": { "$ref": "#/definitions/evidenceState" },
+            "human_approval": {
+              "oneOf": [
+                { "type": "null" },
+                { "type": "object", "additionalProperties": false, "required": ["approver", "date"], "properties": { "approver": { "type": "string", "minLength": 1, "pattern": "\\S" }, "date": { "$ref": "#/definitions/isoDate" }, "note": { "type": "string" } } }
+              ]
+            },
+            "last_substantive_review": { "$ref": "#/definitions/nullableDate" },
+            "notes": { "$ref": "#/definitions/nullableString" }
+          }
+        },
+        "last_reviewed": { "$ref": "#/definitions/nullableDate" }
+      }
+    }
+  }
+}

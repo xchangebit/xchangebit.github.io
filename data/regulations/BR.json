@@ -1,0 +1,299 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "BR",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "BR",
+      "id": "BR-L15211",
+      "name": "Brazil Lei nº 15.211/2025 (Digital ECA)",
+      "reference": "Lei nº 15.211/2025; Decree 12,880 (to be obtained); ANPD guide",
+      "instrument_type": "statute",
+      "sectors": [
+        "social_media",
+        "adult_content",
+        "app_store",
+        "general_online_safety"
+      ],
+      "register_refs": [
+        "C15"
+      ],
+      "summary_claim_ids": [
+        "BR-L15211.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [
+        "BR-L15211.c1",
+        "BR-L15211.c8"
+      ],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Facial age estimation (conditional)"
+        ],
+        "prohibited": [
+          "Self-declaration",
+          "CPF number alone"
+        ],
+        "claim_ids": [
+          "BR-L15211.c1",
+          "BR-L15211.c6",
+          "BR-L15211.c7"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "ANPD (Autoridade Nacional de Proteção de Dados)",
+          "role": "supervision_and_guidance",
+          "claim_ids": [
+            "BR-L15211.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "BR-L15211.c4",
+          "BR-L15211.c5"
+        ],
+        "note": "Commencement dates conflict (2026-03-17 legacy vs 2027-03-18 candidate)."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": [
+          {
+            "provision": "ANPD guide published",
+            "commencement": "2026-12-09",
+            "enforcement": "in_force",
+            "claim_ids": [
+              "BR-L15211.c3"
+            ],
+            "note": null
+          },
+          {
+            "provision": "Adaptation period end",
+            "commencement": "2027-03-17",
+            "enforcement": "unknown",
+            "claim_ids": [
+              "BR-L15211.c4"
+            ],
+            "note": null
+          },
+          {
+            "provision": "ANPD enforcement start",
+            "commencement": "2027-03-18",
+            "enforcement": "not_commenced",
+            "claim_ids": [
+              "BR-L15211.c4"
+            ],
+            "note": null
+          }
+        ]
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "BR-L15211.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "BRL",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": 10,
+          "turnover_basis": "economic group revenue in Brazil",
+          "unit": "per_infraction",
+          "cap": "BRL 50,000,000 per infraction",
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "BR-L15211.c2"
+          ]
+        },
+        {
+          "id": "BR-L15211.p2",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": "BRL",
+          "amount": null,
+          "amount_min": 10,
+          "amount_max": 1000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_user",
+          "cap": "BRL 50,000,000 per infraction",
+          "trigger": null,
+          "conditions": "Where there is no revenue.",
+          "claim_ids": [
+            "BR-L15211.c2"
+          ]
+        },
+        {
+          "id": "BR-L15211.p3",
+          "remedy": "service_suspension",
+          "actor": "regulator",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "BR-L15211.c10"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Commencement",
+          "description": "Legacy '17/03/2026' vs candidate adaptation end 2027-03-17 / enforcement 2027-03-18.",
+          "claim_ids": [
+            "BR-L15211.c4",
+            "BR-L15211.c5"
+          ],
+          "resolution": "pending"
+        },
+        {
+          "topic": "Fine level",
+          "description": "Legacy 2% of revenue vs candidate Art. 35 10% of Brazil group revenue.",
+          "claim_ids": [
+            "BR-L15211.c2",
+            "BR-L15211.c9"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "BR-L15211.c1",
+          "text": "Self-declaration is not sufficient; services must implement effective age verification.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S022"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "BR-L15211.c2",
+          "text": "Art. 35 fines: up to 10% of the economic group revenue in Brazil, or R$10 to R$1,000 per user where there is no revenue, capped at R$50 million per infraction.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S022"
+          ],
+          "locator": "Art. 35",
+          "register_ref": "C15",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "BR-L15211.c3",
+          "text": "ANPD published its age-verification guide on 2026-12-09.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S023",
+            "S024"
+          ],
+          "locator": null,
+          "register_ref": "C15",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "BR-L15211.c4",
+          "text": "Adaptation period ends 2027-03-17; enforcement from 2027-03-18.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S063",
+            "S024"
+          ],
+          "locator": null,
+          "register_ref": "C15",
+          "evidence_state": "disputed"
+        },
+        {
+          "id": "BR-L15211.c5",
+          "text": "Legacy page gave the enforcement date as '17/03/2026'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "disputed"
+        },
+        {
+          "id": "BR-L15211.c6",
+          "text": "A CPF number alone is insufficient for age verification.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S023",
+            "S063"
+          ],
+          "locator": null,
+          "register_ref": "C15",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "BR-L15211.c7",
+          "text": "Facial age estimation may count as age verification subject to conditions.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S064"
+          ],
+          "locator": null,
+          "register_ref": "C15",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "BR-L15211.c8",
+          "text": "Operating-system/app-store level age signals are the first check.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S063"
+          ],
+          "locator": null,
+          "register_ref": "C15",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "BR-L15211.c9",
+          "text": "Legacy page stated fines of up to 2% of revenue capped at R$50 million per infraction.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "disputed"
+        },
+        {
+          "id": "BR-L15211.c10",
+          "text": "Suspension of services is available as a sanction.",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S022"
+          ],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "disputed",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

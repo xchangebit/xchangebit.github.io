@@ -1,0 +1,240 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-AZ",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-AZ",
+      "id": "US-AZ-HB2112",
+      "name": "Arizona HB 2112 (2025) – age verification for material harmful to minors",
+      "reference": "HB 2112; candidate Laws 2025, ch. 193",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C01"
+      ],
+      "summary_claim_ids": [
+        "US-AZ-HB2112.c1",
+        "US-AZ-HB2112.c7"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digitized ID card",
+          "Government-issued identification",
+          "Commercially reasonable method"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-AZ-HB2112.c7"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-AZ-HB2112.c1",
+          "US-AZ-HB2112.c2"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-09-26",
+        "claim_ids": [
+          "US-AZ-HB2112.c2"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-AZ-HB2112.p1",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": 10000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_day",
+          "cap": null,
+          "trigger": "Failure to perform age verification",
+          "conditions": "Who may recover (parent/guardian/minor) not yet verified.",
+          "claim_ids": [
+            "US-AZ-HB2112.c3",
+            "US-AZ-HB2112.c4"
+          ]
+        },
+        {
+          "id": "US-AZ-HB2112.p2",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": 10000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_retention_instance",
+          "cap": null,
+          "trigger": "Retention of identifying information",
+          "conditions": null,
+          "claim_ids": [
+            "US-AZ-HB2112.c5"
+          ]
+        },
+        {
+          "id": "US-AZ-HB2112.p3",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 250000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "total",
+          "cap": null,
+          "trigger": "Minor accessed the material",
+          "conditions": null,
+          "claim_ids": [
+            "US-AZ-HB2112.c6"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [
+        {
+          "topic": "Legislative status",
+          "description": "Legacy page said 'Vetoed'; candidate source indicates HB 2112 was enacted. Earlier vetoed Arizona bills may explain the legacy label.",
+          "claim_ids": [
+            "US-AZ-HB2112.c1"
+          ],
+          "resolution": "pending"
+        }
+      ],
+      "removed_claims": [
+        {
+          "text": "Status: 'Vetoed'",
+          "reason": "Contradicted by candidate chaptered law S001 (C01).",
+          "register_ref": "C01",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "…with Identity Assurance Level 2 (IAL2).",
+          "reason": "IAL2 not supported by register sources (C01).",
+          "register_ref": "C01",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Arizona.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-AZ-HB2112.c1",
+          "text": "HB 2112 was enacted (chaptered as Laws 2025, ch. 193 per the source URL); the legacy page incorrectly showed it as vetoed.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S001"
+          ],
+          "locator": null,
+          "register_ref": "C01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AZ-HB2112.c2",
+          "text": "Effective date: 2025-09-26.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S001",
+            "S050"
+          ],
+          "locator": null,
+          "register_ref": "C01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AZ-HB2112.c3",
+          "text": "Enforcement is by private action.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S001"
+          ],
+          "locator": null,
+          "register_ref": "C01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AZ-HB2112.c4",
+          "text": "Damages of $10,000 per day of non-compliance.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S001"
+          ],
+          "locator": null,
+          "register_ref": "C01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AZ-HB2112.c5",
+          "text": "$10,000 per instance of unlawful retention of identifying information.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S001"
+          ],
+          "locator": null,
+          "register_ref": "C01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AZ-HB2112.c6",
+          "text": "Up to $250,000 where a minor accessed the material.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S001"
+          ],
+          "locator": null,
+          "register_ref": "C01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-AZ-HB2112.c7",
+          "text": "Legacy summary: requires 'reasonable age verification', which can include a digitized ID card, government-issued identification, or any commercially reasonable method.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

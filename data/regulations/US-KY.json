@@ -1,0 +1,149 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-KY",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-KY",
+      "id": "US-KY-HB278",
+      "name": "Kentucky HB 278 (2024) – age verification for material harmful to minors",
+      "reference": "HB 278 (2024 RS); enacted text not yet obtained",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C12"
+      ],
+      "summary_claim_ids": [
+        "US-KY-HB278.c1",
+        "US-KY-HB278.c3"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Commercially available database",
+          "Other commercially reasonable age and identity verification method"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-KY-HB278.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-KY-HB278.c4"
+        ],
+        "note": "Status carried over from the legacy page ('active') without a source; pending verification."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-KY-HB278.p1",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": 10000,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_instance",
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-KY-HB278.c2",
+            "US-KY-HB278.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Methods require approval by the state's Attorney General.",
+          "reason": "Register indicates government enforcement is barred; AG approval unsupported (C12).",
+          "register_ref": "C12",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Kentucky.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-KY-HB278.c1",
+          "text": "Legacy summary: methods include using a 'commercially available database' or 'any other commercially reasonable method of age and identity verification'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KY-HB278.c2",
+          "text": "Private right of action with damages of $10,000 per instance.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S018"
+          ],
+          "locator": null,
+          "register_ref": "C12",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KY-HB278.c3",
+          "text": "Enforcement by government entities is barred (private enforcement only).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S018"
+          ],
+          "locator": null,
+          "register_ref": "C12",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-KY-HB278.c4",
+          "text": "Legacy page listed Kentucky's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

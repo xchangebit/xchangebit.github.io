@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://info.yoti.com data:; connect-src 'self'; form-action https://www.yoti.com; base-uri 'self'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="Age Verification Regulations in the US, Europe and worldwide. Suggestions about which methods can be used in which countries">
     <meta name="og:description" content="Age Verification Regulations in the US, Europe and worldwide. Suggestions about which methods can be used in which countries">
     <meta name="og:title" content="Age Verification Regulations">
@@ -12,640 +14,111 @@
     <meta http-equiv="content-language" content="en">
     <title>Age Verification Regulations</title>
     <link rel="shortcut icon" href="https://info.yoti.com/hubfs/Yoti_icon.jpg">
-    <!-- Load Tailwind CSS for styling -->
-    <script src="//cdn.tailwindcss.com"></script>
-    <!-- Load D3.js and TopoJSON for the map -->
-    <script src="//d3js.org/d3.v7.min.js"></script>
-    <script src="//unpkg.com/topojson-client@3"></script>
-    <!-- Load Rubik font from Google Fonts to match Yoti's branding -->
-    <link rel="preconnect" href="//fonts.googleapis.com">
-    <link rel="preconnect" href="//fonts.gstatic.com" crossorigin>
-    <link href="//fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        /* Custom styles inspired by developers.yoti.com */
-        body {
-            font-family: 'Rubik', sans-serif;
-            background-color: #f8fafc; /* slate-50 */
-            color: #1e293b; /* slate-800 */
-            letter-spacing: -0.01em;
-            scroll-behavior: smooth;
-        }
-
-        /* Style for the map paths (countries and states) */
-        .country, .state {
-            stroke: #e2e8f0; /* slate-200 */
-            stroke-width: 0.5px;
-            cursor: pointer;
-            transition: fill 0.3s ease;
-        }
-
-        /* Default fill for regions without specific data */
-        .default-fill {
-            fill: #2875BC; /* slate-200 */
-        }
-        /* Default fill for regions without support */
-        .no-data {
-            fill: #e2e8f0; /* slate-200 */
-        }
-
-        /* Fill for regions that have regulation data - Yoti Purple */
-        .has-data {
-            fill: #eb6e08;
-        }
-        
-        /* Hover effect for all regions - Yoti Pink */
-        .country:hover, .state:hover {
-            fill: #00d66c;
-        }
-
-        /* Style for the currently selected region - Yoti Green */
-        .selected {
-            fill: #00d66c;
-            stroke: transparent;
-            stroke-width: 0.5px;
-        }
-
-        /* Custom list style for the info panel */
-        .info-list li {
-            position: relative;
-            padding-left: 1.5rem; 
-        }
-
-        .info-list li::before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            color: #4707e3; /* Yoti Purple */
-            font-weight: bold;
-        }
-        
-        /* Custom styles for form inputs */
-        .form-input {
-            width: 100%;
-            padding: 0.75rem 1rem;
-            border-radius: 0.5rem;
-            border: 1px solid #cbd5e1; /* slate-300 */
-            background-color: white;
-            transition: border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-        .form-input:focus {
-            outline: none;
-            border-color: #4707e3;
-            box-shadow: 0 0 0 2px rgba(71, 7, 227, 0.2);
-        }
-
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <!-- Pinned, locally hosted dependencies (d3 7.9.0, topojson-client 3.1.0); see assets/lib/LICENSE-* -->
+    <script src="assets/lib/d3-7.9.0.min.js" defer></script>
+    <script src="assets/lib/topojson-client-3.1.0.min.js" defer></script>
+    <script type="module" src="assets/js/app.js"></script>
 </head>
-<body class="antialiased">
+<body data-state="loading">
+    <a class="skip-link" href="#info-panel">Skip to regulation details</a>
+    <a class="skip-link" href="#table-section">Skip to searchable table</a>
 
-    <div class="container mx-auto p-4 md:p-8">
-        <header class="text-center mb-10">
-            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">Age Verification Regulations Map</h1>
-            <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">An interactive guide to global age regulations. Click on a country or state to find out more.</p>
-            <p class="mt-4 text-sm text-slate-600 max-w-2xl mx-auto">Information on this page should not be taken as legal advice.</p>
+    <div class="container">
+        <header class="page-header">
+            <h1>Age Verification Regulations Map</h1>
+            <p class="lead">An interactive guide to global age regulations. Click on a country or state to find out more.</p>
+            <p class="small">Information on this page should not be taken as legal advice.</p>
+            <div class="banner" role="note">
+                <strong>Under review:</strong> this dataset is being remediated. Every legal statement below is an
+                <em>unverified research candidate</em> with its sources shown; none has yet been confirmed by substantive legal review.
+                Grey areas are <em>not assessed</em> — absence of data does not mean absence of law.
+                <span id="data-summary"></span>
+            </div>
         </header>
 
-        <div class="flex flex-col lg:flex-row gap-8">
-            
-            <!-- Map container -->
-            <div id="map-container" class="w-full lg:w-2/3 bg-white p-4 rounded-2xl shadow-sm border border-slate-200/80">
-                <svg id="map" class="w-full h-full min-h-[500px]"></svg>
-            </div>
+        <main>
+            <div class="layout">
+                <section id="map-container" class="card map-card" aria-labelledby="map-heading">
+                    <h2 id="map-heading" class="visually-hidden">Map</h2>
+                    <div class="toolbar">
+                        <label for="map-sector">Map shows
+                            <select id="map-sector" name="sector"></select>
+                        </label>
+                        <label for="jurisdiction-select">Jurisdiction
+                            <select id="jurisdiction-select">
+                                <option value="">Choose a jurisdiction…</option>
+                            </select>
+                        </label>
+                        <div class="zoom-buttons" role="group" aria-label="Zoom presets">
+                            <button type="button" data-zoom="WORLD">World</button>
+                            <button type="button" data-zoom="NA">North America</button>
+                            <button type="button" data-zoom="EU">Europe</button>
+                        </div>
+                    </div>
+                    <div role="group" aria-label="Interactive map. Highlighted jurisdictions with records can be selected with Tab and Enter; all jurisdictions are also available in the Jurisdiction list and the table below.">
+                        <svg id="map" focusable="false"></svg>
+                    </div>
+                    <details class="legend" open>
+                        <summary>Legend</summary>
+                        <div id="legend"></div>
+                    </details>
+                </section>
 
-            <!-- Information panel -->
-            <div id="info-panel" class="w-full lg:w-1/3 bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 self-start">
-                <h2 id="info-title" class="text-2xl font-bold mb-4 text-slate-900 tracking-tight">Select a Region</h2>
-                <div id="info-content" class="space-y-6 text-slate-700 leading-relaxed">
-                     <p>Click on a highlighted country or US state on the map to see the relevant age verification regulations.</p>
-                </div>
+                <section id="info-panel" class="card info-panel" aria-labelledby="info-title">
+                    <h2 id="info-title" tabindex="-1">Select a Region</h2>
+                    <div id="info-content">
+                        <p>Click on a highlighted country or US state on the map to see the relevant age verification regulations.</p>
+                    </div>
+                    <section class="products" aria-labelledby="products-heading">
+                        <h3 id="products-heading">Suggested Yoti Solutions <span class="muted">(commercial — not legal requirements)</span></h3>
+                        <div id="products-content"><p class="muted">Select a jurisdiction to see commercial suggestions.</p></div>
+                    </section>
+                </section>
             </div>
-        </div>
+            <p id="announcer" class="visually-hidden" aria-live="polite"></p>
+
+            <section id="table-section" class="card" aria-labelledby="table-heading">
+                <h2 id="table-heading">Search and filter laws</h2>
+                <form id="filters" class="filters">
+                    <label>Jurisdiction or law <input type="search" name="text" autocomplete="off"></label>
+                    <label>Sector <select name="sector"><option value="all">All sectors</option></select></label>
+                    <label>Status <select name="category"><option value="all">All statuses</option></select></label>
+                    <label>Minimum age <select name="minAge"><option value="">Any</option></select></label>
+                    <label>Effective from <input type="date" name="effectiveFrom"></label>
+                    <label>Effective to <input type="date" name="effectiveTo"></label>
+                    <label>Method named in law <input type="search" name="method" autocomplete="off"></label>
+                    <button type="reset">Clear filters</button>
+                </form>
+                <p id="results-status" role="status"></p>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <caption class="visually-hidden">Law records matching the filters</caption>
+                        <thead>
+                            <tr><th scope="col">Jurisdiction</th><th scope="col">Law</th><th scope="col">Sectors</th><th scope="col">Status</th><th scope="col">Law effective / provision commencement</th><th scope="col">Min. age</th><th scope="col">Evidence</th></tr>
+                        </thead>
+                        <tbody id="results-body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
 
         <!-- Contact Sales Form Section -->
-        <section id="contact-form-section" class="mt-16 bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-200/80">
-            <div class="max-w-4xl mx-auto">
-                <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-900 tracking-tight">If you want to find out more </h2>
-                <form id="sales-form" class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6" target="_blank" action="https://www.yoti.com/business/age-verification/" method="get">
-                    <input type="hidden" name="source" value="age_reg_map">
-                    <div class="md:col-span-2 flex justify-center">
-                        <button type="submit" class="mt-4 w-full md:w-auto px-12 py-3 rounded-full bg-[#4707e3] text-white font-bold text-lg hover:bg-[#d6006c] transition-colors duration-300">More info</button>
-                    </div>
-                </form>
-            </div>
+        <section id="contact-form-section" class="card contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">If you want to find out more </h2>
+            <form id="sales-form" target="_blank" action="https://www.yoti.com/business/age-verification/" method="get">
+                <input type="hidden" name="source" value="age_reg_map">
+                <button type="submit" class="cta">More info</button>
+            </form>
         </section>
+
+        <footer class="page-footer">
+            <p>Information on this page should not be taken as legal advice. Product suggestions are commercial information and are separate from legal requirements.
+            Data, sources and review policy: <a href="https://github.com/xchangebit/xchangebit.github.io/tree/main/docs" rel="noopener noreferrer">documentation</a>.</p>
+        </footer>
     </div>
-
-    <script>
-        // --- DATA ---
-        const defaultSolutions = ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys"];
-        const noRegulationData = {
-            "United States": ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks","Yoti Keys", "Address database checks"],
-            "Denmark": ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "MIT ID", "Yoti Keys"],
-            "Aruba": ["Facial Age Estimation","Yoti Keys"],
-            "Åland Islands": ["Facial Age Estimation","Yoti Keys"],
-            "Aland Islands": ["Facial Age Estimation","Yoti Keys"],
-            "St. Barthélemy": ["Facial Age Estimation","Yoti Keys"],
-            "St. Barthelemy": ["Facial Age Estimation","Yoti Keys"],
-            "Cocos (Keeling) Islands": ["Facial Age Estimation","Yoti Keys"],
-            "Cocos Islands": ["Facial Age Estimation","Yoti Keys"],
-            "Keeling Islands": ["Facial Age Estimation","Yoti Keys"],
-            "Cook Islands": ["Facial Age Estimation","Yoti Keys"],
-            "Curaçao": ["Facial Age Estimation","Yoti Keys"],
-            "Curacao": ["Facial Age Estimation","Yoti Keys"],
-            "Christmas Island": ["Facial Age Estimation","Yoti Keys"],
-            "Western Sahara": ["Facial Age Estimation","Yoti Keys"],
-            "Falkland Is.": ["Facial Age Estimation","Yoti Keys"],
-            "Guadeloupe": ["Facial Age Estimation","Yoti Keys"],
-            "French Guiana": ["Facial Age Estimation","Yoti Keys"],
-            "British Indian Ocean Territory": ["Facial Age Estimation","Yoti Keys"],
-            "St. Martin": ["Facial Age Estimation","Yoti Keys"],
-            "French Polynesia": ["Facial Age Estimation","Yoti Keys"],
-            "Réunion": ["Facial Age Estimation","Yoti Keys"],
-            "Reunion": ["Facial Age Estimation","Yoti Keys"],
-            "St. Helena": ["Facial Age Estimation","Yoti Keys"],
-            "Ascension Island": ["Facial Age Estimation","Yoti Keys"],
-            "Tristan da Cunha": ["Facial Age Estimation","Yoti Keys"],
-            "Svalbard & Jan Mayen": ["Facial Age Estimation","Yoti Keys"],
-            "St. Pierre & Miquelon": ["Facial Age Estimation","Yoti Keys"],
-            "Sint Maarten": ["Facial Age Estimation","Yoti Keys"],
-            "Tokelau": ["Facial Age Estimation","Yoti Keys"],
-            "Wallis & Futuna": ["Facial Age Estimation","Yoti Keys"],
-        };
-        const noSolution = ["North Korea","Antartica","Fr. S. Antarctic Lands"];
-        const regulationData = {
-            "Alabama": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification'. This can include a digitized ID card, government-issued identification, or any commercially reasonable method with Identity Assurance Level 2 (IAL2).",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Alabama."
-                ]
-            },
-            "Arizona": {
-                enforcement_date: "Vetoed",
-                regulation: "Requires 'Reasonable age verification'. This can include a digitized ID card, government-issued identification, or any commercially reasonable method with Identity Assurance Level 2 (IAL2).",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Arizona."
-                ]
-            },
-            "Arkansas": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification'. This can include a digitized ID card, government-issued identification, or any commercially reasonable method with Identity Assurance Level 2 (IAL2).",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Facial Age Estimation"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Arkansas."
-                ]
-            },
-            "Florida": {
-                enforcement_date: "active",
-                regulation: "A choice must be offered between 'Standard age verification' (any commercially reasonable method) and 'Anonymous age verification' (conducted by a US-based, non-foreign-controlled third party that does not retain personal data).",
-                solutions: ["<b>For 'Standard':</b> Facial Age Estimation, Yoti Digital ID Wallet, Mobile age check, Database checks, SSN checks, Credit Card checks, Yoti Keys", "<b>For 'Anonymous':</b> Yoti has partnered with a US-based company to provide a compliant solution."],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Florida."
-                ]
-            },
-            "Georgia": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Georgia."
-                ]
-            },
-            "Idaho": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Idaho."
-                ]
-            },
-            "Indiana": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Indiana."
-                ]
-            },
-            "Kansas": {
-                enforcement_date: "active",
-                regulation: "Methods include using a 'commercially available database' or 'any other commercially reasonable method of age and identity verification'. Methods require approval by the state's Attorney General.",
-                solutions: ["Yoti Keys", "Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Kansas."
-                ]
-            },
-            "Kentucky": {
-                enforcement_date: "active",
-                regulation: "Methods include using a 'commercially available database' or 'any other commercially reasonable method of age and identity verification'. Methods require approval by the state's Attorney General.",
-                solutions: ["Yoti Keys", "Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Kentucky."
-                ]
-            },
-            "Louisiana": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Louisiana's LA Wallet", "Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Louisiana."
-                ]
-            },
-            "Mississippi": {
-                enforcement_date: "Enjoined",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Mississippi."
-                ]
-            },
-            "Montana": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data  for the purpose of satisfying a request or event.",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-            },
-            "Nebraska": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Nebraska."
-                ]
-            },
-            "New York": {
-                enforcement_date: "01-01-2027",
-                regulation: "Requires effective age verification methods that is audited yearly",
-                solutions: ["Facial Age Estimation", "Yoti Digital ID Wallet", "Age from ID Document", "Yoti Keys"]
-            },
-            "Oklahoma": {
-                enforcement_date: "Failed",
-                regulation: "'Reasonable age verification methods' include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "SSN checks", "Credit Card checks", "Age Tokens", "Email Age Inference", "Mobile age check", "Database checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Oklahoma."
-                ]
-            },
-            "South Carolina": {
-                enforcement_date: "active",
-                regulation: "'Reasonable age verification methods' include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within South Carolina."
-                ]
-            },
-            "Tennessee": {
-                enforcement_date: "01-07-2025",
-                regulation: "Requires 'government ID with a liveness test' and must use 'the device by which the attempt to view content' is being made.' Tennesse also requires reverification every 60 minutes.",
-                solutions: ["Age from ID Document", "Yoti Digital ID Wallet"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Tennessee."
-                ]
-            },
-            "Texas": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digital identification, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data. Further clarification was provided by the Fifth Circuit Court of Appeals, stating that 'companies could use techniques such as “selfie matching” or age estimation.'",
-                solutions: ["Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to $10,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Texas."
-                ]
-            },
-            "Utah": {
-                enforcement_date: "active",
-                regulation: "Similar to Oklahoma, with strict rules against retaining identifying information after verification. The AG's office has shown support for privacy-preserving methods like age estimation.",
-                solutions: ["Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Utah."
-                ]
-            },
-            "Virginia": {
-                enforcement_date: "active",
-                regulation: "Requires 'Reasonable age verification methods' which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys", "Email Age Inference", "Mobile age check", "Database checks", "SSN checks", "Credit Card checks"],
-                penalties: [
-                    "Civil liability allowing for damages of up to $5,000 per violation, plus attorney fees.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Virginia."
-                ]
-            },
-            "Australia": {
-                enforcement_date: "active",
-                regualator: ["E-safety Commissioner"],
-                regulation: "The eSafety Commissioner is responsible for enforcing age verification requirements under the Online Safety Act 2021. The regulation emphasizes effectiveness, user control over data, privacy, and proportionality, with less emphasis on specific technologies and techniques. Currently, under 16s are banned from using social media. There are future enforcement dates bringing additional services in to scope in 2026.",
-                solutions: ["Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to $49,500,000 AUD for non-compliance with age verification requirements.",
-                ]
-            },
-            "Brazil": {
-                enforcement_date: "17/03/2026",
-                regualator: ["ANPD"],
-                regulation: "The Brazilian regulator (ANPD) is yet to publish detailed guidance on age verification requirements under the Digital ECA. However, the law clearly states that self-declaration is not sufficient and that services must implement effective age verification measures.",
-                solutions: ["Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys", "CPF checks"],
-                penalties: [
-                    "Fines of up to 2% of revenue (capped at R$50 million per infraction) for non-compliance with age verification requirements.",
-                    "Potential suspension of services that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Brazil."
-                ]
-            },
-            "Germany": {
-                enforcement_date: "active",
-                regulation: "KJM evaluates and approves age verification systems.",
-                regulator: ["KJM"],
-                solutions: ["Digital ID Wallet", "Facial Age Estimation", "Age from ID Document"],
-                penalties: [
-                    "Fines of up to €50,000 (approximately $54,000 USD) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Germany."
-                ]
-            },
-            "Finland": {
-                enforcement_date: "active",
-                regulators: ["Traficom","KAVI"],
-                regulation: "Traficom and KAVI are the regulators responsible for The Finnish Act On Audiovisual Programmes (710/2011). Like much of the EU, Finland's regulation focuses on effectiveness, user control over data, privacy and a proportionality with less emphasis on specific technologies and techniques.",
-                solutions: ["FTN", "Yoti Digital ID Wallet", "Age from ID Document", "Facial Age Estimation", "Yoti Keys", "Credit Card checks"],
-                penalties: [
-                    "Fines of up to 6% of global turnover under the Digital Services Act (DSA) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Finland."
-                ]
-            },
-            "France": {
-                enforcement_date: "active",
-                regulators: ["ARCOM"],
-                regulation: "ARCOM (the French regulator) has detailed requirements focusing on reliability (liveness detection), user control over data, data minimization, and a 'double-anonymity' principle to protect users.",
-                solutions: ["Yoti Digital ID Wallet", "The system is designed to provide 'double-anonymity' by separating the age proof from the user's identity and the requesting platform.", "Facial Age Estimation and ID Verification are also offered.", "Age Keys"],
-                penalties: [
-                    "Fines of up to €250,000 (approximately $270,000 USD) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within France."
-                ]
-            },
-            "Indonesia": {
-                enforcement_date: "27/03/2027",
-                regulators: ["Ministry of Communication and Information Technology (MCIT)", "MOCDA"],
-                regulation: "Indonesia's regulation focuses on protecting minors from harmful online content, with specific requirements for age verification on adult platforms. The Ministry of Communication and Information Technology (MCIT) and the Ministry of Cooperatives and Small and Medium Enterprises (MOCDA) oversee compliance. Indonesia is moving towards a system similar to Australia's eSafety framework.",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document"],
-
-            },
-            "Ireland": {
-                enforcement_date: "active",
-                regulation: "Coimisiún na Meán (the Irish regulator) are responsible for Online Safety Code",
-                regulators: ["Coimisiún na Meán"],
-                solutions: ["Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet", "Yoti Keys", "Email Age Inference", "Credit Card age check"],
-                penalties: [
-                    "Fines of up to €20 million or 10% of relevant turnover (whichever is higher) under the Online Safety and Media Regulation Act 2022.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Ireland."
-                ]
-            },
-            "Italy": {
-                enforcement_date: "active",
-                regulation: "AGCOM (the Italian regulator) has detailed requirements focusing on  user control over data, data minimization, and a 'double-anonymity' principle to protect users.",
-                solutions: ["Yoti Digital ID Wallet", "The system is designed to provide 'double-anonymity' by separating the age proof from the user's identity and the requesting platform."],
-                penalties: [
-                    "Fines of up to €250,000 (approximately $270,000 USD) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Italy."
-                ]
-            },
-            "Poland": {
-                enforcement_date: "active",
-                regulation: "The Polish government is currently advancing a new Act on the protection of minors from harmful online content. This proposed legislation will oblige any service provider offering access to pornographic content to implement strict age verification mechanisms, moving beyond simple self-declaration",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to PLN 1,000,000 (approximately $230,000 USD) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Poland."
-                ]
-            },
-            "Spain": {
-                enforcement_date: "active",
-                regulation: "Spain is in the final stages of approving its new Organic Law for the Protection of Minors in Digital Environments. This comprehensive law will criminalize making pornographic material indiscriminately available to minors and legally mandates the use of effective age verification systems on adult platforms.",
-                solutions: ["Yoti Digital ID Wallet", "Facial Age Estimation", "Age from ID Document", "Yoti Keys"],
-                penalties: [
-                    "Fines of up to €600,000 (approximately $650,000 USD) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Spain."
-                ]
-            },
-            "Sweden": {
-                enforcement_date: "active",
-                regulation: "Regulation is primarily focused on data protection and privacy, with the Swedish Data Protection Authority (IMY) overseeing compliance.",
-                solutions: ["Swedish Bank ID", "Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet"],
-                penalties: [
-                    "Fines of up to 6% of global turnover under the Digital Services Act (DSA) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Sweden."
-                ]
-            },
-            "United Kingdom": {
-                enforcement_date: "active",
-                regulators: ["OFCOM","ICO"],
-                regulation: "OFCOM provided guidance on the requirements for highly effective age assurance measures to be implemented. A separate regulator, the ICO focuses on data protection and privacy.",
-                penalties: [
-                    "Fines of up to £18 million or 10% of global qualifying revenue (whichever is higher) for non-compliance with age verification requirements.",
-                    "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within the UK."
-                ],
-                solutions: ["Facial Age Estimation", "Age from ID Document", "Yoti Digital ID Wallet", "Post Office Easy ID", "Lloyds Bank Smart ID", "Yoti Keys", "Age Tokens", "Mobile age check", "Email Age Inference", "Credit Card age check", "Address database checks"]
-            },
-            
-        };
-
-        // --- MAP & INTERACTIVITY LOGIC ---
-        const svg = d3.select("#map");
-        const { width, height } = svg.node().getBoundingClientRect();
-        
-        const projection = d3.geoMercator()
-            .scale(width / 2 / Math.PI)
-            .translate([width / 2, height / 1.5]);
-
-        const path = d3.geoPath().projection(projection);
-
-        const zoom = d3.zoom()
-            .scaleExtent([1, 10])
-            .on("zoom", zoomed);
-
-        svg.call(zoom);
-
-        const g = svg.append("g");
-        
-        const infoTitle = document.getElementById("info-title");
-        const infoContent = document.getElementById("info-content");
-
-        // Define hardcoded zoom presets for continents
-        const zoomPresets = {
-            'NA': { scale: 2.2, x: -width * 0.7, y: -height * 0.1 },
-            'EU': { scale: 4, x: -width * 1.3, y: -height * 0.4 },
-        };
-        
-        function zoomed(event) {
-            g.attr("transform", event.transform);
-        }
-        
-        // Zooms to a specific geographic feature (country or state)
-        function zoomToSelection(d, duration = 750) {
-            if (!d) return;
-
-            const bounds = path.bounds(d);
-            const dx = bounds[1][0] - bounds[0][0];
-            const dy = bounds[1][1] - bounds[0][1];
-            const x = (bounds[0][0] + bounds[1][0]) / 2;
-            const y = (bounds[0][1] + bounds[1][1]) / 2;
-            const scale = Math.max(1, Math.min(10, 0.9 / Math.max(dx / width, dy / height)));
-            const translate = [width / 2 - scale * x, height / 2 - scale * y];
-
-            svg.transition()
-                .duration(duration)
-                .call(zoom.transform, d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale));
-        }
-        
-        // Applies a predefined zoom level, e.g., for a continent
-        function applyPresetZoom(presetKey, duration = 750) {
-            const preset = zoomPresets[presetKey];
-            if (!preset) return;
-            
-            const transform = d3.zoomIdentity.translate(preset.x, preset.y).scale(preset.scale);
-            
-            svg.transition()
-                .duration(duration)
-                .call(zoom.transform, transform);
-        }
-        
-        // Handles clicks on a region, updates info, and zooms
-        function clicked(d, type, duration = 750) {
-            if (!d) return;
-            const regionName = d.properties.name;
-            const data = regulationData[regionName];
-
-            infoTitle.textContent = regionName;
-            if (data) {
-                infoContent.innerHTML = `
-                    <div class="space-y-6">
-                        ${data.enforcement_date ? `
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Enforcement Date</h3>
-                            <p class="mt-2">${data.enforcement_date}</p>
-                        </div>` : ''}
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Regulation Summary</h3>
-                            <p class="mt-2">${data.regulation}</p>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Suggested Yoti Solutions</h3>
-                            <ul class="info-list mt-2 space-y-2">
-                                ${data.solutions.map(sol => `<li>${sol}</li>`).join('')}
-                            </ul>
-                        </div>
-                    </div>
-                `;
-            } else if (usStates.includes(regionName)) {
-                infoContent.innerHTML = `
-                    <div class="space-y-6">
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Suggested Yoti Solutions</h3>
-                            <ul class="info-list mt-2 space-y-2">
-                                ${noRegulationData["United States"].map(sol => `<li>${sol}</li   >`).join('')}
-                            </ul>
-                        </div>
-                    </div>
-                `;
-            } else if (noRegulationData[regionName]) {
-                infoContent.innerHTML = `
-                    <div class="space-y-6">
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Suggested Yoti Solutions</h3>
-                            <ul class="info-list mt-2 space-y-2">
-                                ${noRegulationData[regionName].map(sol => `<li>${sol}</li   >`).join('')}
-                            </ul>
-                        </div>
-                    </div>
-                `;
-            } else if (!noSolution.includes(regionName)) {
-                infoContent.innerHTML = `<div class="space-y-6">
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Suggested Yoti Solutions</h3>
-                            <ul class="info-list mt-2 space-y-2">
-                                ${defaultSolutions.map(sol => `<li>${sol}</li>`).join('')}
-                            </ul>
-                        </div>
-                    </div>`;
-            } else {
-                infoContent.innerHTML = `<div class="space-y-6">
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-800 tracking-tight">Suggested Yoti Solutions</h3>
-                            <p class="mt-2">No suggested solutions for ${regionName}.</p>
-                        </div>
-                    </div>`;
-            }
-
-            d3.selectAll('.country.selected, .state.selected').classed('selected', false);
-            const selector = `${type}[d='${path(d)}']`;
-            d3.select(selector).classed('selected', true);
-            
-            zoomToSelection(d, duration);
-
-            if (window.innerWidth < 1024) {
-                 document.getElementById('info-panel').scrollIntoView({ behavior: 'smooth' });
-            }
-        }
-
-        let usStates = [];
-
-        // --- DATA LOADING AND INITIALIZATION ---
-        Promise.all([
-            d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json"),
-            d3.json("https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json")
-        ]).then(([world, us]) => {
-            const countries = topojson.feature(world, world.objects.countries);
-            const states = topojson.feature(us, us.objects.states);
-
-            usStates = us.objects.states.geometries.map(s => s.properties.name);
-            // Draw countries and states
-            // Filter out country 'Georgia' to prevent conflict with US state 'Georgia'
-            g.selectAll(".country")
-                .data(countries.features.filter(d => d.properties.name !== 'Georgia'))
-                .enter().append("path")
-                .attr("class", d => `country ${regulationData[d.properties.name] ? 'has-data' : noSolution.includes(d.properties.name) ? 'no-data' : 'default-fill'}`)
-                .attr("d", path)
-                .on("click", (event, d) => clicked(d, ".country"));
-
-            g.selectAll(".state")
-                .data(states.features)
-                .enter().append("path")
-                .attr("class", d => `state ${regulationData[d.properties.name] ? 'has-data' : 'default-fill'}`)
-                .attr("d", path)
-                .on("click", (event, d) => clicked(d, ".state"));
-            
-            // Handle URL parameters for initial view
-            const urlParams = new URLSearchParams(window.location.search);
-            const selectParam = urlParams.get('select');
-            const zoomParam = urlParams.get('zoom');
-
-            if (selectParam) {
-                let selectedFeature = 
-                    states.features.find(f => f.properties.name === selectParam) || 
-                    countries.features.find(f => f.properties.name === selectParam);
-                
-                let featureType = states.features.some(f => f.properties.name === selectParam) ? '.state' : '.country';
-
-                if (selectedFeature) {
-                    // Call clicked with 0 duration for immediate effect on load
-                    clicked(selectedFeature, featureType, 0);
-                }
-            } else if (zoomParam) {
-                applyPresetZoom(zoomParam.toUpperCase(), 0);
-            }
-        });
-    </script>
-
 </body>
 </html>

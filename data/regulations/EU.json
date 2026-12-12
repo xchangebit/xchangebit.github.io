@@ -1,0 +1,367 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "EU",
+  "last_reviewed": null,
+  "notes": [
+    "EU instruments apply in addition to national law in member states. Recommendations, guidelines and proposals are not binding law."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "EU",
+      "id": "EU-DSA-ART28",
+      "name": "Digital Services Act (Regulation (EU) 2022/2065) Article 28 – protection of minors",
+      "reference": "Regulation (EU) 2022/2065, Art. 28",
+      "instrument_type": "regulation",
+      "sectors": [
+        "general_online_safety",
+        "social_media",
+        "adult_content"
+      ],
+      "register_refs": [
+        "I01"
+      ],
+      "summary_claim_ids": [],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [
+        {
+          "name": "European Commission",
+          "role": "enforcement_vlops",
+          "claim_ids": [
+            "EU-DSA-ART28.c1"
+          ]
+        },
+        {
+          "name": "National Digital Services Coordinators",
+          "role": "enforcement",
+          "claim_ids": [
+            "EU-DSA-ART28.c3"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "EU-DSA-ART28.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "EU-DSA-ART28.p1",
+          "remedy": "administrative_fine",
+          "actor": "regulator",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": 6,
+          "turnover_basis": "worldwide annual turnover",
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Legacy, unsourced; moved from Finland/Sweden entries to the EU record.",
+          "claim_ids": [
+            "EU-DSA-ART28.c2"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [
+        {
+          "id": "EU-DSA-ART28.a1",
+          "date": "2026-03-26",
+          "actor": "European Commission",
+          "target": "Pornhub, Stripchat, XNXX, XVideos",
+          "description": "Preliminary findings of DSA breach (not a final decision).",
+          "claim_ids": [
+            "EU-DSA-ART28.c1"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "EU-DSA-ART28.c1",
+          "text": "The Commission issued preliminary findings on 2026-03-26 that Pornhub, Stripchat, XNXX and XVideos breach the DSA.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S051"
+          ],
+          "locator": null,
+          "register_ref": "I01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "EU-DSA-ART28.c2",
+          "text": "Legacy page (Finland and Sweden entries) stated fines of up to 6% of global turnover under the DSA.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "EU-DSA-ART28.c3",
+          "text": "National Digital Services Coordinators have a role in enforcing the Digital Services Act.",
+          "origin": "independent_research",
+          "source_ids": [
+            "S077"
+          ],
+          "locator": "Articles 49 and 56",
+          "register_ref": "I01",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "EU",
+      "id": "EU-DSA-ART28-GUIDELINES",
+      "name": "Commission guidelines on Article 28 DSA",
+      "reference": "Commission guidelines (2025-07-14)",
+      "instrument_type": "guidance",
+      "sectors": [
+        "general_online_safety",
+        "social_media",
+        "adult_content"
+      ],
+      "register_refs": [
+        "I01"
+      ],
+      "summary_claim_ids": [
+        "EU-DSA-ART28-GUIDELINES.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "EU-DSA-ART28-GUIDELINES.c1"
+        ],
+        "note": "Guidance – not binding legislation."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": "2025-07-14",
+        "claim_ids": [
+          "EU-DSA-ART28-GUIDELINES.c1"
+        ],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "EU-DSA-ART28-GUIDELINES.c1",
+          "text": "Commission guidelines on Article 28 DSA adopted 2025-07-14 (non-binding guidance).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S076"
+          ],
+          "locator": "Issue #1 §4 row I01 (row cites S051 S052 S072 S073 collectively; specific source not identified)",
+          "register_ref": "I01",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No register source; obtain Official Journal/Commission publication."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "EU",
+      "id": "EU-REC-2026-1035",
+      "name": "Commission Recommendation (EU) 2026/1035",
+      "reference": "Recommendation (EU) 2026/1035",
+      "instrument_type": "recommendation",
+      "sectors": [
+        "general_online_safety",
+        "social_media"
+      ],
+      "register_refs": [
+        "I01"
+      ],
+      "summary_claim_ids": [
+        "EU-REC-2026-1035.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "EU-REC-2026-1035.c1"
+        ],
+        "note": "Recommendation – not binding."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "EU-REC-2026-1035.c1",
+          "text": "Commission Recommendation (EU) 2026/1035 on age assurance/protection of minors (non-binding).",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S076"
+          ],
+          "locator": "Issue #1 §4 row I01 (row cites S051 S052 S072 S073 collectively; specific source not identified)",
+          "register_ref": "I01",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    },
+    {
+      "jurisdiction_id": "EU",
+      "id": "EU-KIDS-ACT",
+      "name": "Proposed EU KIDS Act",
+      "reference": "COM(2026) 681 (candidate)",
+      "instrument_type": "proposal",
+      "sectors": [
+        "social_media"
+      ],
+      "register_refs": [
+        "I01"
+      ],
+      "summary_claim_ids": [
+        "EU-KIDS-ACT.c1",
+        "EU-KIDS-ACT.c2"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": {
+        "value": 13,
+        "claim_ids": [
+          "EU-KIDS-ACT.c2"
+        ]
+      },
+      "methods": {
+        "accepted": [],
+        "prohibited": [],
+        "claim_ids": []
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "proposed",
+        "enforcement": "not_commenced",
+        "claim_ids": [
+          "EU-KIDS-ACT.c1"
+        ],
+        "note": null
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "unknown",
+      "penalties": [],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [],
+      "claims": [
+        {
+          "id": "EU-KIDS-ACT.c1",
+          "text": "Commission proposed the KIDS Act on 2026-09-17.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S052",
+            "S072"
+          ],
+          "locator": null,
+          "register_ref": "I01",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "EU-KIDS-ACT.c2",
+          "text": "Proposal: limited accounts from age 13 and own accounts from age 15.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S072",
+            "S073"
+          ],
+          "locator": null,
+          "register_ref": "I01",
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

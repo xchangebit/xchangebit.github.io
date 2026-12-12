@@ -1,0 +1,6091 @@
+{
+  "$schema": "./schema/jurisdictions.schema.json",
+  "description": "Jurisdictions with stable IDs (ISO 3166-1 alpha-2, ISO 3166-2 for US subdivisions, EU namespace, X- prefix for non-ISO map features) and explicit topology mappings. not_assessed means no research has been recorded; it does NOT mean there is no law.",
+  "tracked_sectors": [
+    "adult_content",
+    "social_media",
+    "app_store"
+  ],
+  "jurisdictions": [
+    {
+      "id": "AE",
+      "name": "United Arab Emirates",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AE",
+      "topology": {
+        "object": "countries",
+        "id": "784"
+      },
+      "legacy_names": [
+        "United Arab Emirates"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AF",
+      "name": "Afghanistan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AF",
+      "topology": {
+        "object": "countries",
+        "id": "004"
+      },
+      "legacy_names": [
+        "Afghanistan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AL",
+      "name": "Albania",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AL",
+      "topology": {
+        "object": "countries",
+        "id": "008"
+      },
+      "legacy_names": [
+        "Albania"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AM",
+      "name": "Armenia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AM",
+      "topology": {
+        "object": "countries",
+        "id": "051"
+      },
+      "legacy_names": [
+        "Armenia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AO",
+      "name": "Angola",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AO",
+      "topology": {
+        "object": "countries",
+        "id": "024"
+      },
+      "legacy_names": [
+        "Angola"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AQ",
+      "name": "Antarctica",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AQ",
+      "topology": {
+        "object": "countries",
+        "id": "010"
+      },
+      "legacy_names": [
+        "Antarctica",
+        "Antartica"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AR",
+      "name": "Argentina",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AR",
+      "topology": {
+        "object": "countries",
+        "id": "032"
+      },
+      "legacy_names": [
+        "Argentina"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AT",
+      "name": "Austria",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AT",
+      "topology": {
+        "object": "countries",
+        "id": "040"
+      },
+      "legacy_names": [
+        "Austria"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AU",
+      "name": "Australia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AU",
+      "topology": {
+        "object": "countries",
+        "id": "036"
+      },
+      "legacy_names": [
+        "Australia"
+      ],
+      "regulation_file": "data/regulations/AU.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "not_assessed",
+          "general_online_safety": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AW",
+      "name": "Aruba",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "AW",
+      "topology": null,
+      "legacy_names": [
+        "Aruba"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AX",
+      "name": "Åland Islands",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "AX",
+      "topology": null,
+      "legacy_names": [
+        "Åland Islands",
+        "Aland Islands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "AZ",
+      "name": "Azerbaijan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "AZ",
+      "topology": {
+        "object": "countries",
+        "id": "031"
+      },
+      "legacy_names": [
+        "Azerbaijan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BA",
+      "name": "Bosnia and Herzegovina",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BA",
+      "topology": {
+        "object": "countries",
+        "id": "070"
+      },
+      "legacy_names": [
+        "Bosnia and Herz."
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BD",
+      "name": "Bangladesh",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BD",
+      "topology": {
+        "object": "countries",
+        "id": "050"
+      },
+      "legacy_names": [
+        "Bangladesh"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BE",
+      "topology": {
+        "object": "countries",
+        "id": "056"
+      },
+      "legacy_names": [
+        "Belgium"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BF",
+      "name": "Burkina Faso",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BF",
+      "topology": {
+        "object": "countries",
+        "id": "854"
+      },
+      "legacy_names": [
+        "Burkina Faso"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BG",
+      "topology": {
+        "object": "countries",
+        "id": "100"
+      },
+      "legacy_names": [
+        "Bulgaria"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BI",
+      "name": "Burundi",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BI",
+      "topology": {
+        "object": "countries",
+        "id": "108"
+      },
+      "legacy_names": [
+        "Burundi"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BJ",
+      "name": "Benin",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BJ",
+      "topology": {
+        "object": "countries",
+        "id": "204"
+      },
+      "legacy_names": [
+        "Benin"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BL",
+      "name": "Saint Barthélemy",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "BL",
+      "topology": null,
+      "legacy_names": [
+        "St. Barthélemy",
+        "St. Barthelemy"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BN",
+      "name": "Brunei",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BN",
+      "topology": {
+        "object": "countries",
+        "id": "096"
+      },
+      "legacy_names": [
+        "Brunei"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BO",
+      "name": "Bolivia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BO",
+      "topology": {
+        "object": "countries",
+        "id": "068"
+      },
+      "legacy_names": [
+        "Bolivia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BR",
+      "name": "Brazil",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BR",
+      "topology": {
+        "object": "countries",
+        "id": "076"
+      },
+      "legacy_names": [
+        "Brazil"
+      ],
+      "regulation_file": "data/regulations/BR.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "in_review",
+          "general_online_safety": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BS",
+      "name": "Bahamas",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BS",
+      "topology": {
+        "object": "countries",
+        "id": "044"
+      },
+      "legacy_names": [
+        "Bahamas"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BT",
+      "name": "Bhutan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BT",
+      "topology": {
+        "object": "countries",
+        "id": "064"
+      },
+      "legacy_names": [
+        "Bhutan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BW",
+      "name": "Botswana",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BW",
+      "topology": {
+        "object": "countries",
+        "id": "072"
+      },
+      "legacy_names": [
+        "Botswana"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BY",
+      "name": "Belarus",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BY",
+      "topology": {
+        "object": "countries",
+        "id": "112"
+      },
+      "legacy_names": [
+        "Belarus"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "BZ",
+      "name": "Belize",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "BZ",
+      "topology": {
+        "object": "countries",
+        "id": "084"
+      },
+      "legacy_names": [
+        "Belize"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CA",
+      "name": "Canada",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CA",
+      "topology": {
+        "object": "countries",
+        "id": "124"
+      },
+      "legacy_names": [
+        "Canada"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "CC",
+      "topology": null,
+      "legacy_names": [
+        "Cocos (Keeling) Islands",
+        "Cocos Islands",
+        "Keeling Islands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CD",
+      "name": "Democratic Republic of the Congo",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CD",
+      "topology": {
+        "object": "countries",
+        "id": "180"
+      },
+      "legacy_names": [
+        "Dem. Rep. Congo"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CF",
+      "name": "Central African Republic",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CF",
+      "topology": {
+        "object": "countries",
+        "id": "140"
+      },
+      "legacy_names": [
+        "Central African Rep."
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CG",
+      "name": "Congo",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CG",
+      "topology": {
+        "object": "countries",
+        "id": "178"
+      },
+      "legacy_names": [
+        "Congo"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CH",
+      "name": "Switzerland",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CH",
+      "topology": {
+        "object": "countries",
+        "id": "756"
+      },
+      "legacy_names": [
+        "Switzerland"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CI",
+      "name": "Côte d'Ivoire",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CI",
+      "topology": {
+        "object": "countries",
+        "id": "384"
+      },
+      "legacy_names": [
+        "Côte d'Ivoire"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CK",
+      "name": "Cook Islands",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "CK",
+      "topology": null,
+      "legacy_names": [
+        "Cook Islands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CL",
+      "name": "Chile",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CL",
+      "topology": {
+        "object": "countries",
+        "id": "152"
+      },
+      "legacy_names": [
+        "Chile"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CM",
+      "name": "Cameroon",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CM",
+      "topology": {
+        "object": "countries",
+        "id": "120"
+      },
+      "legacy_names": [
+        "Cameroon"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CN",
+      "name": "China",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CN",
+      "topology": {
+        "object": "countries",
+        "id": "156"
+      },
+      "legacy_names": [
+        "China"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CO",
+      "name": "Colombia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CO",
+      "topology": {
+        "object": "countries",
+        "id": "170"
+      },
+      "legacy_names": [
+        "Colombia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CR",
+      "name": "Costa Rica",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CR",
+      "topology": {
+        "object": "countries",
+        "id": "188"
+      },
+      "legacy_names": [
+        "Costa Rica"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CU",
+      "name": "Cuba",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CU",
+      "topology": {
+        "object": "countries",
+        "id": "192"
+      },
+      "legacy_names": [
+        "Cuba"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CW",
+      "name": "Curaçao",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "CW",
+      "topology": null,
+      "legacy_names": [
+        "Curaçao",
+        "Curacao"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CX",
+      "name": "Christmas Island",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "CX",
+      "topology": null,
+      "legacy_names": [
+        "Christmas Island"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CY",
+      "topology": {
+        "object": "countries",
+        "id": "196"
+      },
+      "legacy_names": [
+        "Cyprus"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "CZ",
+      "topology": {
+        "object": "countries",
+        "id": "203"
+      },
+      "legacy_names": [
+        "Czechia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "DE",
+      "topology": {
+        "object": "countries",
+        "id": "276"
+      },
+      "legacy_names": [
+        "Germany"
+      ],
+      "regulation_file": "data/regulations/DE.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "in_review",
+          "device_os": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "DJ",
+      "name": "Djibouti",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "DJ",
+      "topology": {
+        "object": "countries",
+        "id": "262"
+      },
+      "legacy_names": [
+        "Djibouti"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "DK",
+      "topology": {
+        "object": "countries",
+        "id": "208"
+      },
+      "legacy_names": [
+        "Denmark"
+      ],
+      "regulation_file": "data/regulations/DK.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "in_review",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "DO",
+      "name": "Dominican Republic",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "DO",
+      "topology": {
+        "object": "countries",
+        "id": "214"
+      },
+      "legacy_names": [
+        "Dominican Rep."
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "DZ",
+      "name": "Algeria",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "DZ",
+      "topology": {
+        "object": "countries",
+        "id": "012"
+      },
+      "legacy_names": [
+        "Algeria"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "EC",
+      "name": "Ecuador",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "EC",
+      "topology": {
+        "object": "countries",
+        "id": "218"
+      },
+      "legacy_names": [
+        "Ecuador"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "EE",
+      "topology": {
+        "object": "countries",
+        "id": "233"
+      },
+      "legacy_names": [
+        "Estonia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "EG",
+      "name": "Egypt",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "EG",
+      "topology": {
+        "object": "countries",
+        "id": "818"
+      },
+      "legacy_names": [
+        "Egypt"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "EH",
+      "name": "Western Sahara",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "EH",
+      "topology": {
+        "object": "countries",
+        "id": "732"
+      },
+      "legacy_names": [
+        "W. Sahara",
+        "Western Sahara"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ER",
+      "name": "Eritrea",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ER",
+      "topology": {
+        "object": "countries",
+        "id": "232"
+      },
+      "legacy_names": [
+        "Eritrea"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ES",
+      "topology": {
+        "object": "countries",
+        "id": "724"
+      },
+      "legacy_names": [
+        "Spain"
+      ],
+      "regulation_file": "data/regulations/ES.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ET",
+      "name": "Ethiopia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ET",
+      "topology": {
+        "object": "countries",
+        "id": "231"
+      },
+      "legacy_names": [
+        "Ethiopia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "EU",
+      "name": "European Union",
+      "type": "supranational",
+      "parent": null,
+      "iso_3166": null,
+      "topology": null,
+      "legacy_names": [],
+      "members": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "regulation_file": "data/regulations/EU.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "not_assessed",
+          "general_online_safety": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "FI",
+      "topology": {
+        "object": "countries",
+        "id": "246"
+      },
+      "legacy_names": [
+        "Finland"
+      ],
+      "regulation_file": "data/regulations/FI.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed",
+          "audiovisual": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "FJ",
+      "name": "Fiji",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "FJ",
+      "topology": {
+        "object": "countries",
+        "id": "242"
+      },
+      "legacy_names": [
+        "Fiji"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "FK",
+      "name": "Falkland Islands",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "FK",
+      "topology": {
+        "object": "countries",
+        "id": "238"
+      },
+      "legacy_names": [
+        "Falkland Is."
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "FR",
+      "topology": {
+        "object": "countries",
+        "id": "250"
+      },
+      "legacy_names": [
+        "France"
+      ],
+      "regulation_file": "data/regulations/FR.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GA",
+      "name": "Gabon",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GA",
+      "topology": {
+        "object": "countries",
+        "id": "266"
+      },
+      "legacy_names": [
+        "Gabon"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GB",
+      "name": "United Kingdom",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GB",
+      "topology": {
+        "object": "countries",
+        "id": "826"
+      },
+      "legacy_names": [
+        "United Kingdom"
+      ],
+      "regulation_file": "data/regulations/GB.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "not_assessed",
+          "general_online_safety": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GE",
+      "name": "Georgia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GE",
+      "topology": {
+        "object": "countries",
+        "id": "268"
+      },
+      "legacy_names": [
+        "Georgia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GF",
+      "name": "French Guiana",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "GF",
+      "topology": null,
+      "legacy_names": [
+        "French Guiana"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GH",
+      "name": "Ghana",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GH",
+      "topology": {
+        "object": "countries",
+        "id": "288"
+      },
+      "legacy_names": [
+        "Ghana"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GL",
+      "name": "Greenland",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GL",
+      "topology": {
+        "object": "countries",
+        "id": "304"
+      },
+      "legacy_names": [
+        "Greenland"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GM",
+      "name": "Gambia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GM",
+      "topology": {
+        "object": "countries",
+        "id": "270"
+      },
+      "legacy_names": [
+        "Gambia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GN",
+      "name": "Guinea",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GN",
+      "topology": {
+        "object": "countries",
+        "id": "324"
+      },
+      "legacy_names": [
+        "Guinea"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GP",
+      "name": "Guadeloupe",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "GP",
+      "topology": null,
+      "legacy_names": [
+        "Guadeloupe"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GQ",
+      "name": "Equatorial Guinea",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GQ",
+      "topology": {
+        "object": "countries",
+        "id": "226"
+      },
+      "legacy_names": [
+        "Eq. Guinea"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GR",
+      "name": "Greece",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GR",
+      "topology": {
+        "object": "countries",
+        "id": "300"
+      },
+      "legacy_names": [
+        "Greece"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GT",
+      "name": "Guatemala",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GT",
+      "topology": {
+        "object": "countries",
+        "id": "320"
+      },
+      "legacy_names": [
+        "Guatemala"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GW",
+      "name": "Guinea-Bissau",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GW",
+      "topology": {
+        "object": "countries",
+        "id": "624"
+      },
+      "legacy_names": [
+        "Guinea-Bissau"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "GY",
+      "name": "Guyana",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "GY",
+      "topology": {
+        "object": "countries",
+        "id": "328"
+      },
+      "legacy_names": [
+        "Guyana"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "HN",
+      "name": "Honduras",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "HN",
+      "topology": {
+        "object": "countries",
+        "id": "340"
+      },
+      "legacy_names": [
+        "Honduras"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "HR",
+      "topology": {
+        "object": "countries",
+        "id": "191"
+      },
+      "legacy_names": [
+        "Croatia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "HT",
+      "name": "Haiti",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "HT",
+      "topology": {
+        "object": "countries",
+        "id": "332"
+      },
+      "legacy_names": [
+        "Haiti"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "HU",
+      "topology": {
+        "object": "countries",
+        "id": "348"
+      },
+      "legacy_names": [
+        "Hungary"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ID",
+      "name": "Indonesia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ID",
+      "topology": {
+        "object": "countries",
+        "id": "360"
+      },
+      "legacy_names": [
+        "Indonesia"
+      ],
+      "regulation_file": "data/regulations/ID.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "in_review",
+          "app_store": "not_assessed",
+          "general_online_safety": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IE",
+      "topology": {
+        "object": "countries",
+        "id": "372"
+      },
+      "legacy_names": [
+        "Ireland"
+      ],
+      "regulation_file": "data/regulations/IE.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "in_review",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IL",
+      "name": "Israel",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IL",
+      "topology": {
+        "object": "countries",
+        "id": "376"
+      },
+      "legacy_names": [
+        "Israel"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IN",
+      "name": "India",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IN",
+      "topology": {
+        "object": "countries",
+        "id": "356"
+      },
+      "legacy_names": [
+        "India"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IO",
+      "name": "British Indian Ocean Territory",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "IO",
+      "topology": null,
+      "legacy_names": [
+        "British Indian Ocean Territory"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IQ",
+      "name": "Iraq",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IQ",
+      "topology": {
+        "object": "countries",
+        "id": "368"
+      },
+      "legacy_names": [
+        "Iraq"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IR",
+      "name": "Iran",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IR",
+      "topology": {
+        "object": "countries",
+        "id": "364"
+      },
+      "legacy_names": [
+        "Iran"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IS",
+      "name": "Iceland",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IS",
+      "topology": {
+        "object": "countries",
+        "id": "352"
+      },
+      "legacy_names": [
+        "Iceland"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "IT",
+      "topology": {
+        "object": "countries",
+        "id": "380"
+      },
+      "legacy_names": [
+        "Italy"
+      ],
+      "regulation_file": "data/regulations/IT.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "JM",
+      "name": "Jamaica",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "JM",
+      "topology": {
+        "object": "countries",
+        "id": "388"
+      },
+      "legacy_names": [
+        "Jamaica"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "JO",
+      "name": "Jordan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "JO",
+      "topology": {
+        "object": "countries",
+        "id": "400"
+      },
+      "legacy_names": [
+        "Jordan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "JP",
+      "name": "Japan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "JP",
+      "topology": {
+        "object": "countries",
+        "id": "392"
+      },
+      "legacy_names": [
+        "Japan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KE",
+      "name": "Kenya",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KE",
+      "topology": {
+        "object": "countries",
+        "id": "404"
+      },
+      "legacy_names": [
+        "Kenya"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KG",
+      "name": "Kyrgyzstan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KG",
+      "topology": {
+        "object": "countries",
+        "id": "417"
+      },
+      "legacy_names": [
+        "Kyrgyzstan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KH",
+      "name": "Cambodia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KH",
+      "topology": {
+        "object": "countries",
+        "id": "116"
+      },
+      "legacy_names": [
+        "Cambodia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KP",
+      "name": "North Korea",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KP",
+      "topology": {
+        "object": "countries",
+        "id": "408"
+      },
+      "legacy_names": [
+        "North Korea"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KR",
+      "name": "South Korea",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KR",
+      "topology": {
+        "object": "countries",
+        "id": "410"
+      },
+      "legacy_names": [
+        "South Korea"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KW",
+      "name": "Kuwait",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KW",
+      "topology": {
+        "object": "countries",
+        "id": "414"
+      },
+      "legacy_names": [
+        "Kuwait"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "KZ",
+      "name": "Kazakhstan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "KZ",
+      "topology": {
+        "object": "countries",
+        "id": "398"
+      },
+      "legacy_names": [
+        "Kazakhstan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LA",
+      "name": "Laos",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LA",
+      "topology": {
+        "object": "countries",
+        "id": "418"
+      },
+      "legacy_names": [
+        "Laos"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LB",
+      "name": "Lebanon",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LB",
+      "topology": {
+        "object": "countries",
+        "id": "422"
+      },
+      "legacy_names": [
+        "Lebanon"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LK",
+      "name": "Sri Lanka",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LK",
+      "topology": {
+        "object": "countries",
+        "id": "144"
+      },
+      "legacy_names": [
+        "Sri Lanka"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LR",
+      "name": "Liberia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LR",
+      "topology": {
+        "object": "countries",
+        "id": "430"
+      },
+      "legacy_names": [
+        "Liberia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LS",
+      "name": "Lesotho",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LS",
+      "topology": {
+        "object": "countries",
+        "id": "426"
+      },
+      "legacy_names": [
+        "Lesotho"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LT",
+      "topology": {
+        "object": "countries",
+        "id": "440"
+      },
+      "legacy_names": [
+        "Lithuania"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LU",
+      "topology": {
+        "object": "countries",
+        "id": "442"
+      },
+      "legacy_names": [
+        "Luxembourg"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LV",
+      "topology": {
+        "object": "countries",
+        "id": "428"
+      },
+      "legacy_names": [
+        "Latvia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "LY",
+      "name": "Libya",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "LY",
+      "topology": {
+        "object": "countries",
+        "id": "434"
+      },
+      "legacy_names": [
+        "Libya"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MA",
+      "name": "Morocco",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MA",
+      "topology": {
+        "object": "countries",
+        "id": "504"
+      },
+      "legacy_names": [
+        "Morocco"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MD",
+      "name": "Moldova",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MD",
+      "topology": {
+        "object": "countries",
+        "id": "498"
+      },
+      "legacy_names": [
+        "Moldova"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ME",
+      "name": "Montenegro",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ME",
+      "topology": {
+        "object": "countries",
+        "id": "499"
+      },
+      "legacy_names": [
+        "Montenegro"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MF",
+      "name": "Saint Martin",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "MF",
+      "topology": null,
+      "legacy_names": [
+        "St. Martin"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MG",
+      "name": "Madagascar",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MG",
+      "topology": {
+        "object": "countries",
+        "id": "450"
+      },
+      "legacy_names": [
+        "Madagascar"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MK",
+      "name": "North Macedonia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MK",
+      "topology": {
+        "object": "countries",
+        "id": "807"
+      },
+      "legacy_names": [
+        "Macedonia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ML",
+      "name": "Mali",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ML",
+      "topology": {
+        "object": "countries",
+        "id": "466"
+      },
+      "legacy_names": [
+        "Mali"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MM",
+      "name": "Myanmar",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MM",
+      "topology": {
+        "object": "countries",
+        "id": "104"
+      },
+      "legacy_names": [
+        "Myanmar"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MN",
+      "name": "Mongolia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MN",
+      "topology": {
+        "object": "countries",
+        "id": "496"
+      },
+      "legacy_names": [
+        "Mongolia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MR",
+      "name": "Mauritania",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MR",
+      "topology": {
+        "object": "countries",
+        "id": "478"
+      },
+      "legacy_names": [
+        "Mauritania"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MT",
+      "topology": null,
+      "legacy_names": [
+        "Malta"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MW",
+      "name": "Malawi",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MW",
+      "topology": {
+        "object": "countries",
+        "id": "454"
+      },
+      "legacy_names": [
+        "Malawi"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MX",
+      "name": "Mexico",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MX",
+      "topology": {
+        "object": "countries",
+        "id": "484"
+      },
+      "legacy_names": [
+        "Mexico"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MY",
+      "name": "Malaysia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MY",
+      "topology": {
+        "object": "countries",
+        "id": "458"
+      },
+      "legacy_names": [
+        "Malaysia"
+      ],
+      "regulation_file": "data/regulations/MY.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "in_review",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "MZ",
+      "name": "Mozambique",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "MZ",
+      "topology": {
+        "object": "countries",
+        "id": "508"
+      },
+      "legacy_names": [
+        "Mozambique"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NA",
+      "name": "Namibia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NA",
+      "topology": {
+        "object": "countries",
+        "id": "516"
+      },
+      "legacy_names": [
+        "Namibia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NC",
+      "name": "New Caledonia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NC",
+      "topology": {
+        "object": "countries",
+        "id": "540"
+      },
+      "legacy_names": [
+        "New Caledonia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NE",
+      "name": "Niger",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NE",
+      "topology": {
+        "object": "countries",
+        "id": "562"
+      },
+      "legacy_names": [
+        "Niger"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NG",
+      "name": "Nigeria",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NG",
+      "topology": {
+        "object": "countries",
+        "id": "566"
+      },
+      "legacy_names": [
+        "Nigeria"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NI",
+      "name": "Nicaragua",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NI",
+      "topology": {
+        "object": "countries",
+        "id": "558"
+      },
+      "legacy_names": [
+        "Nicaragua"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NL",
+      "topology": {
+        "object": "countries",
+        "id": "528"
+      },
+      "legacy_names": [
+        "Netherlands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NO",
+      "name": "Norway",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NO",
+      "topology": {
+        "object": "countries",
+        "id": "578"
+      },
+      "legacy_names": [
+        "Norway"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NP",
+      "name": "Nepal",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NP",
+      "topology": {
+        "object": "countries",
+        "id": "524"
+      },
+      "legacy_names": [
+        "Nepal"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "NZ",
+      "name": "New Zealand",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "NZ",
+      "topology": {
+        "object": "countries",
+        "id": "554"
+      },
+      "legacy_names": [
+        "New Zealand"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "OM",
+      "name": "Oman",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "OM",
+      "topology": {
+        "object": "countries",
+        "id": "512"
+      },
+      "legacy_names": [
+        "Oman"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PA",
+      "name": "Panama",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PA",
+      "topology": {
+        "object": "countries",
+        "id": "591"
+      },
+      "legacy_names": [
+        "Panama"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PE",
+      "name": "Peru",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PE",
+      "topology": {
+        "object": "countries",
+        "id": "604"
+      },
+      "legacy_names": [
+        "Peru"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PF",
+      "name": "French Polynesia",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "PF",
+      "topology": null,
+      "legacy_names": [
+        "French Polynesia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PG",
+      "name": "Papua New Guinea",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PG",
+      "topology": {
+        "object": "countries",
+        "id": "598"
+      },
+      "legacy_names": [
+        "Papua New Guinea"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PH",
+      "name": "Philippines",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PH",
+      "topology": {
+        "object": "countries",
+        "id": "608"
+      },
+      "legacy_names": [
+        "Philippines"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PK",
+      "name": "Pakistan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PK",
+      "topology": {
+        "object": "countries",
+        "id": "586"
+      },
+      "legacy_names": [
+        "Pakistan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PL",
+      "topology": {
+        "object": "countries",
+        "id": "616"
+      },
+      "legacy_names": [
+        "Poland"
+      ],
+      "regulation_file": "data/regulations/PL.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PM",
+      "name": "Saint Pierre and Miquelon",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "PM",
+      "topology": null,
+      "legacy_names": [
+        "St. Pierre & Miquelon"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PR",
+      "name": "Puerto Rico",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PR",
+      "topology": {
+        "object": "countries",
+        "id": "630"
+      },
+      "legacy_names": [
+        "Puerto Rico"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PS",
+      "name": "Palestine",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PS",
+      "topology": {
+        "object": "countries",
+        "id": "275"
+      },
+      "legacy_names": [
+        "Palestine"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PT",
+      "topology": {
+        "object": "countries",
+        "id": "620"
+      },
+      "legacy_names": [
+        "Portugal"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "PY",
+      "name": "Paraguay",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "PY",
+      "topology": {
+        "object": "countries",
+        "id": "600"
+      },
+      "legacy_names": [
+        "Paraguay"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "QA",
+      "name": "Qatar",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "QA",
+      "topology": {
+        "object": "countries",
+        "id": "634"
+      },
+      "legacy_names": [
+        "Qatar"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "RE",
+      "name": "Réunion",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "RE",
+      "topology": null,
+      "legacy_names": [
+        "Réunion",
+        "Reunion"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "RO",
+      "topology": {
+        "object": "countries",
+        "id": "642"
+      },
+      "legacy_names": [
+        "Romania"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "RS",
+      "name": "Serbia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "RS",
+      "topology": {
+        "object": "countries",
+        "id": "688"
+      },
+      "legacy_names": [
+        "Serbia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "RU",
+      "name": "Russia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "RU",
+      "topology": {
+        "object": "countries",
+        "id": "643"
+      },
+      "legacy_names": [
+        "Russia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "RW",
+      "name": "Rwanda",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "RW",
+      "topology": {
+        "object": "countries",
+        "id": "646"
+      },
+      "legacy_names": [
+        "Rwanda"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SA",
+      "name": "Saudi Arabia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SA",
+      "topology": {
+        "object": "countries",
+        "id": "682"
+      },
+      "legacy_names": [
+        "Saudi Arabia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SB",
+      "name": "Solomon Islands",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SB",
+      "topology": {
+        "object": "countries",
+        "id": "090"
+      },
+      "legacy_names": [
+        "Solomon Is."
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SD",
+      "name": "Sudan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SD",
+      "topology": {
+        "object": "countries",
+        "id": "729"
+      },
+      "legacy_names": [
+        "Sudan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SE",
+      "topology": {
+        "object": "countries",
+        "id": "752"
+      },
+      "legacy_names": [
+        "Sweden"
+      ],
+      "regulation_file": "data/regulations/SE.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed",
+          "data_protection": "in_review",
+          "general_online_safety": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SH",
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "SH",
+      "topology": null,
+      "legacy_names": [
+        "St. Helena",
+        "Ascension Island",
+        "Tristan da Cunha"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SI",
+      "topology": {
+        "object": "countries",
+        "id": "705"
+      },
+      "legacy_names": [
+        "Slovenia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SJ",
+      "name": "Svalbard and Jan Mayen",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "SJ",
+      "topology": null,
+      "legacy_names": [
+        "Svalbard & Jan Mayen"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SK",
+      "topology": {
+        "object": "countries",
+        "id": "703"
+      },
+      "legacy_names": [
+        "Slovakia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SL",
+      "name": "Sierra Leone",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SL",
+      "topology": {
+        "object": "countries",
+        "id": "694"
+      },
+      "legacy_names": [
+        "Sierra Leone"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SN",
+      "name": "Senegal",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SN",
+      "topology": {
+        "object": "countries",
+        "id": "686"
+      },
+      "legacy_names": [
+        "Senegal"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SO",
+      "name": "Somalia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SO",
+      "topology": {
+        "object": "countries",
+        "id": "706"
+      },
+      "legacy_names": [
+        "Somalia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SR",
+      "name": "Suriname",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SR",
+      "topology": {
+        "object": "countries",
+        "id": "740"
+      },
+      "legacy_names": [
+        "Suriname"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SS",
+      "name": "South Sudan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SS",
+      "topology": {
+        "object": "countries",
+        "id": "728"
+      },
+      "legacy_names": [
+        "S. Sudan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SV",
+      "name": "El Salvador",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SV",
+      "topology": {
+        "object": "countries",
+        "id": "222"
+      },
+      "legacy_names": [
+        "El Salvador"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SX",
+      "name": "Sint Maarten",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "SX",
+      "topology": null,
+      "legacy_names": [
+        "Sint Maarten"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SY",
+      "name": "Syria",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SY",
+      "topology": {
+        "object": "countries",
+        "id": "760"
+      },
+      "legacy_names": [
+        "Syria"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "SZ",
+      "name": "Eswatini",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "SZ",
+      "topology": {
+        "object": "countries",
+        "id": "748"
+      },
+      "legacy_names": [
+        "eSwatini"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TD",
+      "name": "Chad",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TD",
+      "topology": {
+        "object": "countries",
+        "id": "148"
+      },
+      "legacy_names": [
+        "Chad"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TF",
+      "name": "French Southern and Antarctic Lands",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TF",
+      "topology": {
+        "object": "countries",
+        "id": "260"
+      },
+      "legacy_names": [
+        "Fr. S. Antarctic Lands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TG",
+      "name": "Togo",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TG",
+      "topology": {
+        "object": "countries",
+        "id": "768"
+      },
+      "legacy_names": [
+        "Togo"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TH",
+      "name": "Thailand",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TH",
+      "topology": {
+        "object": "countries",
+        "id": "764"
+      },
+      "legacy_names": [
+        "Thailand"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TJ",
+      "name": "Tajikistan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TJ",
+      "topology": {
+        "object": "countries",
+        "id": "762"
+      },
+      "legacy_names": [
+        "Tajikistan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TK",
+      "name": "Tokelau",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "TK",
+      "topology": null,
+      "legacy_names": [
+        "Tokelau"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TL",
+      "name": "Timor-Leste",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TL",
+      "topology": {
+        "object": "countries",
+        "id": "626"
+      },
+      "legacy_names": [
+        "Timor-Leste"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TM",
+      "name": "Turkmenistan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TM",
+      "topology": {
+        "object": "countries",
+        "id": "795"
+      },
+      "legacy_names": [
+        "Turkmenistan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TN",
+      "name": "Tunisia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TN",
+      "topology": {
+        "object": "countries",
+        "id": "788"
+      },
+      "legacy_names": [
+        "Tunisia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TR",
+      "name": "Türkiye",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TR",
+      "topology": {
+        "object": "countries",
+        "id": "792"
+      },
+      "legacy_names": [
+        "Turkey"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TT",
+      "name": "Trinidad and Tobago",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TT",
+      "topology": {
+        "object": "countries",
+        "id": "780"
+      },
+      "legacy_names": [
+        "Trinidad and Tobago"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TW",
+      "name": "Taiwan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TW",
+      "topology": {
+        "object": "countries",
+        "id": "158"
+      },
+      "legacy_names": [
+        "Taiwan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "TZ",
+      "name": "Tanzania",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "TZ",
+      "topology": {
+        "object": "countries",
+        "id": "834"
+      },
+      "legacy_names": [
+        "Tanzania"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "UA",
+      "name": "Ukraine",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "UA",
+      "topology": {
+        "object": "countries",
+        "id": "804"
+      },
+      "legacy_names": [
+        "Ukraine"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "UG",
+      "name": "Uganda",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "UG",
+      "topology": {
+        "object": "countries",
+        "id": "800"
+      },
+      "legacy_names": [
+        "Uganda"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US",
+      "name": "United States",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "US",
+      "topology": {
+        "object": "countries",
+        "id": "840"
+      },
+      "legacy_names": [
+        "United States of America",
+        "United States"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-AK",
+      "name": "Alaska",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-AK",
+      "topology": {
+        "object": "states",
+        "id": "02"
+      },
+      "legacy_names": [
+        "Alaska"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-AL",
+      "name": "Alabama",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-AL",
+      "topology": {
+        "object": "states",
+        "id": "01"
+      },
+      "legacy_names": [
+        "Alabama"
+      ],
+      "regulation_file": "data/regulations/US-AL.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-AR",
+      "name": "Arkansas",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-AR",
+      "topology": {
+        "object": "states",
+        "id": "05"
+      },
+      "legacy_names": [
+        "Arkansas"
+      ],
+      "regulation_file": "data/regulations/US-AR.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-AS",
+      "name": "American Samoa",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-AS",
+      "topology": {
+        "object": "states",
+        "id": "60"
+      },
+      "legacy_names": [
+        "American Samoa"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-AZ",
+      "name": "Arizona",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-AZ",
+      "topology": {
+        "object": "states",
+        "id": "04"
+      },
+      "legacy_names": [
+        "Arizona"
+      ],
+      "regulation_file": "data/regulations/US-AZ.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-CA",
+      "name": "California",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-CA",
+      "topology": {
+        "object": "states",
+        "id": "06"
+      },
+      "legacy_names": [
+        "California"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-CO",
+      "name": "Colorado",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-CO",
+      "topology": {
+        "object": "states",
+        "id": "08"
+      },
+      "legacy_names": [
+        "Colorado"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-CT",
+      "name": "Connecticut",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-CT",
+      "topology": {
+        "object": "states",
+        "id": "09"
+      },
+      "legacy_names": [
+        "Connecticut"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-DC",
+      "name": "District of Columbia",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-DC",
+      "topology": {
+        "object": "states",
+        "id": "11"
+      },
+      "legacy_names": [
+        "District of Columbia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-DE",
+      "name": "Delaware",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-DE",
+      "topology": {
+        "object": "states",
+        "id": "10"
+      },
+      "legacy_names": [
+        "Delaware"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-FL",
+      "name": "Florida",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-FL",
+      "topology": {
+        "object": "states",
+        "id": "12"
+      },
+      "legacy_names": [
+        "Florida"
+      ],
+      "regulation_file": "data/regulations/US-FL.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-GA",
+      "name": "Georgia",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-GA",
+      "topology": {
+        "object": "states",
+        "id": "13"
+      },
+      "legacy_names": [
+        "Georgia"
+      ],
+      "regulation_file": "data/regulations/US-GA.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-GU",
+      "name": "Guam",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-GU",
+      "topology": {
+        "object": "states",
+        "id": "66"
+      },
+      "legacy_names": [
+        "Guam"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-HI",
+      "name": "Hawaii",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-HI",
+      "topology": {
+        "object": "states",
+        "id": "15"
+      },
+      "legacy_names": [
+        "Hawaii"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-IA",
+      "name": "Iowa",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-IA",
+      "topology": {
+        "object": "states",
+        "id": "19"
+      },
+      "legacy_names": [
+        "Iowa"
+      ],
+      "regulation_file": "data/regulations/US-IA.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-ID",
+      "name": "Idaho",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-ID",
+      "topology": {
+        "object": "states",
+        "id": "16"
+      },
+      "legacy_names": [
+        "Idaho"
+      ],
+      "regulation_file": "data/regulations/US-ID.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-IL",
+      "name": "Illinois",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-IL",
+      "topology": {
+        "object": "states",
+        "id": "17"
+      },
+      "legacy_names": [
+        "Illinois"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-IN",
+      "name": "Indiana",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-IN",
+      "topology": {
+        "object": "states",
+        "id": "18"
+      },
+      "legacy_names": [
+        "Indiana"
+      ],
+      "regulation_file": "data/regulations/US-IN.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-KS",
+      "name": "Kansas",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-KS",
+      "topology": {
+        "object": "states",
+        "id": "20"
+      },
+      "legacy_names": [
+        "Kansas"
+      ],
+      "regulation_file": "data/regulations/US-KS.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-KY",
+      "name": "Kentucky",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-KY",
+      "topology": {
+        "object": "states",
+        "id": "21"
+      },
+      "legacy_names": [
+        "Kentucky"
+      ],
+      "regulation_file": "data/regulations/US-KY.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-LA",
+      "name": "Louisiana",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-LA",
+      "topology": {
+        "object": "states",
+        "id": "22"
+      },
+      "legacy_names": [
+        "Louisiana"
+      ],
+      "regulation_file": "data/regulations/US-LA.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MA",
+      "name": "Massachusetts",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MA",
+      "topology": {
+        "object": "states",
+        "id": "25"
+      },
+      "legacy_names": [
+        "Massachusetts"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MD",
+      "name": "Maryland",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MD",
+      "topology": {
+        "object": "states",
+        "id": "24"
+      },
+      "legacy_names": [
+        "Maryland"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-ME",
+      "name": "Maine",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-ME",
+      "topology": {
+        "object": "states",
+        "id": "23"
+      },
+      "legacy_names": [
+        "Maine"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MI",
+      "name": "Michigan",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MI",
+      "topology": {
+        "object": "states",
+        "id": "26"
+      },
+      "legacy_names": [
+        "Michigan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MN",
+      "name": "Minnesota",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MN",
+      "topology": {
+        "object": "states",
+        "id": "27"
+      },
+      "legacy_names": [
+        "Minnesota"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MO",
+      "name": "Missouri",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MO",
+      "topology": {
+        "object": "states",
+        "id": "29"
+      },
+      "legacy_names": [
+        "Missouri"
+      ],
+      "regulation_file": "data/regulations/US-MO.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MP",
+      "name": "Commonwealth of the Northern Mariana Islands",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MP",
+      "topology": {
+        "object": "states",
+        "id": "69"
+      },
+      "legacy_names": [
+        "Commonwealth of the Northern Mariana Islands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MS",
+      "name": "Mississippi",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MS",
+      "topology": {
+        "object": "states",
+        "id": "28"
+      },
+      "legacy_names": [
+        "Mississippi"
+      ],
+      "regulation_file": "data/regulations/US-MS.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-MT",
+      "name": "Montana",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-MT",
+      "topology": {
+        "object": "states",
+        "id": "30"
+      },
+      "legacy_names": [
+        "Montana"
+      ],
+      "regulation_file": "data/regulations/US-MT.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NC",
+      "name": "North Carolina",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NC",
+      "topology": {
+        "object": "states",
+        "id": "37"
+      },
+      "legacy_names": [
+        "North Carolina"
+      ],
+      "regulation_file": "data/regulations/US-NC.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-ND",
+      "name": "North Dakota",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-ND",
+      "topology": {
+        "object": "states",
+        "id": "38"
+      },
+      "legacy_names": [
+        "North Dakota"
+      ],
+      "regulation_file": "data/regulations/US-ND.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NE",
+      "name": "Nebraska",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NE",
+      "topology": {
+        "object": "states",
+        "id": "31"
+      },
+      "legacy_names": [
+        "Nebraska"
+      ],
+      "regulation_file": "data/regulations/US-NE.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NH",
+      "name": "New Hampshire",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NH",
+      "topology": {
+        "object": "states",
+        "id": "33"
+      },
+      "legacy_names": [
+        "New Hampshire"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NJ",
+      "name": "New Jersey",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NJ",
+      "topology": {
+        "object": "states",
+        "id": "34"
+      },
+      "legacy_names": [
+        "New Jersey"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NM",
+      "name": "New Mexico",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NM",
+      "topology": {
+        "object": "states",
+        "id": "35"
+      },
+      "legacy_names": [
+        "New Mexico"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NV",
+      "name": "Nevada",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NV",
+      "topology": {
+        "object": "states",
+        "id": "32"
+      },
+      "legacy_names": [
+        "Nevada"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-NY",
+      "name": "New York",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-NY",
+      "topology": {
+        "object": "states",
+        "id": "36"
+      },
+      "legacy_names": [
+        "New York"
+      ],
+      "regulation_file": "data/regulations/US-NY.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "in_review",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-OH",
+      "name": "Ohio",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-OH",
+      "topology": {
+        "object": "states",
+        "id": "39"
+      },
+      "legacy_names": [
+        "Ohio"
+      ],
+      "regulation_file": "data/regulations/US-OH.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-OK",
+      "name": "Oklahoma",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-OK",
+      "topology": {
+        "object": "states",
+        "id": "40"
+      },
+      "legacy_names": [
+        "Oklahoma"
+      ],
+      "regulation_file": "data/regulations/US-OK.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-OR",
+      "name": "Oregon",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-OR",
+      "topology": {
+        "object": "states",
+        "id": "41"
+      },
+      "legacy_names": [
+        "Oregon"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-PA",
+      "name": "Pennsylvania",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-PA",
+      "topology": {
+        "object": "states",
+        "id": "42"
+      },
+      "legacy_names": [
+        "Pennsylvania"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-PR",
+      "name": "Puerto Rico",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-PR",
+      "topology": {
+        "object": "states",
+        "id": "72"
+      },
+      "legacy_names": [
+        "Puerto Rico"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-RI",
+      "name": "Rhode Island",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-RI",
+      "topology": {
+        "object": "states",
+        "id": "44"
+      },
+      "legacy_names": [
+        "Rhode Island"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-SC",
+      "name": "South Carolina",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-SC",
+      "topology": {
+        "object": "states",
+        "id": "45"
+      },
+      "legacy_names": [
+        "South Carolina"
+      ],
+      "regulation_file": "data/regulations/US-SC.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-SD",
+      "name": "South Dakota",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-SD",
+      "topology": {
+        "object": "states",
+        "id": "46"
+      },
+      "legacy_names": [
+        "South Dakota"
+      ],
+      "regulation_file": "data/regulations/US-SD.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-TN",
+      "name": "Tennessee",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-TN",
+      "topology": {
+        "object": "states",
+        "id": "47"
+      },
+      "legacy_names": [
+        "Tennessee"
+      ],
+      "regulation_file": "data/regulations/US-TN.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-TX",
+      "name": "Texas",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-TX",
+      "topology": {
+        "object": "states",
+        "id": "48"
+      },
+      "legacy_names": [
+        "Texas"
+      ],
+      "regulation_file": "data/regulations/US-TX.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "in_review"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-UT",
+      "name": "Utah",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-UT",
+      "topology": {
+        "object": "states",
+        "id": "49"
+      },
+      "legacy_names": [
+        "Utah"
+      ],
+      "regulation_file": "data/regulations/US-UT.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-VA",
+      "name": "Virginia",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-VA",
+      "topology": {
+        "object": "states",
+        "id": "51"
+      },
+      "legacy_names": [
+        "Virginia"
+      ],
+      "regulation_file": "data/regulations/US-VA.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-VI",
+      "name": "United States Virgin Islands",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-VI",
+      "topology": {
+        "object": "states",
+        "id": "78"
+      },
+      "legacy_names": [
+        "United States Virgin Islands"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-VT",
+      "name": "Vermont",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-VT",
+      "topology": {
+        "object": "states",
+        "id": "50"
+      },
+      "legacy_names": [
+        "Vermont"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-WA",
+      "name": "Washington",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-WA",
+      "topology": {
+        "object": "states",
+        "id": "53"
+      },
+      "legacy_names": [
+        "Washington"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-WI",
+      "name": "Wisconsin",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-WI",
+      "topology": {
+        "object": "states",
+        "id": "55"
+      },
+      "legacy_names": [
+        "Wisconsin"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-WV",
+      "name": "West Virginia",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-WV",
+      "topology": {
+        "object": "states",
+        "id": "54"
+      },
+      "legacy_names": [
+        "West Virginia"
+      ],
+      "regulation_file": "data/regulations/US-WV.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "US-WY",
+      "name": "Wyoming",
+      "type": "subdivision",
+      "parent": "US",
+      "iso_3166": "US-WY",
+      "topology": {
+        "object": "states",
+        "id": "56"
+      },
+      "legacy_names": [
+        "Wyoming"
+      ],
+      "regulation_file": "data/regulations/US-WY.json",
+      "assessment": {
+        "status": "in_review",
+        "sectors": {
+          "adult_content": "in_review",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "UY",
+      "name": "Uruguay",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "UY",
+      "topology": {
+        "object": "countries",
+        "id": "858"
+      },
+      "legacy_names": [
+        "Uruguay"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "UZ",
+      "name": "Uzbekistan",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "UZ",
+      "topology": {
+        "object": "countries",
+        "id": "860"
+      },
+      "legacy_names": [
+        "Uzbekistan"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "VE",
+      "name": "Venezuela",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "VE",
+      "topology": {
+        "object": "countries",
+        "id": "862"
+      },
+      "legacy_names": [
+        "Venezuela"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "VN",
+      "name": "Vietnam",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "VN",
+      "topology": {
+        "object": "countries",
+        "id": "704"
+      },
+      "legacy_names": [
+        "Vietnam"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "VU",
+      "name": "Vanuatu",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "VU",
+      "topology": {
+        "object": "countries",
+        "id": "548"
+      },
+      "legacy_names": [
+        "Vanuatu"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "WF",
+      "name": "Wallis and Futuna",
+      "type": "territory",
+      "parent": null,
+      "iso_3166": "WF",
+      "topology": null,
+      "legacy_names": [
+        "Wallis & Futuna"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "X-NORTHERN-CYPRUS",
+      "name": "N. Cyprus",
+      "type": "disputed_territory",
+      "parent": null,
+      "iso_3166": null,
+      "topology": {
+        "object": "countries",
+        "name": "N. Cyprus"
+      },
+      "legacy_names": [
+        "N. Cyprus"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "X-SOMALILAND",
+      "name": "Somaliland",
+      "type": "disputed_territory",
+      "parent": null,
+      "iso_3166": null,
+      "topology": {
+        "object": "countries",
+        "name": "Somaliland"
+      },
+      "legacy_names": [
+        "Somaliland"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "XK",
+      "name": "Kosovo",
+      "type": "disputed_territory",
+      "parent": null,
+      "iso_3166": null,
+      "topology": {
+        "object": "countries",
+        "name": "Kosovo"
+      },
+      "legacy_names": [
+        "Kosovo"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "YE",
+      "name": "Yemen",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "YE",
+      "topology": {
+        "object": "countries",
+        "id": "887"
+      },
+      "legacy_names": [
+        "Yemen"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ZA",
+      "name": "South Africa",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ZA",
+      "topology": {
+        "object": "countries",
+        "id": "710"
+      },
+      "legacy_names": [
+        "South Africa"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ZM",
+      "name": "Zambia",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ZM",
+      "topology": {
+        "object": "countries",
+        "id": "894"
+      },
+      "legacy_names": [
+        "Zambia"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    },
+    {
+      "id": "ZW",
+      "name": "Zimbabwe",
+      "type": "country",
+      "parent": null,
+      "iso_3166": "ZW",
+      "topology": {
+        "object": "countries",
+        "id": "716"
+      },
+      "legacy_names": [
+        "Zimbabwe"
+      ],
+      "regulation_file": null,
+      "assessment": {
+        "status": "not_assessed",
+        "sectors": {
+          "adult_content": "not_assessed",
+          "social_media": "not_assessed",
+          "app_store": "not_assessed"
+        },
+        "last_reviewed": null
+      }
+    }
+  ]
+}

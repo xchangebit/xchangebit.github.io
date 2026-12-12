@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "source-register.schema.json",
+  "title": "Source register",
+  "type": "object",
+  "required": ["sources"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "description": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "url", "label", "source_type", "authority", "related_register_ids", "provenance", "independently_verified", "link_check", "last_substantive_reviewed", "notes"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^S\\d{3}$" },
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "label": { "type": "string", "minLength": 1 },
+          "source_type": { "type": "string", "minLength": 1 },
+          "authority": { "enum": ["primary", "primary_mirror", "official_secondary", "official_non_final", "secondary", "commercial", "internal_research_note"] },
+          "related_register_ids": { "type": "array", "items": { "type": "string" } },
+          "provenance": { "type": "string", "minLength": 1 },
+          "independently_verified": { "type": "boolean" },
+          "link_check": {
+            "type": "object", "additionalProperties": false, "required": ["last_checked", "result", "http_status", "final_url"],
+            "properties": {
+              "last_checked": { "type": ["string", "null"], "format": "date-time" },
+              "result": { "enum": [null, "ok", "redirected", "retryable_failure", "manual_review", "needs_replacement", "soft_404", "network_error"] },
+              "http_status": { "type": ["integer", "null"] },
+              "final_url": { "type": ["string", "null"] }
+            }
+          },
+          "last_substantive_reviewed": { "type": ["string", "null"], "format": "date" },
+          "replaced_by": { "type": ["string", "null"], "pattern": "^S\\d{3}$", "description": "Authoritative replacement source documented after a persistent link failure." },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

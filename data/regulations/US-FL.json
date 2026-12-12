@@ -1,0 +1,165 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-FL",
+  "last_reviewed": null,
+  "notes": [
+    "Florida social-media provisions (HB 3, s. 501.1736) and related litigation are tracked separately in docs/outstanding-research.md and are not represented here."
+  ],
+  "laws": [
+    {
+      "jurisdiction_id": "US-FL",
+      "id": "US-FL-501-1737",
+      "name": "Florida s. 501.1737 – age verification for websites containing material harmful to minors",
+      "reference": "Fla. Stat. § 501.1737 (enacted by HB 3, 2024)",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C09"
+      ],
+      "summary_claim_ids": [
+        "US-FL-501-1737.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [
+        "US-FL-501-1737.c1"
+      ],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Standard age verification (commercially reasonable method)",
+          "Anonymous age verification (qualifying US-based third party)"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-FL-501-1737.c1"
+        ]
+      },
+      "regulators": [],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "in_force",
+        "claim_ids": [
+          "US-FL-501-1737.c4"
+        ],
+        "note": "Effective date not recorded."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-FL-501-1737.p1",
+          "remedy": "civil_penalty",
+          "actor": "unknown",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 50000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_violation",
+          "cap": null,
+          "trigger": null,
+          "conditions": "Enforcing actor not yet verified.",
+          "claim_ids": [
+            "US-FL-501-1737.c2"
+          ]
+        },
+        {
+          "id": "US-FL-501-1737.p2",
+          "remedy": "damages",
+          "actor": "private_plaintiff",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 10000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": "per_claim",
+          "cap": null,
+          "trigger": null,
+          "conditions": "Claim by or on behalf of a minor.",
+          "claim_ids": [
+            "US-FL-501-1737.c3"
+          ]
+        }
+      ],
+      "litigation": [],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Florida.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-FL-501-1737.c1",
+          "text": "Legacy summary: a choice must be offered between 'standard age verification' (any commercially reasonable method) and 'anonymous age verification' (conducted by a US-based, non-foreign-controlled third party that does not retain personal data).",
+          "origin": "legacy_site",
+          "source_ids": [
+            "S015"
+          ],
+          "locator": "§ 501.1737 (subsection not yet recorded)",
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-FL-501-1737.c2",
+          "text": "Civil penalty of up to $50,000 per violation.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S015"
+          ],
+          "locator": "§ 501.1737",
+          "register_ref": "C09",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-FL-501-1737.c3",
+          "text": "A minor may bring a claim for up to $10,000.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S015"
+          ],
+          "locator": "§ 501.1737",
+          "register_ref": "C09",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-FL-501-1737.c4",
+          "text": "Legacy page listed Florida's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

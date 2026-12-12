@@ -1,0 +1,192 @@
+{
+  "$schema": "../schema/regulation.schema.json",
+  "jurisdiction_id": "US-IN",
+  "last_reviewed": null,
+  "notes": [],
+  "laws": [
+    {
+      "jurisdiction_id": "US-IN",
+      "id": "US-IN-SB17",
+      "name": "Indiana SB 17 (2024) – age verification for material harmful to minors",
+      "reference": "SB 17 (2024); enacted/codified text not yet obtained",
+      "instrument_type": "statute",
+      "sectors": [
+        "adult_content"
+      ],
+      "register_refs": [
+        "C14"
+      ],
+      "summary_claim_ids": [
+        "US-IN-SB17.c1"
+      ],
+      "scope_claim_ids": [],
+      "threshold_claim_ids": [],
+      "requirement_claim_ids": [],
+      "exemption_claim_ids": [],
+      "minimum_age": null,
+      "methods": {
+        "accepted": [
+          "Digitized ID card",
+          "Third-party commercially available database",
+          "Public or private transactional data"
+        ],
+        "prohibited": [],
+        "claim_ids": [
+          "US-IN-SB17.c1"
+        ]
+      },
+      "regulators": [
+        {
+          "name": "Indiana Attorney General",
+          "role": "enforcement",
+          "claim_ids": [
+            "US-IN-SB17.c2"
+          ]
+        }
+      ],
+      "status": {
+        "legislative": "enacted",
+        "enforcement": "unknown",
+        "claim_ids": [
+          "US-IN-SB17.c5"
+        ],
+        "note": "Legacy page said 'active'; litigation posture unverified so enforcement shown as unknown."
+      },
+      "dates": {
+        "enacted": null,
+        "effective": null,
+        "claim_ids": [],
+        "provisions": []
+      },
+      "penalties_status": "listed",
+      "penalties": [
+        {
+          "id": "US-IN-SB17.p1",
+          "remedy": "civil_penalty",
+          "actor": "attorney_general",
+          "currency": "USD",
+          "amount": null,
+          "amount_min": null,
+          "amount_max": 250000,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": "Unit (per violation/total) not yet verified; source is a committee substitute.",
+          "claim_ids": [
+            "US-IN-SB17.c2"
+          ]
+        },
+        {
+          "id": "US-IN-SB17.p2",
+          "remedy": "private_action",
+          "actor": "private_plaintiff",
+          "currency": null,
+          "amount": null,
+          "amount_min": null,
+          "amount_max": null,
+          "percentage": null,
+          "turnover_basis": null,
+          "unit": null,
+          "cap": null,
+          "trigger": null,
+          "conditions": null,
+          "claim_ids": [
+            "US-IN-SB17.c3"
+          ]
+        }
+      ],
+      "litigation": [
+        {
+          "id": "US-IN-SB17.l1",
+          "case": "Free Speech Coalition challenge (case name, court and orders to be confirmed)",
+          "court": null,
+          "date": null,
+          "scope": "unknown",
+          "provisions_affected": [],
+          "effect": "Unverified; register asks to verify Section 230 litigation.",
+          "claim_ids": [
+            "US-IN-SB17.c4"
+          ]
+        }
+      ],
+      "enforcement_actions": [],
+      "conflicts": [],
+      "removed_claims": [
+        {
+          "text": "Fines of up to $5,000 per day for non-compliance with age verification requirements.",
+          "reason": "Duplicated boilerplate across 16 entries with no source; not supported by any register source for this jurisdiction (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        },
+        {
+          "text": "Potential blocking orders for websites that fail to implement effective age verification measures, leading to temporary or permanent bans on operating within Indiana.",
+          "reason": "Duplicated boilerplate with no source; conflates civil injunctions with regulatory blocking powers (boilerplate audit).",
+          "register_ref": "BOILERPLATE",
+          "removed_in": "remediation W0 (issue #1)"
+        }
+      ],
+      "claims": [
+        {
+          "id": "US-IN-SB17.c1",
+          "text": "Legacy summary: requires 'reasonable age verification methods', which can include digitized ID cards, verification via a third-party service using a commercially available database, or any method relying on public or private transactional data.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IN-SB17.c2",
+          "text": "Attorney General may seek civil penalties of up to $250,000.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S020"
+          ],
+          "locator": "Committee substitute – not enacted text",
+          "register_ref": "C14",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IN-SB17.c3",
+          "text": "A private right of action is available.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S020"
+          ],
+          "locator": null,
+          "register_ref": "C14",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IN-SB17.c4",
+          "text": "The law was subject to litigation including a Section 230 argument; current status of that litigation is unverified.",
+          "origin": "issue_candidate",
+          "source_ids": [
+            "S021"
+          ],
+          "locator": null,
+          "register_ref": "C14",
+          "evidence_state": "pending"
+        },
+        {
+          "id": "US-IN-SB17.c5",
+          "text": "Legacy page listed Indiana's requirement as 'active'.",
+          "origin": "legacy_site",
+          "source_ids": [],
+          "locator": null,
+          "register_ref": null,
+          "evidence_state": "pending"
+        }
+      ],
+      "evidence": {
+        "state": "pending",
+        "human_approval": null,
+        "last_substantive_review": null,
+        "notes": "No independent retrieval or substantive legal review has been performed. Sandbox used for remediation had no internet access."
+      },
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "format_version": 1,
+  "files": [
+    {
+      "path": "data/jurisdictions.json",
+      "sha256": "738fc7df1e5c90dea8b1878ed3e0e41492309c0936ca7a8b05313dac320e2953"
+    },
+    {
+      "path": "data/source-register.json",
+      "sha256": "a86f31843508ce936449adedeaf9dcc2282987dd6e6776750ebe47c485ad04ac"
+    },
+    {
+      "path": "data/products/yoti.json",
+      "sha256": "f1dbd873069ecd6893c6c7d67a03bb8351df8c48a91990f42203fb231e3e62c0"
+    },
+    {
+      "path": "data/regulations/AU.json",
+      "sha256": "741212f07e318401313e875ce85f504835cad85c4b7ae16b9c9fbde89b55802e"
+    },
+    {
+      "path": "data/regulations/BR.json",
+      "sha256": "49302306822530aea60cfa2dcb677584436fdc7a657d4521107f4d81f0610111"
+    },
+    {
+      "path": "data/regulations/DE.json",
+      "sha256": "516527f106709d9b1c1539c5d36e2a58408589157d2c1cd32a59ccdbe3539e84"
+    },
+    {
+      "path": "data/regulations/DK.json",
+      "sha256": "e5ea1c8ff068229b2e13fd2b5e92330908dc564682852368aa25113cadc0b071"
+    },
+    {
+      "path": "data/regulations/ES.json",
+      "sha256": "2ef79d9a281153a4882bc15bf79bee3d0b55c0241e33c22587403f3cfcc51e6f"
+    },
+    {
+      "path": "data/regulations/EU.json",
+      "sha256": "804451dbec384af3c315f5afef747f2c00d9ac0ae5deea4b2fa82f83dfdb5f35"
+    },
+    {
+      "path": "data/regulations/FI.json",
+      "sha256": "91c5a38ff380999c3eee8bbd4ab63bd060b0d00a450570c71353200b81b67427"
+    },
+    {
+      "path": "data/regulations/FR.json",
+      "sha256": "207c1269b7efffb2e78ae3888966840b88fdf32074c41c226c3cd4c827b59d8f"
+    },
+    {
+      "path": "data/regulations/GB.json",
+      "sha256": "cec0cf29b2a241a23cf1c32f2cb9a75956f092334bd9365f8255528ebf07975d"
+    },
+    {
+      "path": "data/regulations/ID.json",
+      "sha256": "8fa4d64e5d3ab0f5b14034c5993a6073846fdf7cb96f911d8c55d0695b826b3f"
+    },
+    {
+      "path": "data/regulations/IE.json",
+      "sha256": "82da52c9fe88ad8aa0cab421fe12cda380e0af0baa33ba67e3f31343781cfa83"
+    },
+    {
+      "path": "data/regulations/IT.json",
+      "sha256": "cd230d559b3938a6264fcd5d2f8df19ef7644a26801809a036dea5d73e258ede"
+    },
+    {
+      "path": "data/regulations/MY.json",
+      "sha256": "54b75f45d402ce69d6c0a14eb2eb82df99c75b82ef265fea8704e10a6566d863"
+    },
+    {
+      "path": "data/regulations/PL.json",
+      "sha256": "797ce90762925c7b8a29fd41aa5ffb5ee5c346f288f312769d6f5bc44dd46d81"
+    },
+    {
+      "path": "data/regulations/SE.json",
+      "sha256": "9bafa545b073f86f7d9df17918124f6683e912ae4de87b349f70a1bad2cbf12f"
+    },
+    {
+      "path": "data/regulations/US-AL.json",
+      "sha256": "026d3ed14932fc1d89b140a9974505b87cfa69178eb87024ca114dd4c6208ea6"
+    },
+    {
+      "path": "data/regulations/US-AR.json",
+      "sha256": "2c2deaac67578983e828d1c5490e3349f87ffb6f572c1126ffde6ed07cd5ce64"
+    },
+    {
+      "path": "data/regulations/US-AZ.json",
+      "sha256": "b10806f1f552e1183c7fc60be7c7f772c1731ca8f826deea2227589f34752186"
+    },
+    {
+      "path": "data/regulations/US-FL.json",
+      "sha256": "8efdaaa0a566bd5c989cf310dee85e6d7479196d1bc913d35955f979ee9f2ad2"
+    },
+    {
+      "path": "data/regulations/US-GA.json",
+      "sha256": "a57cb964780f4db70688e96754ae888c3d43ad1d4ab90777607b5a07d918411f"
+    },
+    {
+      "path": "data/regulations/US-IA.json",
+      "sha256": "d89e6e6679f938b41df6d685a215bce79d0b0066d37fa421b57aea9c3c8f9587"
+    },
+    {
+      "path": "data/regulations/US-ID.json",
+      "sha256": "bac6b12a63999e2ad641be340ab0aba9d849f23e388c16ec847f3b6ebe56a3ba"
+    },
+    {
+      "path": "data/regulations/US-IN.json",
+      "sha256": "a721761581511b08d371c7975d91c4a9b6922ecd55078a4922f27213a7828c19"
+    },
+    {
+      "path": "data/regulations/US-KS.json",
+      "sha256": "93116d274f7d791b26eb5aa17fd80d84d534e0017b0a1fa7fb5d3169b404d58b"
+    },
+    {
+      "path": "data/regulations/US-KY.json",
+      "sha256": "48737251f5ab96a54bf7a978dad57db1354c5cb165c7f84b3e0f42fd27ea5daf"
+    },
+    {
+      "path": "data/regulations/US-LA.json",
+      "sha256": "000157a38befcc35191f4ed53579317b357725560dcff501285fa19b4d5db536"
+    },
+    {
+      "path": "data/regulations/US-MO.json",
+      "sha256": "15a99e7f699f66bb529eefe46abaaf4f4daa53cb05c123ef6058a88063ca78f9"
+    },
+    {
+      "path": "data/regulations/US-MS.json",
+      "sha256": "bf3eb60bab702bfdb9e9301e39474032e0084040afbd23d18061976e7bcbd9ce"
+    },
+    {
+      "path": "data/regulations/US-MT.json",
+      "sha256": "9001184af1191601f1a4cb95f68c2973afbec41a8bfbc24b789695c9abd94c24"
+    },
+    {
+      "path": "data/regulations/US-NC.json",
+      "sha256": "6644272bc1a34e3f4f1e8a058b0e68981f0cc02c0ca5a3448b28c000b603efe7"
+    },
+    {
+      "path": "data/regulations/US-ND.json",
+      "sha256": "cc0207059b4760788fd4f3cf8df94bd75c0719701a34f843f93ef881cb6d7fda"
+    },
+    {
+      "path": "data/regulations/US-NE.json",
+      "sha256": "2485ec67183c15c0dc17fe7826ab73d318086d9e21742914b21a3703193a6fbf"
+    },
+    {
+      "path": "data/regulations/US-NY.json",
+      "sha256": "a49006f78177496ca3d5eb2e1894afb8ad53fb67616829723a7c1c0f3bd7f1db"
+    },
+    {
+      "path": "data/regulations/US-OH.json",
+      "sha256": "bfa5fe34a5df1a516ac3c9dc4576321bb6ca8ca01a8a8b3f44bfc6eaf98b6113"
+    },
+    {
+      "path": "data/regulations/US-OK.json",
+      "sha256": "91cc77264df63be3ee406002e09e2ceae7f5e4a67a60017b593863ebaf25b7c4"
+    },
+    {
+      "path": "data/regulations/US-SC.json",
+      "sha256": "fb84ea092932b7c4ad0cf93d7367b18e00f919ab45493018eb84efe45bc30476"
+    },
+    {
+      "path": "data/regulations/US-SD.json",
+      "sha256": "74492ad61b98b1c37f53c98a620d936c172436aaff2f51ffa42b8b95152350b8"
+    },
+    {
+      "path": "data/regulations/US-TN.json",
+      "sha256": "d6ecc950585d0c909eb0179165f55f62c3403b8f44c668ad5b3bcf8e9280a743"
+    },
+    {
+      "path": "data/regulations/US-TX.json",
+      "sha256": "d139872365e6f6e8322d9b2490c78342d3a27abfc48e07fdbc6276093f714978"
+    },
+    {
+      "path": "data/regulations/US-UT.json",
+      "sha256": "d50dd136fcc63baa60599933e316285e869507e22cc1f2c8279379ed895f5661"
+    },
+    {
+      "path": "data/regulations/US-VA.json",
+      "sha256": "a1c1f32cf83a8a5211700fe527a29366d6046d3d1e67602934a74ed58c4bd1a7"
+    },
+    {
+      "path": "data/regulations/US-WV.json",
+      "sha256": "1c26ceb72a25cb35c1c769eb3f41728072f53d3f5a8bcaf8ed4109789cf04fbf"
+    },
+    {
+      "path": "data/regulations/US-WY.json",
+      "sha256": "70a4398b3cd4f34a56e769c6a527a1111c802a18c1a6c43b73173f7c969cb604"
+    }
+  ],
+  "counts": {
+    "jurisdictions": 254,
+    "jurisdictions_with_records": 43,
+    "laws": 55,
+    "claims": 193,
+    "claims_by_evidence_state": {
+      "pending": 182,
+      "disputed": 11
+    },
+    "laws_by_enforcement_status": {
+      "in_force": 38,
+      "not_commenced": 7,
+      "unknown": 8,
+      "partly_enjoined": 2
+    },
+    "sources": 77,
+    "sources_independently_verified": 0,
+    "us_adult_content_enacted_candidates": 27,
+    "us_adult_content_human_verified": 0
+  },
+  "us_adult_content_enacted_candidate_ids": [
+    "US-AL",
+    "US-AR",
+    "US-AZ",
+    "US-FL",
+    "US-GA",
+    "US-IA",
+    "US-ID",
+    "US-IN",
+    "US-KS",
+    "US-KY",
+    "US-LA",
+    "US-MO",
+    "US-MS",
+    "US-MT",
+    "US-NC",
+    "US-ND",
+    "US-NE",
+    "US-OH",
+    "US-OK",
+    "US-SC",
+    "US-SD",
+    "US-TN",
+    "US-TX",
+    "US-UT",
+    "US-VA",
+    "US-WV",
+    "US-WY"
+  ]
+}
